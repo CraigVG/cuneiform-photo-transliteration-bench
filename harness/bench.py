@@ -15,6 +15,7 @@ from pathlib import Path
 import requests
 from common import DATA, ROOT, digest, load, save, sha
 from retrieval import ranks
+from response_parser import normalized, parse_fields, redact
 from scoring import SIDES,index,metrics,score
 
 PROMPT="""Read the supplied photographs of the same cuneiform object. Return one JSON object with obverse and reverse arrays of ATF strings, one per physical line in reading order. Read columns in order. If the face is genuinely unplaced you may use an unplaced array. Omit edges, captions, line numbers, explanations, translations, museum marks and seal legends. Use x for an unreadable sign, [...] for a lost stretch, and [] for an unread face. Preserve numeral counts and units and determinatives. Use only the photographs. When a single cropped obverse is supplied, read only that face."""
@@ -35,9 +36,6 @@ def reading(x):
     for lines in x.values():
         if not isinstance(lines,list) or any(not isinstance(s,str) or not s.strip() for s in lines):raise ValueError("invalid physical line")
     return x
-
-def normalized(text):
-    return reading(json.loads(text.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()))
 
 def inputs(row):
     files=[DATA/"photos"/v["file"] for v in row["images"]]
@@ -67,17 +65,20 @@ def infer(a):
                 old=load(out)
                 if old.get("system")!=system or old.get("input_hash")!=digest(row["images"]) or old.get("prompt_hash")!=sha(PROMPT.encode()):
                     raise ValueError("existing output belongs to other inputs or system")
-                if old.get("status")!="ok":raise ValueError("existing incomplete attempt needs manual review")
+                if old.get("status") not in {"ok","parsed","refused","unparseable"}:raise ValueError("existing incomplete attempt needs manual review")
                 continue
             files=inputs(row)
             meta=dict(id=row["id"],system=system,input_hash=digest(row["images"]),prompt_hash=sha(PROMPT.encode()),status="pending",lines={},cost_usd=None)
             if a.model:
                 prior=[load(p) for p in a.out.glob("*.json")]
-                if any(v.get("status") not in {"ok","invalid"} or v.get("cost_usd") is None for v in prior):raise ValueError("unresolved earlier generation")
+                if any(v.get("status") not in {"ok","invalid","parsed","refused","unparseable"} or v.get("cost_usd") is None for v in prior):raise ValueError("unresolved earlier generation")
                 bound=prompt_bound*model["context_length"]+(rates["completion"]+reasoning)*a.tokens+rates["request"]+rates["image"]*len(files)
                 if sum((Decimal(str(v["cost_usd"])) for v in prior),Decimal())+bound>a.budget:raise ValueError("budget below worst-case reservation")
                 meta["reserved_usd"]=str(bound)
             save(out,meta)
+            raw_path=a.out/"attempts"/(row["id"]+".raw.json")
+            raw=dict(id=row["id"],system=system,status="pending",raw_response_text=None)
+            save(raw_path,raw)
             start=time.monotonic()
             try:
                 if a.model:
@@ -85,23 +86,31 @@ def infer(a):
                     ceiling={k:float(v*(1000000 if k in {"prompt","completion"} else 1)) for k,v in rates.items()}
                     body=dict(model=a.model,messages=[dict(role="user",content=content)],max_tokens=a.tokens,provider={"max_price":ceiling},usage={"include":True})
                     result=requests.post(API+"/chat/completions",headers=headers,json=body,timeout=a.timeout)
+                    raw.update(raw_response_text=redact(result.text),http_status=result.status_code)
+                    save(raw_path,raw)
                     result.raise_for_status()
-                    j=result.json(); usage=j["usage"]
+                    j=json.loads(raw["raw_response_text"]); usage=j["usage"]
                     meta.update(cost_usd=usage.get("cost"),generation=j.get("id"),served_model=j.get("model"),usage={k:usage.get(k) for k in ("prompt_tokens","completion_tokens")})
                     if meta["cost_usd"] is None:raise ValueError("missing provider billing receipt")
-                    response=j["choices"][0]["message"]["content"]
+                    choice=j["choices"][0]; message=choice["message"]
+                    response=message.get("content")
+                    meta.update(finish_reason=choice.get("finish_reason"),refusal=message.get("refusal"))
                 else:
                     request=json.dumps(dict(id=row["id"],prompt=PROMPT,images=[str(p) for p in files]))
-                    proc=subprocess.run(shlex.split(a.command),input=request,text=True,capture_output=True,timeout=a.timeout,check=True)
-                    response=proc.stdout
+                    proc=subprocess.run(shlex.split(a.command),input=request,text=True,capture_output=True,timeout=a.timeout)
+                    response=redact(proc.stdout)
+                    raw["raw_response_text"]=response
+                    save(raw_path,raw)
+                    proc.check_returncode()
                 meta["raw_output"]=response
-                try:meta.update(lines=normalized(response),status="ok")
-                except (ValueError,TypeError):meta["status"]="invalid"
+                meta.update(parse_fields(response,meta.get("refusal"),meta.get("finish_reason")))
             except Exception as exc:
                 meta.update(status="error",error=type(exc).__name__)
                 raise
             finally:
                 meta["latency_s"]=time.monotonic()-start
+                raw.update(status=meta["status"],generation=meta.get("generation"))
+                save(raw_path,raw)
                 save(out,meta)
             print(row["id"],meta["status"],meta["cost_usd"],flush=True)
 
@@ -118,8 +127,8 @@ def read_prediction(path,row):
     if obj.get("id")!=row["id"]:raise ValueError("prediction ID mismatch")
     if "input_hash" in obj and obj["input_hash"]!=digest(row["images"]):raise ValueError("prediction input hash mismatch")
     status=obj.get("status","ok")
-    if status!="ok":return {},obj,status
-    try:return reading(obj["lines"]),obj,"ok"
+    if status not in {"ok","parsed"}:return {},obj,status
+    try:return reading(obj["lines"]),obj,status
     except (ValueError,TypeError):return {},obj,"invalid"
 
 def evaluate(a):

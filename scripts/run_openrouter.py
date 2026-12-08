@@ -21,7 +21,8 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "harness"))
-from bench import API, PROMPT, inputs, normalized
+from bench import API, PROMPT, inputs
+from response_parser import PARSER_VERSION, parse_fields, redact
 from common import DATA, digest, load, save, sha
 
 # Distinct, capable representatives rather than pro/batch/tee variants or changing aliases.
@@ -106,6 +107,12 @@ class Budget:
             if rec.get("cost_usd") is not None and D(str(rec["cost_usd"]))!=D(receipt["cost_usd"]):
                 raise RuntimeError("Prediction checkpoint differs from ledger.")
 
+    def restrict_credit(self, credit):
+        # Do not reserve the last $0.20 of the observed shared account balance.
+        if credit is None or credit < D("0.20"):
+            raise ValueError("No paid run: credit unavailable or below $0.20")
+        self.cap = min(self.cap, self.spent + self.uncertain + credit - D("0.20"))
+
     def reserve(self, ceiling):
         with self.cv:
             if ceiling < 0:
@@ -187,6 +194,15 @@ def call(model, track, split, row, budget, headers, retry_rejected=False, retry_
     result = dict(id=row["id"], system=mid, input_hash=digest(row["images"]), prompt_hash=sha(PROMPT.encode()),
                   status="pending", lines={}, cost_usd=None, reserved_usd=str(ceiling), started_utc=now())
     save(dest, result)
+    # A separate raw artifact is evidence, not an additional billing receipt.
+    # Checkpoint it before dispatch and immediately on response, before any
+    # parsing or billing-receipt lookup can fail.
+    raw_path = ROOT / "attempts" / slug(mid) / f"{track}-{split}" / (
+        row["id"] + "--" + result["started_utc"].replace(":", "-") + ".raw.json")
+    result["raw_attempt"] = raw_path.relative_to(ROOT).as_posix()
+    raw = {k: result[k] for k in ("id", "system", "input_hash", "prompt_hash", "started_utc", "status")}
+    raw["raw_response_text"] = None
+    save(raw_path, raw)
     start = time.monotonic()
     try:
         max_price = {k: float(rate(model, k) * (1000000 if k in ("prompt", "completion") else 1))
@@ -195,16 +211,18 @@ def call(model, track, split, row, budget, headers, retry_rejected=False, retry_
         body = dict(model=mid, messages=[dict(role="user", content=content)], max_tokens=TOKENS,
                     provider={"max_price": max_price}, usage={"include": True})
         response = requests.post(API + "/chat/completions", headers=headers, json=body, timeout=180)
+        raw.update(http_status=response.status_code, raw_response_text=redact(response.text))
+        save(raw_path, raw)
         if response.status_code in (400, 401, 402, 403, 404, 413, 422, 429):
             # API rejected request before successful generation; retain zero-scored attempt.
             result.update(status="rejected", cost_usd=0, note=f"HTTP {response.status_code}")
             try:
-                error=response.json().get("error",{})
+                error=json.loads(raw["raw_response_text"]).get("error",{})
                 msg=str(error.get("message","")) if isinstance(error,dict) else str(error)
                 if isinstance(error,dict):
-                    raw=(error.get("metadata") or {}).get("raw")
+                    error_raw=(error.get("metadata") or {}).get("raw")
                     try:
-                        payload=json.loads(raw) if isinstance(raw,str) else raw
+                        payload=json.loads(error_raw) if isinstance(error_raw,str) else error_raw
                         if isinstance(payload,dict):
                             inner=payload.get("error",payload)
                             if isinstance(inner,dict) and isinstance(inner.get("message"),str):
@@ -212,7 +230,7 @@ def call(model, track, split, row, budget, headers, retry_rejected=False, retry_
                     except (ValueError,TypeError):
                         pass
                 # Keep only a bounded diagnostic; never retain request headers or echoed secrets.
-                msg=msg.replace(os.environ["OPENROUTER_API_KEY"],"[REDACTED]")[:1200]
+                msg=redact(msg)[:1200]
                 result["api_error_message"]=msg
                 if response.status_code in (400,404,413,422) and input_limited(msg):
                     result["status"]="input_rejected"
@@ -224,11 +242,20 @@ def call(model, track, split, row, budget, headers, retry_rejected=False, retry_
                     budget.halted = True
                     budget.cv.notify_all()
         else:
-            j = response.json()
+            j = json.loads(raw["raw_response_text"])
             usage = j.get("usage") or {}
             result.update(generation=j.get("id"), served_model=j.get("model"),
                           usage={k:usage.get(k) for k in ("prompt_tokens", "completion_tokens")},
                           cost_usd=usage.get("cost"))
+            # Capture output even if a successful response omitted billing.
+            choice = (j.get("choices") or [{}])[0] or {}
+            message = choice.get("message") or {}
+            result["finish_reason"] = choice.get("finish_reason")
+            result["raw_output"] = message.get("content")
+            result["refusal"] = message.get("refusal")
+            fields = parse_fields(result["raw_output"], result["refusal"], result["finish_reason"])
+            result.update(fields)
+            result["parse_status"] = fields["status"]
             if result["cost_usd"] is None and result.get("generation"):
                 # Some endpoints omit billing from the immediate response.
                 for delay in (1, 3, 7):
@@ -241,25 +268,14 @@ def call(model, track, split, row, budget, headers, retry_rejected=False, retry_
                             break
             if result["cost_usd"] is None:
                 result.update(status="billing_unknown", note=f"HTTP {response.status_code}; no cost receipt")
-            else:
-                try:
-                    choice = j["choices"][0]
-                    message = choice["message"]
-                    result["finish_reason"] = choice.get("finish_reason")
-                    if isinstance(message.get("content"),str):
-                        result["raw_output"] = message["content"]
-                    result["lines"] = normalized(message["content"])
-                    if not any(result["lines"].values()):
-                        result.update(status="empty", lines={}, note="No physical lines returned")
-                    else:
-                        result["status"] = "ok"
-                except (KeyError, IndexError, ValueError, TypeError, AttributeError):
-                    result.update(status="invalid", lines={}, note="Refusal, malformed, or missing JSON face arrays")
     except Exception as exc:
         # No automatic retry of an ambiguous billed request.
         result.update(status="billing_unknown", note=type(exc).__name__)
     finally:
         result["latency_s"] = time.monotonic() - start
+        raw.update(status=result["status"], generation=result.get("generation"),
+                   parse_status=result.get("parse_status"), note=result.get("note"))
+        save(raw_path, raw)
         save(dest, result)
         budget.finish(ceiling, mid, track, split, row, result)
     return result
@@ -274,7 +290,7 @@ def score(model, track, split):
     out = ROOT / "results" / f"{slug(mid)}--{track}-{split}.json"
     if out.exists():
         old = load(out)
-        if old.get("model") == mid and old.get("tablets") == len(rows) and not old.get("status",{}).get("rejected"):
+        if old.get("model") == mid and old.get("tablets") == len(rows) and not any(old.get("status",{}).get(k) for k in ("rejected","billing_unknown","pending","missing")):
             return old
     subprocess.run([sys.executable, str(ROOT / "harness/bench.py"), "score", "--track", track,
                     "--split", split, "--pred", str(directory), "--out", str(out)],
@@ -329,6 +345,7 @@ def run_extension(args, models, headers):
         raise ValueError("Hittite model is not an available image-input model")
     model=models[mid]
     budget=Budget(args.budget)
+    budget.restrict_credit(available_credit(headers))
     rows=load(DATA/"prompts/converted.json")
     probes=rows[:2]
     with cf.ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -357,6 +374,12 @@ def run_sweep(args):
         for mid in sorted(models):
             print(mid)
         return
+    # Old predictions can be inspected and scored offline, but a v1.1
+    # inference run must not silently reuse any legacy completions.
+    for path in (ROOT/"predictions").glob("*/*/*.json"):
+        previous=load(path)
+        if previous.get("status") in ("ok","empty","invalid") and previous.get("parser_version") != PARSER_VERSION:
+            raise ValueError("Legacy predictions present: prepare a fresh rerun workspace (RERUN_PLAN.md)")
     if args.hittite_model:
         run_extension(args,models,headers)
         return
@@ -406,6 +429,7 @@ def run_sweep(args):
     save(snapshot,catalog)
     budget = Budget(args.budget)
     credit = available_credit(headers)
+    budget.restrict_credit(credit)
     print("Available credits before run",credit,flush=True)
     by_split = {split:[r for r in load(DATA/"prompts"/"main.json") if r["split"]==split] for split in ("dev","test")}
     # Checkpoint predictions after each call; one pool and shared reservation lock.
@@ -471,7 +495,7 @@ def main():
     p.add_argument("--endpoint-price-ceiling",action="store_true",help="Explicit one-model retry with advertised max endpoint rates; still budget reserved")
     p.add_argument("--retry-input-rejected",action="store_true",help="Retry zero-charge input HTTP 400/404/413/422 for selected model IDs; retain receipts and classify confirmed input limits as zeros")
     p.add_argument("--dev-only", action="store_true")
-    p.add_argument("--max-test-models",type=int,default=31)
+    p.add_argument("--max-test-models",type=int,default=8)
     p.add_argument("--hittite-model",help="Run the 55-fragment extension only if two-probe cost and credits fit")
     args = p.parse_args()
     if args.endpoint_price_ceiling and (not args.model or len(args.model)!=1 or not args.retry_input_rejected):

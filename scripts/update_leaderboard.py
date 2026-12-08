@@ -2,13 +2,14 @@
 """Regenerate tables from scored complete cohorts; never rank incomplete cohorts."""
 import csv
 import json
+from report_coverage import summary
 from pathlib import Path
 from decimal import Decimal
 
 ROOT = Path(__file__).resolve().parents[1]
 COLUMNS = ["Model","Provider","Release/catalog date¹","Run date (UTC)","Sign accuracy ↑",
            "Line SER ↓","Mean line SER ↓","Numeral accuracy ↑","Abst. P/R","Searchable lines ↑",
-           "Ur III ↑","OB ↑","Damaged ↑","USD/tablet","s/tablet","n","Non-ok"]
+           "Ur III ↑","OB ↑","Damaged ↑","USD/tablet","s/tablet","n","Non-ok","Parsed¹¹","Refused¹¹","Unparseable¹¹","Unknown legacy","Rerun"]
 START, END = "<!-- LEADERBOARD:START -->", "<!-- LEADERBOARD:END -->"
 
 def percent(x):
@@ -20,6 +21,7 @@ def accuracy(items):
 
 def report_rows():
     data = []
+    coverage = {(r["model"],r["track"],r["split"]):r for r in summary()}
     prompts = json.loads((ROOT/"data/prompts/main.json").read_text())
     for p in sorted((ROOT/"results").glob("*.json")):
         r = json.loads(p.read_text())
@@ -36,6 +38,7 @@ def report_rows():
         metrics = r["metrics"]
         per = r["per_tablet"]
         g = [accuracy([x for x in per if x["tier"] == t]) for t in "ABC"]
+        parsing = coverage.get((r["model"],r["track"],r["split"]), {})
         data.append(dict(split=r["split"],model=r["model"],provider=r["provider"],
                          model_catalog_date=r.get("model_catalog_date","—"),run_date=r["run_date"],
                          sign_accuracy=metrics["sign_accuracy"],line_ser=metrics["line_ser"],mean_line_ser=metrics["mean_line_ser"],
@@ -43,8 +46,35 @@ def report_rows():
                          abstention_recall=metrics["abstention_recall"],searchable_lines=metrics["searchable_lines"],
                          ur3_accuracy=g[0],ob_accuracy=g[1],damaged_accuracy=g[2],
                          usd_per_tablet=r["cost_usd_per_tablet"],latency_s_per_tablet=r["latency_s_per_tablet"],n=r["tablets"],
-                         non_ok=r["tablets"]-r["status"].get("ok",0),result=p.relative_to(ROOT).as_posix()))
+                         non_ok=r["tablets"]-r["status"].get("ok",0)-r["status"].get("parsed",0),
+                         **{k:parsing.get(k) for k in ("model_responses","parsed","parsed_empty","refused","unparseable","legacy_unknown",
+                            "raw_retained","unicode_signs","parse_rate","refusal_rate","unparseable_rate","unknown_rate","rerun_needed")},
+                         result=p.relative_to(ROOT).as_posix()))
     return sorted(data,key=lambda r:(r["split"],-r["sign_accuracy"],r["model"]))
+
+def audited_rate(r, key):
+    value = r.get(key)
+    if value is None:
+        return "—"
+    return ("≥" if r.get("legacy_unknown") else "") + percent(value)
+
+
+def parse_cells(r):
+    return [audited_rate(r,k) for k in ("parse_rate","refusal_rate","unparseable_rate")] + [
+        percent(r.get("unknown_rate")), "Yes" if r.get("rerun_needed") else ("No" if r.get("rerun_needed") is False else "—")]
+
+
+def coverage_table(groups):
+    cols = ["Model","Track / split","Responses / expected","Parsed¹¹","Empty parsed","Refused¹¹","Unparseable¹¹",
+            "Unknown legacy","Raw retained","Unicode signs flagged","Rerun"]
+    out = ["| "+" | ".join(cols)+" |","| "+" | ".join(["---"]*len(cols))+" |"]
+    for r in groups:
+        parsed_rate, refused, unparseable, unknown, rerun = parse_cells(r)
+        out.append("| "+" | ".join([r["model"],r["track"]+" / "+r["split"],f'{r["model_responses"]}/{r["expected"]}',
+                    parsed_rate,str(r["parsed_empty"]),refused,unparseable,unknown,str(r["raw_retained"]),
+                    str(r["unicode_signs"]),rerun])+" |")
+    return "\n".join(out)
+
 
 def table(rows):
     out = ["| "+" | ".join(COLUMNS)+" |","| "+" | ".join(["---"]*len(COLUMNS))+" |"]
@@ -54,21 +84,28 @@ def table(rows):
                 f"{percent(r['abstention_precision'])} / {percent(r['abstention_recall'])}",
                 percent(r["searchable_lines"]),percent(r["ur3_accuracy"]),percent(r["ob_accuracy"]),
                 percent(r["damaged_accuracy"]), "—" if r["usd_per_tablet"] is None else f"${r['usd_per_tablet']:.5f}",
-                "—" if r["latency_s_per_tablet"] is None else f"{r['latency_s_per_tablet']:.1f}",str(r["n"]),str(r["non_ok"])]
+                "—" if r["latency_s_per_tablet"] is None else f"{r['latency_s_per_tablet']:.1f}",str(r["n"]),str(r["non_ok"])]+parse_cells(r)
         out.append("| "+" | ".join(vals)+" |")
     if not rows:
         out.append("| "+" | ".join(["No complete runs yet"]+["—"]*(len(COLUMNS)-1))+" |")
     return "\n".join(out)
 
 def main():
-    from report_coverage import main as coverage,summary
+    from report_coverage import main as coverage
     coverage()
     rows=report_rows()
     g=summary()
     d=[r for r in g if r["track"]=="main" and r["split"]=="dev"]
     t=[r for r in g if r["track"]=="main" and r["split"]=="test"]
-    text=f"\n\nOpenRouter attempts: {len(d)} development cohorts ({sum(r['rank_eligible'] for r in d)} rank eligible); {len(t)} test cohorts ({sum(r['rank_eligible'] for r in t)} rank eligible). See [coverage](results/attempt_coverage.csv) for failed or unfinished API attempts."
+    text=f"\n\nOpenRouter attempts: {len(d)} development cohorts ({sum(r['rank_eligible'] for r in d)} historically rank eligible); {len(t)} test cohorts ({sum(r['rank_eligible'] for r in t)} historically rank eligible). See [coverage](results/attempt_coverage.csv) for failed or unfinished API attempts."
     text+="\n\n### Main-track test (178 tablets)\n\n"+table([r for r in rows if r["split"]=="test"])+"\n\n### Development screen (45 tablets; not a held-out ranking)\n\n"+table([r for r in rows if r["split"]=="dev"])+"\n\n"
+    text+="### Parse audit — every attempted cohort\n\n"
+    text+=coverage_table(g)+"\n\n"
+    text+=("¹¹ Parsing rates are based on retained raw responses re-read by parser 1.1, or original accepted face arrays when raw text is missing. "
+           "Denominator: returned model responses (not API/input-limit/billing failures). Explicit empty face arrays are parsed but earn zero reading credit. "
+           "For legacy invalid responses without raw text, refusal vs malformed is unknown; ≥ denotes a lower bound, not a measured exact rate. "
+           "The historical sign scores above have **not** been recomputed from the partial raw archive. "
+           "All legacy cohorts require a fresh run under one parser version; see [rerun plan](RERUN_PLAN.md).\n\n")
     extension=[]
     for p in sorted((ROOT/"results").glob("*.json")):
         r=json.loads(p.read_text())

@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"harness"))
 from common import digest, load, sha
 from bench import PROMPT
+from response_parser import parse_fields, PARSER_VERSION
 from update_leaderboard import report_rows
 
 DATA=ROOT/"data"
@@ -59,6 +60,16 @@ def main():
         assert r["status"]!="pending"
         observed[r["system"],track,split,r["id"]].append((r["status"],None if r["cost_usd"] is None else Decimal(str(r["cost_usd"])),r.get("generation") or ""))
         assert r["prompt_hash"]==sha(PROMPT.encode())
+        if "raw_attempt" in r:
+            raw=load(ROOT/r["raw_attempt"])
+            assert all(raw[k]==r[k] for k in ("id","system","input_hash","prompt_hash","started_utc"))
+            assert raw["status"] in (r["status"],r.get("original_status"))
+            assert raw.get("generation")==r.get("generation")
+            assert "raw_response_text" in raw
+            if r.get("parser_version")==PARSER_VERSION:
+                fields=parse_fields(r.get("raw_output"),r.get("refusal"),r.get("finish_reason"))
+                assert fields["status"]==r["parse_status"]
+                assert all(r[k]==v for k,v in fields.items() if k!="status")
         prompt=next(x for x in load(DATA/"prompts"/(track+".json")) if x["id"]==r["id"])
         assert r["input_hash"]==digest(prompt["images"])
     assert observed.keys()==receipts.keys()

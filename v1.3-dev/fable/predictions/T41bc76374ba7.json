@@ -1,0 +1,70 @@
+{
+  "id": "T41bc76374ba7",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "f08029918da17e5f547522c23374a38df082ae8054995902117fec2bfe4523df",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:03.964650+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.129536,
+  "lines": {
+    "obverse": [
+      "3(u) 6(disz) gurusz u4 1(disz)-sze3",
+      "sze gur10-a a-sza3 la2-mah",
+      "2(u) gurusz u4 1(disz)-sze3",
+      "sze gur10-a a-sza3 x x",
+      "2(u) gurusz u4 1(disz)-sze3",
+      "3(u) gurusz u4 1(disz)-sze3",
+      "sze gur10-a a-sza3 x x",
+      "1(u) 5(disz) gurusz u4 1(disz)-sze3",
+      "3(u) gurusz u4 1(disz)-sze3",
+      "ki-su7 x x gub-ba"
+    ],
+    "reverse": [
+      "x x a-sza3 x x",
+      "ugula x x",
+      "kiszib3 x x x",
+      "iti sze-sag11-ku5",
+      "mu x x x x"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725204-ib3bV5ni9dCqSkIoS98v\",\"object\":\"chat.completion\",\"created\":1796725204,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"3(u) 6(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"sze gur10-a a-sza3 la2-mah\\\",\\n    \\\"2(u) gurusz u4 1(disz)-sze3\\\",\\n    \\\"sze gur10-a a-sza3 x x\\\",\\n    \\\"2(u) gurusz u4 1(disz)-sze3\\\",\\n    \\\"3(u) gurusz u4 1(disz)-sze3\\\",\\n    \\\"sze gur10-a a-sza3 x x\\\",\\n    \\\"1(u) 5(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"3(u) gurusz u4 1(disz)-sze3\\\",\\n    \\\"ki-su7 x x gub-ba\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"x x a-sza3 x x\\\",\\n    \\\"ugula x x\\\",\\n    \\\"kiszib3 x x x\\\",\\n    \\\"iti sze-sag11-ku5\\\",\\n    \\\"mu x x x x\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely conjectural. The surface is heavily mottled and I could not read most signs with confidence. The repeated \\\"n gurusz u4 1(disz)-sze3\\\" and \\\"sze gur10-a a-sza3\\\" lines follow the usual pattern of an Ur III harvest-labour record rather than clear sign-by-sign reading. The numerals, the field name in line 2, and the month name on the reverse are best guesses. The reverse has an uninscribed space between the third and fourth lines.\",\"refusal\":null,\"reasoning\":\"I'm looking at what appears to be an Ur III tablet, likely from Umma or Girsu, with lists of workers and grain. The obverse has about ten lines, and I'm trying to pick out the numerals at the start of the first line, which seem to be a count of workers.\\n\\nI'm working through the reverse of the tablet now, trying to make out the lines that mark the official and the date. The text is hard to read, so I'm guessing at the wording and I'll settle on a plausible reading rather than a certain one.\\n\\nI'm settling on a reading of the obverse lines, which are worker and grain counts, and I'm going with a plausible Umma-style harvest text. The reverse lines name an official and a month, and I'm leaving those as best guesses.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at what appears to be an Ur III tablet, likely from Umma or Girsu, with lists of workers and grain. The obverse has about ten lines, and I'm trying to pick out the numerals at the start of the first line, which seem to be a count of workers.\\n\\nI'm working through the reverse of the tablet now, trying to make out the lines that mark the official and the date. The text is hard to read, so I'm guessing at the wording and I'll settle on a plausible reading rather than a certain one.\\n\\nI'm settling on a reading of the obverse lines, which are worker and grain counts, and I'm going with a plausible Umma-style harvest text. The reverse lines name an official and a month, and I'm leaving those as best guesses.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":9687,\"completion_tokens\":1301,\"total_tokens\":10988,\"cost\":0.129536,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.129536,\"upstream_inference_prompt_cost\":0.077496,\"upstream_inference_completions_cost\":0.05204},\"completion_tokens_details\":{\"reasoning_tokens\":811,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9687,
+    "completion_tokens": 1301,
+    "total_tokens": 10988,
+    "cost": 0.129536,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.129536,
+      "upstream_inference_prompt_cost": 0.077496,
+      "upstream_inference_completions_cost": 0.05204
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 811,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725204-ib3bV5ni9dCqSkIoS98v",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"3(u) 6(disz) gurusz u4 1(disz)-sze3\",\n    \"sze gur10-a a-sza3 la2-mah\",\n    \"2(u) gurusz u4 1(disz)-sze3\",\n    \"sze gur10-a a-sza3 x x\",\n    \"2(u) gurusz u4 1(disz)-sze3\",\n    \"3(u) gurusz u4 1(disz)-sze3\",\n    \"sze gur10-a a-sza3 x x\",\n    \"1(u) 5(disz) gurusz u4 1(disz)-sze3\",\n    \"3(u) gurusz u4 1(disz)-sze3\",\n    \"ki-su7 x x gub-ba\"\n  ],\n  \"reverse\": [\n    \"x x a-sza3 x x\",\n    \"ugula x x\",\n    \"kiszib3 x x x\",\n    \"iti sze-sag11-ku5\",\n    \"mu x x x x\"\n  ]\n}\n```\n\nThis reading is largely conjectural. The surface is heavily mottled and I could not read most signs with confidence. The repeated \"n gurusz u4 1(disz)-sze3\" and \"sze gur10-a a-sza3\" lines follow the usual pattern of an Ur III harvest-labour record rather than clear sign-by-sign reading. The numerals, the field name in line 2, and the month name on the reverse are best guesses. The reverse has an uninscribed space between the third and fourth lines.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 18.50845200009644
+}

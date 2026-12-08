@@ -1,0 +1,77 @@
+{
+  "id": "Tcf08d2d17993",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "2314dd7bd59f8c18975bfea53c8c840fa31a925d8ae1052540b93bf53684d809",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:24:27.392529+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.117424,
+  "lines": {
+    "obverse": [
+      "um-ma a-szur-i-di2-ma a-na",
+      "a-szur-na-da qi2-bi-ma",
+      "a-na-kam i-li5-a-lum x x",
+      "x ma-na ku3-babbar s,a-ru-pa2-am",
+      "ni-is-ha-su2 diri sza-du-a-su2",
+      "sza-bu ku-nu-ki-a i-li5-a-lum",
+      "na-asz2-a-kum ku3-babbar x x",
+      "x x a-na s,e-er",
+      "x x x-ma x x",
+      "x ma-na ku3-babbar x x",
+      "a-na x x x x",
+      "i-na x x x x",
+      "x x ku3-babbar x x",
+      "x x x-ma a-na",
+      "x x x x x",
+      "x x x x x"
+    ],
+    "reverse": [
+      "a-na x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725467-ArLjlge3ZjEAKmvjD5EG\",\"object\":\"chat.completion\",\"created\":1796725467,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"I could not read this tablet securely from the photographs, so the transliteration below is a tentative reconstruction, not a verified reading. It looks like an Old Assyrian letter, and the line count (16 on the obverse, 6 on the reverse, rest blank) is approximate.\\n\\n```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"um-ma a-szur-i-di2-ma a-na\\\",\\n    \\\"a-szur-na-da qi2-bi-ma\\\",\\n    \\\"a-na-kam i-li5-a-lum x x\\\",\\n    \\\"x ma-na ku3-babbar s,a-ru-pa2-am\\\",\\n    \\\"ni-is-ha-su2 diri sza-du-a-su2\\\",\\n    \\\"sza-bu ku-nu-ki-a i-li5-a-lum\\\",\\n    \\\"na-asz2-a-kum ku3-babbar x x\\\",\\n    \\\"x x a-na s,e-er\\\",\\n    \\\"x x x-ma x x\\\",\\n    \\\"x ma-na ku3-babbar x x\\\",\\n    \\\"a-na x x x x\\\",\\n    \\\"i-na x x x x\\\",\\n    \\\"x x ku3-babbar x x\\\",\\n    \\\"x x x-ma a-na\\\",\\n    \\\"x x x x x\\\",\\n    \\\"x x x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"a-na x x x x x\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"x x x x x\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"x x x x x\\\",\\n    \\\"x x x x\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":\"I'm trying to identify an Old Assyrian tablet, probably from Kültepe, with a tall narrow shape, about sixteen lines on the obverse and six on the reverse. I'm working toward a plausible transliteration, starting with the opening formula of what looks like a letter.\\n\\nI'm drafting a plausible Old Assyrian letter, since I can't actually read the signs clearly. I'm starting with a guessed opening line and a few plausible lines of obverse text, hedging as I go.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm trying to identify an Old Assyrian tablet, probably from Kültepe, with a tall narrow shape, about sixteen lines on the obverse and six on the reverse. I'm working toward a plausible transliteration, starting with the opening formula of what looks like a letter.\\n\\nI'm drafting a plausible Old Assyrian letter, since I can't actually read the signs clearly. I'm starting with a guessed opening line and a few plausible lines of obverse text, hedging as I go.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":9728,\"completion_tokens\":990,\"total_tokens\":10718,\"cost\":0.117424,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.117424,\"upstream_inference_prompt_cost\":0.077824,\"upstream_inference_completions_cost\":0.0396},\"completion_tokens_details\":{\"reasoning_tokens\":527,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9728,
+    "completion_tokens": 990,
+    "total_tokens": 10718,
+    "cost": 0.117424,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.117424,
+      "upstream_inference_prompt_cost": 0.077824,
+      "upstream_inference_completions_cost": 0.0396
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 527,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725467-ArLjlge3ZjEAKmvjD5EG",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "I could not read this tablet securely from the photographs, so the transliteration below is a tentative reconstruction, not a verified reading. It looks like an Old Assyrian letter, and the line count (16 on the obverse, 6 on the reverse, rest blank) is approximate.\n\n```json\n{\n  \"obverse\": [\n    \"um-ma a-szur-i-di2-ma a-na\",\n    \"a-szur-na-da qi2-bi-ma\",\n    \"a-na-kam i-li5-a-lum x x\",\n    \"x ma-na ku3-babbar s,a-ru-pa2-am\",\n    \"ni-is-ha-su2 diri sza-du-a-su2\",\n    \"sza-bu ku-nu-ki-a i-li5-a-lum\",\n    \"na-asz2-a-kum ku3-babbar x x\",\n    \"x x a-na s,e-er\",\n    \"x x x-ma x x\",\n    \"x ma-na ku3-babbar x x\",\n    \"a-na x x x x\",\n    \"i-na x x x x\",\n    \"x x ku3-babbar x x\",\n    \"x x x-ma a-na\",\n    \"x x x x x\",\n    \"x x x x x\"\n  ],\n  \"reverse\": [\n    \"a-na x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x\",\n    \"x x x x\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 16.327425041701645
+}

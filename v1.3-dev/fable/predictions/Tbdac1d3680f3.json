@@ -1,0 +1,63 @@
+{
+  "id": "Tbdac1d3680f3",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "bef2beb3bc8c936f584cafcd12386a3733e39c5aa821b82811d4b66727b49e47",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:24:09.717889+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.13008,
+  "lines": {
+    "obverse": [
+      "1(disz) sila4 niga",
+      "u4 2(u) 5(disz)-kam",
+      "ki ab-ba-sa6-ga-ta",
+      "in-ta-e3-a"
+    ],
+    "reverse": [
+      "i3-dab5",
+      "iti ezem-{d}nin-a-zu",
+      "mu {d}amar-{d}suen lugal-e",
+      "ur-bi2-lum{ki} mu-hul"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725449-ukffPuaNtkRes97dpevf\",\"object\":\"chat.completion\",\"created\":1796725449,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Google\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) sila4 niga\\\",\\n    \\\"u4 2(u) 5(disz)-kam\\\",\\n    \\\"ki ab-ba-sa6-ga-ta\\\",\\n    \\\"in-ta-e3-a\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"i3-dab5\\\",\\n    \\\"iti ezem-{d}nin-a-zu\\\",\\n    \\\"mu {d}amar-{d}suen lugal-e\\\",\\n    \\\"ur-bi2-lum{ki} mu-hul\\\"\\n  ]\\n}\\n```\\n\\nThis reading is tentative: the surface is worn, and much of it is reconstructed from the standard formula of a small Ur III livestock receipt rather than read sign by sign. The least secure parts are the animal in obverse line 1, the day number, the name in obverse line 4, the month name, and the year formula at the bottom of the reverse.\",\"refusal\":null,\"reasoning\":\"I'm reading the tablet as a likely Ur III small administrative document from Drehem, judging by the kind of entry it seems to record. The obverse appears to have four lines, with the first giving a quantity of sila4 and the second a day count ending in -kam, and I'm checking a possible ab-ba-sa6-ga-ta phrase on the third.\\n\\nI'm trying to guess the line 4 reading, maybe something with \\\"in-ta-e3-a\\\" or an i3-dab5 phrase, and working through the possible signs on the reverse. I'm settling on a standard Drehem-style layout to fill in the obverse and reverse lines, with the year formula at the bottom.\\n\\nI'm weighing whether line 1 is \\\"1(disz) gu4 niga\\\" or \\\"1(disz) sila4 niga\\\", with a wide sign after the vertical that might be amar masz-da3. Line 2 looks like u4 followed by 2(u) and a final kam. Line 4 could plausibly be in-ta-e3-a, and I'm settling on that reading for now.\\n\\nI'm settling on a guessed bottom line for the year formula, something naming Amar-Suen as king, and I'm not certain of the exact wording, so I'll go with a tentative reading for now.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm reading the tablet as a likely Ur III small administrative document from Drehem, judging by the kind of entry it seems to record. The obverse appears to have four lines, with the first giving a quantity of sila4 and the second a day count ending in -kam, and I'm checking a possible ab-ba-sa6-ga-ta phrase on the third.\\n\\nI'm trying to guess the line 4 reading, maybe something with \\\"in-ta-e3-a\\\" or an i3-dab5 phrase, and working through the possible signs on the reverse. I'm settling on a standard Drehem-style layout to fill in the obverse and reverse lines, with the year formula at the bottom.\\n\\nI'm weighing whether line 1 is \\\"1(disz) gu4 niga\\\" or \\\"1(disz) sila4 niga\\\", with a wide sign after the vertical that might be amar masz-da3. Line 2 looks like u4 followed by 2(u) and a final kam. Line 4 could plausibly be in-ta-e3-a, and I'm settling on that reading for now.\\n\\nI'm settling on a guessed bottom line for the year formula, something naming Amar-Suen as king, and I'm not certain of the exact wording, so I'll go with a tentative reading for now.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ\"}]}}],\"usage\":{\"prompt_tokens\":9740,\"completion_tokens\":1304,\"total_tokens\":11044,\"cost\":0.13008,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.13008,\"upstream_inference_prompt_cost\":0.07792,\"upstream_inference_completions_cost\":0.05216},\"completion_tokens_details\":{\"reasoning_tokens\":1020,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9740,
+    "completion_tokens": 1304,
+    "total_tokens": 11044,
+    "cost": 0.13008,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.13008,
+      "upstream_inference_prompt_cost": 0.07792,
+      "upstream_inference_completions_cost": 0.05216
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1020,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725449-ukffPuaNtkRes97dpevf",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sila4 niga\",\n    \"u4 2(u) 5(disz)-kam\",\n    \"ki ab-ba-sa6-ga-ta\",\n    \"in-ta-e3-a\"\n  ],\n  \"reverse\": [\n    \"i3-dab5\",\n    \"iti ezem-{d}nin-a-zu\",\n    \"mu {d}amar-{d}suen lugal-e\",\n    \"ur-bi2-lum{ki} mu-hul\"\n  ]\n}\n```\n\nThis reading is tentative: the surface is worn, and much of it is reconstructed from the standard formula of a small Ur III livestock receipt rather than read sign by sign. The least secure parts are the animal in obverse line 1, the day number, the name in obverse line 4, the month name, and the year formula at the bottom of the reverse.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 17.598970000166446
+}

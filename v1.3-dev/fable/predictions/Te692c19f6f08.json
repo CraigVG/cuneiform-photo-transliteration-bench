@@ -1,0 +1,71 @@
+{
+  "id": "Te692c19f6f08",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "461f676db4d4471a014191fd2015cebe80de5cb8e419c312b4c7762128cd58e0",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:24:49.864293+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.107464,
+  "lines": {
+    "obverse": [
+      "a-na a-wi-il-{d}iszkur",
+      "qi2-bi2-ma",
+      "um-ma {d}suen-i-din-nam-ma",
+      "{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka",
+      "asz-szum sze-e-em sza ta-asz-pu-ra-am",
+      "x x x x x x",
+      "a-na x x x x",
+      "x x x x x",
+      "x x x [...]",
+      "[...] x x x"
+    ],
+    "reverse": [
+      "[...]",
+      "[...] x",
+      "[...] x x",
+      "x x [...] x x",
+      "la x x x x",
+      "x x x x x"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725490-2ZtKe8dPw9aUUj4FbOsr\",\"object\":\"chat.completion\",\"created\":1796725490,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"a-na a-wi-il-{d}iszkur\\\",\\n    \\\"qi2-bi2-ma\\\",\\n    \\\"um-ma {d}suen-i-din-nam-ma\\\",\\n    \\\"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\\\",\\n    \\\"asz-szum sze-e-em sza ta-asz-pu-ra-am\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"a-na x x x x\\\",\\n    \\\"x x x x x\\\",\\n    \\\"x x x [...]\\\",\\n    \\\"[...] x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"[...]\\\",\\n    \\\"[...] x\\\",\\n    \\\"[...] x x\\\",\\n    \\\"x x [...] x x\\\",\\n    \\\"la x x x x\\\",\\n    \\\"x x x x x\\\"\\n  ]\\n}\\n```\\n\\nThis is a best-effort reading and much of it is uncertain. The obverse looks like an Old Babylonian letter: the address and greeting formula in lines 1–4 are legible in outline, but the personal names in lines 1 and 3 and the whole of line 5 are tentative. From line 6 onward I could not read individual signs with confidence and have marked them with x. The reverse is badly damaged, with only traces surviving in the last few lines.\",\"refusal\":null,\"reasoning\":\"I'm looking at what seems to be an Old Babylonian letter, with the obverse opening in the usual greeting formula. I'm trying to make out the first few lines, including a possible personal name and a line naming the gods Shamash and Marduk.\\n\\nI'm settling on a best-effort reading of the obverse: about nine or ten lines, opening with the address and the greeting formula. The reverse is mostly broken, so I'll fill in the readable fragments and accept some guesswork there.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at what seems to be an Old Babylonian letter, with the obverse opening in the usual greeting formula. I'm trying to make out the first few lines, including a possible personal name and a line naming the gods Shamash and Marduk.\\n\\nI'm settling on a best-effort reading of the obverse: about nine or ten lines, opening with the address and the greeting formula. The reverse is mostly broken, so I'll fill in the readable fragments and accept some guesswork there.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"CAQSzAkKEAgUGAI4AUIIdGhpbmtpbmcSDDZMMadxOI0CjkpwShoMCgj0YRi9zHosjZrvIjD3uKz53mLyU4pdTPmRHi9clgdcWsjny5He8z/6VnUfjPdhnB27plwC5vCjDdqBAPMq6QjwSaUlY1PryGnP5AnmESEb/OBlrh3pxz6dzKycHkso4+vGIENCg9tMuRAWaK6zVt1IzUv6YAVfmSd+cOPjvuDHUk1OjoAUNZ/B8vcBOiEXHatWWfvqiJ+whdCMu0j3aGJnxox4OeYjxsBBtcNSsEINK1bLR5g4UoyUFtR87+EQ8XOqw0/9Aknh1+KCPPZ4zCfRAzMIrpfOxyMHLYo7d5Hq6Bj043asNbc/Y/CcKqFDrA5EBLL8YxJBWGTBPThwcP6uKPvtMjIuc5NoAoar14QUjHQlm6C012IPml+nGgukd7bhWqCusQlnr3H5lB3M/ZAfLu9gOiwwR5bnmG/rbTophAs9bH/Rd2cFjGI4gqscWv7cz6qO0r/MQngd++GE0XgsskFy2B/r7HcojDLfltM9Q657S5fUXBCaiwjtSkTks1+7mVfLPRrsaIh05Nj67ox9l0gWsRzU+JzpvWe+oWhEdZlgdqy3vWwQ3kJ4DwpiqvJMzh67SdUu5h+ahj1xts3P/EWaPds7su1QtliBhD1YL338vNZClXwAMcrRAYBg/vh/cQF9wj5QqlrQ/3BAmzICXieD2UGgXCI9cENh52e/r4vkNc16Hqs2YludYBi6wqxpF96lKuJhKh99nODS9lRQ5zX7I7XC/g+w5+OGISHgntgHKKoC6EJDDjFsv8bvP+YeS7AO0lv+1jtbMwYo4TniWeKXhOb0E8RBZlJp6SEbh8iiwH/5kxZMqdwoV9LE6xO6ocABXMAPDsSIklRsjRXdJIfoMPaIl/uvXcbImE9mOi15zcLQFRF/myg5d7ZhFyBl+nTreY+mchmBmo0coskGYTxfEnOsovS68DSkp8LIjdT1gsbgkc7qPO0ik2+ziVMmUPIQfg9Jet/He6kSlheuHjT3y3t+scB6ddiqlbedL2V7KMSMoxZJYXXmu4lQ5Y2N3Fy78Q/k5D5VES+7B1okYjknZQVKv/403XETIlQbLuRAYFmulLEnIIiJQ5FaEdZjVp3EUx9Esn13pxgfvjTXl3twZDFHROu2IzkE1UtfO+XBye4ZALxrd6QL1RqzyVdjw/IcSnk8h1zpYj1Scmzgz/6WxQ9oSce1ZQtsIR4uH33arDMsiv97cZkH6JRFEJOJtr/6SB4R/R7PRTFXT/ObvfMAjJNvfdPtNcs1h1QDSJN4RO3lZKjndOvJ4BmVkO9Llm2Rxm9mwggdXCQh+jjh810nJVVi6HE/6G1TcUqQjTvVKaEnT2byr6rOr6/b9iBjLmGI0AP4MsWwZbKcZUjLHYf9U0kgx4J6Uq6UyX95RiOkKbJMgQp+io29iV70ZaLSUS7+4o8EdRrJXD2yxDFpV7jrypLph9yHv2iEkMi05INfonpUXMwXhnq+z+WGb+BaHTRWLkIT26GH2VBrFFs+/gKEYb6lvhlkA5RpLOAWoxpLUmrCJnuWpJq8mKllossgDmKu6ZcdooE0t63psRWWKDqRfSRv2wzKF9D6fSzpKsQTm93djQpiGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":9713,\"completion_tokens\":744,\"total_tokens\":10457,\"cost\":0.107464,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.107464,\"upstream_inference_prompt_cost\":0.077704,\"upstream_inference_completions_cost\":0.02976},\"completion_tokens_details\":{\"reasoning_tokens\":343,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9713,
+    "completion_tokens": 744,
+    "total_tokens": 10457,
+    "cost": 0.107464,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.107464,
+      "upstream_inference_prompt_cost": 0.077704,
+      "upstream_inference_completions_cost": 0.02976
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 343,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725490-2ZtKe8dPw9aUUj4FbOsr",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"a-na a-wi-il-{d}iszkur\",\n    \"qi2-bi2-ma\",\n    \"um-ma {d}suen-i-din-nam-ma\",\n    \"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\",\n    \"asz-szum sze-e-em sza ta-asz-pu-ra-am\",\n    \"x x x x x x\",\n    \"a-na x x x x\",\n    \"x x x x x\",\n    \"x x x [...]\",\n    \"[...] x x x\"\n  ],\n  \"reverse\": [\n    \"[...]\",\n    \"[...] x\",\n    \"[...] x x\",\n    \"x x [...] x x\",\n    \"la x x x x\",\n    \"x x x x x\"\n  ]\n}\n```\n\nThis is a best-effort reading and much of it is uncertain. The obverse looks like an Old Babylonian letter: the address and greeting formula in lines 1–4 are legible in outline, but the personal names in lines 1 and 3 and the whole of line 5 are tentative. From line 6 onward I could not read individual signs with confidence and have marked them with x. The reverse is badly damaged, with only traces surviving in the last few lines.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 10.761247624643147
+}

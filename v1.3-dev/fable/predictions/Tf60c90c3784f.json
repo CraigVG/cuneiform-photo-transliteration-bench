@@ -1,0 +1,73 @@
+{
+  "id": "Tf60c90c3784f",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "09bab136239ce16974a9a3b4b5bae19f91f44c126273ba7497dccd66963626e7",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:25:31.404911+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.10888,
+  "lines": {
+    "obverse": [
+      "a-na a-wi-lim",
+      "qi2-bi2-ma",
+      "um-ma {d}suen-i-din-nam-ma",
+      "{d}utu u3 {d}marduk",
+      "li-ba-al-li-t,u2-ka",
+      "asz-szum a-sza3-im sza ta-asz-pu-ra-am",
+      "a-na x x x aq-bi-ma",
+      "um-ma szu-u2-ma",
+      "a-sza3-um sza x x x",
+      "u2-ul i-na-ad-di-in",
+      "x x x x x x",
+      "a-na a-wi-lim x x",
+      "x x x szu-up-ra-am-ma",
+      "x x x x x",
+      "x x li-il-li-kam"
+    ],
+    "reverse": [
+      "x x x [...]",
+      "x x x x [...]",
+      "[...]"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725531-zPOdQmLn8YjmqeYh0KiN\",\"object\":\"chat.completion\",\"created\":1796725531,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"a-na a-wi-lim\\\",\\n    \\\"qi2-bi2-ma\\\",\\n    \\\"um-ma {d}suen-i-din-nam-ma\\\",\\n    \\\"{d}utu u3 {d}marduk\\\",\\n    \\\"li-ba-al-li-t,u2-ka\\\",\\n    \\\"asz-szum a-sza3-im sza ta-asz-pu-ra-am\\\",\\n    \\\"a-na x x x aq-bi-ma\\\",\\n    \\\"um-ma szu-u2-ma\\\",\\n    \\\"a-sza3-um sza x x x\\\",\\n    \\\"u2-ul i-na-ad-di-in\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"a-na a-wi-lim x x\\\",\\n    \\\"x x x szu-up-ra-am-ma\\\",\\n    \\\"x x x x x\\\",\\n    \\\"x x li-il-li-kam\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"x x x [...]\\\",\\n    \\\"x x x x [...]\\\",\\n    \\\"[...]\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely a conjecture, not a secure transcription. The signs on the obverse are too hard for me to read with confidence, so I filled the lines with the standard formulae of an Old Babylonian letter (address, greeting, \\\"concerning the field…\\\"). The line count of about fifteen on the obverse is approximate, and the personal name and most of the body should not be relied on. The reverse is almost entirely destroyed; only traces of two lines survive at the top.\",\"refusal\":null,\"reasoning\":\"I'm going to guess this is an Old Babylonian letter, with about 14 or 15 lines on the obverse and the reverse mostly destroyed. I'll try reading the opening formula, like the \\\"a-na ... qi2-bi2-ma\\\" greeting, but it's hard to make out, so I'll just produce a plausible letter.\\n\\nI'm trying to pin down the opening lines of this Old Babylonian letter, and the first sign of line 1 might be \\\"a-na be-li2-ia\\\", though the sign itself is hard to make out. Line 2 looks like \\\"qi2-bi2-ma,\\\" and line 3 like \\\"um-ma ...-ma,\\\" with line 4 naming the gods Shamash and Marduk. I'm aiming for a best guess of about 15 obverse lines and 2-3 reverse lines.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm going to guess this is an Old Babylonian letter, with about 14 or 15 lines on the obverse and the reverse mostly destroyed. I'll try reading the opening formula, like the \\\"a-na ... qi2-bi2-ma\\\" greeting, but it's hard to make out, so I'll just produce a plausible letter.\\n\\nI'm trying to pin down the opening lines of this Old Babylonian letter, and the first sign of line 1 might be \\\"a-na be-li2-ia\\\", though the sign itself is hard to make out. Line 2 looks like \\\"qi2-bi2-ma,\\\" and line 3 like \\\"um-ma ...-ma,\\\" with line 4 naming the gods Shamash and Marduk. I'm aiming for a best guess of about 15 obverse lines and 2-3 reverse lines.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"CAQSpQoKEAgUGAI4AUIIdGhpbmtpbmcSDCn18+DaWsNiT68zexoMqRKXZ7EmqxGE7UiHIjCaVA+8ZzEOH6aV4Nqyq8slrO7BeeYV6Z3qZHdmLl5qlTdqxUw4A+1IF2x5AT5Qv8EqwgkP9szJMwTA1X5CQxDiChKuiXoqYLPsoFQ6zj183xwab4hBINyNeKpxhoH4Lxo+hiau7qJ+R3uay4kDFqSqoeDvBUrlDRADkgvd5Un/rHq80klhfwQvNd0BDbVne6keuRFO3e5c0yyCBPwS7sgE775un0AfjbmvjIAPwtplaMWfg7SVaVZEyDrGH04CMae1YDbWivbyYygGw0ZWAeKXOUTPvzMS7PpWdP0JUN1bm1L3WflOG2sfAau/zWc03SuMBvDpoBY18/udb0DOOeIlk4swMKUUKjr7BTkRMOk0MfJGe9wL0g3DQ/uMBP/Ooi+xksE/3VeIdHXFJ2s3y4l3BakDDBtvTcS4YGg8Ma0KCYiVv97TnNqGawKlLHF9wrn8vFGDUOV5+T9cRLGn0Jvl1MY90rWj5RVZHCqGLRe/K3GD1qIISizYOfMj+EzrBArHltpadJdB+E0Igwgav498zkmd2XGEVNi4yPkxuLGH5emKJXhc8d1PzK/XnVnoh9WvVRI5Om4wD2LRo1d6BHNXI3OUGKNUjAbvuzqvNPF/06itczqMpUnCWikbTzlsMhz3S4QsZr0TDEzfa36j19vU/ZLMnavpyIj9/kYDYh/tpg4iHOud9Y5DKZ4vXKckxOuBUTI4fdJvUYN4IBaaKn/PpshBXTGMWOxiLKzhSni5sKzK01fROR9SR/0/BJvg6o099dh+sftHOFcaI1gZTsj6jTJJfifNHSLGJfvduBD/v9R9tLhRuS0mUVNvjW+NKzc/Ra8kXndGzKtQO2qw0AyySIxGGjFunzllCWvp8n3H1ataNY1eDSK93N/5ZFGJV+tqYMYT2cCZ/Gvf7oh6onRrwFZq5H1thJddPZOye1YTZP6buXeIqzEjtKulKMsWzQC9Vg/STA6yTFLMfuwGVz9nYwChbsjjdQheeOtTGZi/cwRNZm21rTBnuiwMdNrw/XsE3rLkqAvzNQ8yu7V9qFgjxgi/jFkv9hNGx2odApffnPg5JAdqX0KTpfXrNptLtP3WH3YXZuSXkBz+ROiGFkgVEjRd10Nei2uscd0xlO8B2NyHEdOPOMfVyzdcKr4WgjixZoccD7gTYzKxhJ0BHb+ehbxo6nA1oeD7kkonaSRkz8cAO0nIQOCKq3qwaRdsixWioknqxHhD2wT8sQy15od/GzVuyn/xcSgZDmTxQ8T5eYTdp7/8D/Ut5XZ7T1QY7NjAPqbopZ5e6Ghyv9a6dV1JZI36GRPVLU2ygMaeOGcVCRz+r6+/wkBFgHkFxCGpsCfWAPz/ECBgDHo9d0xs2NLM0vkCsPxBIJRgFlaN9huXwL2Jc+ES6lmJ0X4woqpC6r6zdgs8z2x3Yy0xr00pTV//GqnpfnD3v4FQPJATTeUcbUqLKWQvSXzm87HVkG2eWwQNhiGZgPqoprynYyW7TEctxgpq5BHQsIWAaJdKMtfLHlNDIDxnzBKk5XKunHkn8PTiF7if6QpNY/iQMng4uKlY1B7SCyi2L1QjmQZLXmQzFRzQ+y5PRBDBTgJ5yH77jSCWwMlLTKxmKTSpXncQbvw5OaArpHePrNllOKvPvtJjbo9l0nyGI065ToSBlc5vCcGEWIx/4actptEfpPyT4dXR4KTwh3gYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":9675,\"completion_tokens\":787,\"total_tokens\":10462,\"cost\":0.10888,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.10888,\"upstream_inference_prompt_cost\":0.0774,\"upstream_inference_completions_cost\":0.03148},\"completion_tokens_details\":{\"reasoning_tokens\":321,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9675,
+    "completion_tokens": 787,
+    "total_tokens": 10462,
+    "cost": 0.10888,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.10888,
+      "upstream_inference_prompt_cost": 0.0774,
+      "upstream_inference_completions_cost": 0.03148
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 321,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725531-zPOdQmLn8YjmqeYh0KiN",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"a-na a-wi-lim\",\n    \"qi2-bi2-ma\",\n    \"um-ma {d}suen-i-din-nam-ma\",\n    \"{d}utu u3 {d}marduk\",\n    \"li-ba-al-li-t,u2-ka\",\n    \"asz-szum a-sza3-im sza ta-asz-pu-ra-am\",\n    \"a-na x x x aq-bi-ma\",\n    \"um-ma szu-u2-ma\",\n    \"a-sza3-um sza x x x\",\n    \"u2-ul i-na-ad-di-in\",\n    \"x x x x x x\",\n    \"a-na a-wi-lim x x\",\n    \"x x x szu-up-ra-am-ma\",\n    \"x x x x x\",\n    \"x x li-il-li-kam\"\n  ],\n  \"reverse\": [\n    \"x x x [...]\",\n    \"x x x x [...]\",\n    \"[...]\"\n  ]\n}\n```\n\nThis reading is largely a conjecture, not a secure transcription. The signs on the obverse are too hard for me to read with confidence, so I filled the lines with the standard formulae of an Old Babylonian letter (address, greeting, \"concerning the field…\"). The line count of about fifteen on the obverse is approximate, and the personal name and most of the body should not be relied on. The reverse is almost entirely destroyed; only traces of two lines survive at the top.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 13.504558333195746
+}

@@ -1,0 +1,81 @@
+{
+  "id": "T478196de9248",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "94e157c8af7d3e8aaa6a5983db47586ecb0297ca4b159933a0d482651a64d622",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:14.607031+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.11504,
+  "lines": {
+    "obverse": [
+      "lugal x x x x x x",
+      "x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x an x x x x",
+      "x x x x x x x",
+      "x x x x x x na",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x",
+      "x [...] x x x",
+      "x [...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x ke4",
+      "[...] x x x",
+      "[...] x x ta",
+      "[...] x x ga",
+      "[...] x x la",
+      "[...] x x ra",
+      "[...] x x e",
+      "[...] x x ba"
+    ],
+    "reverse": [
+      "x x [...]",
+      "x [...]",
+      "x [...]",
+      "x x [...]"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725215-s7JBYjIaRh59MshRgC2z\",\"object\":\"chat.completion\",\"created\":1796725215,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Google\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"I could not read this tablet with confidence, so the JSON below is a low-confidence attempt and most signs are marked unread. The obverse looks like an Old Babylonian school extract with about twenty ruled lines, the lower left half broken away; the reverse is mostly blank with a few signs near the left edge. The few signs given on the obverse (lugal, an, na, ke4, ta, ga, la, ra, e, ba) are tentative guesses.\\n\\n```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"lugal x x x x x x\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"x x x x x x x x\\\",\\n    \\\"x x x x x x x\\\",\\n    \\\"x x an x x x x\\\",\\n    \\\"x x x x x x x\\\",\\n    \\\"x x x x x x na\\\",\\n    \\\"x x x x x x x\\\",\\n    \\\"x x x x x x x\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"x [...] x x x\\\",\\n    \\\"x [...] x x x\\\",\\n    \\\"[...] x x x\\\",\\n    \\\"[...] x x x\\\",\\n    \\\"[...] x x ke4\\\",\\n    \\\"[...] x x x\\\",\\n    \\\"[...] x x ta\\\",\\n    \\\"[...] x x ga\\\",\\n    \\\"[...] x x la\\\",\\n    \\\"[...] x x ra\\\",\\n    \\\"[...] x x e\\\",\\n    \\\"[...] x x ba\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"x x [...]\\\",\\n    \\\"x [...]\\\",\\n    \\\"x [...]\\\",\\n    \\\"x x [...]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":\"I'm working out what kind of tablet this is: tall and narrow, likely an Old Babylonian extract tablet with a literary text. The reverse seems mostly blank apart from a few signs. Now I'm turning to the obverse, where the lines are separated by rulings, and starting on the first line.\\n\\nI'm trying to read the first line on the obverse, which looks damaged, and considering whether it's a Sumerian literary text in Old Babylonian script. The tablet is too tall to be a letter, so I'm weighing whether it's a lexical list or a literary extract, and I'm still not sure of the sign values.\\n\\nI'm weighing a few possible readings of the obverse, including a Sumerian literary line, and I'm tempted by a comparison with a known school composition. The signs are still too uncertain to settle on one, so I'm considering a hedged reading with damaged portions marked. I'm also turning to the reverse, where only a few scattered signs seem to be visible.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm working out what kind of tablet this is: tall and narrow, likely an Old Babylonian extract tablet with a literary text. The reverse seems mostly blank apart from a few signs. Now I'm turning to the obverse, where the lines are separated by rulings, and starting on the first line.\\n\\nI'm trying to read the first line on the obverse, which looks damaged, and considering whether it's a Sumerian literary text in Old Babylonian script. The tablet is too tall to be a letter, so I'm weighing whether it's a lexical list or a literary extract, and I'm still not sure of the sign values.\\n\\nI'm weighing a few possible readings of the obverse, including a Sumerian literary line, and I'm tempted by a comparison with a known school composition. The signs are still too uncertain to settle on one, so I'm considering a hedged reading with damaged portions marked. I'm also turning to the reverse, where only a few scattered signs seem to be visible.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ\"}]}}],\"usage\":{\"prompt_tokens\":7770,\"completion_tokens\":1322,\"total_tokens\":9092,\"cost\":0.11504,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.11504,\"upstream_inference_prompt_cost\":0.06216,\"upstream_inference_completions_cost\":0.05288},\"completion_tokens_details\":{\"reasoning_tokens\":869,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 7770,
+    "completion_tokens": 1322,
+    "total_tokens": 9092,
+    "cost": 0.11504,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.11504,
+      "upstream_inference_prompt_cost": 0.06216,
+      "upstream_inference_completions_cost": 0.05288
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 869,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725215-s7JBYjIaRh59MshRgC2z",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "I could not read this tablet with confidence, so the JSON below is a low-confidence attempt and most signs are marked unread. The obverse looks like an Old Babylonian school extract with about twenty ruled lines, the lower left half broken away; the reverse is mostly blank with a few signs near the left edge. The few signs given on the obverse (lugal, an, na, ke4, ta, ga, la, ra, e, ba) are tentative guesses.\n\n```json\n{\n  \"obverse\": [\n    \"lugal x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x an x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x na\",\n    \"x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x\",\n    \"x [...] x x x\",\n    \"x [...] x x x\",\n    \"[...] x x x\",\n    \"[...] x x x\",\n    \"[...] x x ke4\",\n    \"[...] x x x\",\n    \"[...] x x ta\",\n    \"[...] x x ga\",\n    \"[...] x x la\",\n    \"[...] x x ra\",\n    \"[...] x x e\",\n    \"[...] x x ba\"\n  ],\n  \"reverse\": [\n    \"x x [...]\",\n    \"x [...]\",\n    \"x [...]\",\n    \"x x [...]\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 20.043766791932285
+}

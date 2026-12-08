@@ -1,0 +1,62 @@
+{
+  "id": "Taee7d1571e9c",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "f026c75ec573826ab96c3b3b64536a43173a029c2298c5fba7f7403c91203bb6",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:23:33.875837+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.13584,
+  "lines": {
+    "obverse": [
+      "2(u) gurusz u4 1(disz)-sze3",
+      "kab2-ku5 a-sza3 x x",
+      "x x gub-ba",
+      "ugula lu2-{d}szara2",
+      "kiszib3 x x x"
+    ],
+    "reverse": [
+      "mu {d}amar-{d}suen lugal-e",
+      "ur-bi2-lum{ki} mu-hul"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725414-Tb9ckTYBVKTY4uZeup0K\",\"object\":\"chat.completion\",\"created\":1796725414,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"2(u) gurusz u4 1(disz)-sze3\\\",\\n    \\\"kab2-ku5 a-sza3 x x\\\",\\n    \\\"x x gub-ba\\\",\\n    \\\"ugula lu2-{d}szara2\\\",\\n    \\\"kiszib3 x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"mu {d}amar-{d}suen lugal-e\\\",\\n    \\\"ur-bi2-lum{ki} mu-hul\\\"\\n  ]\\n}\\n```\\n\\nThis reading is low-confidence: the surface is worn and much of it is reconstructed from the usual pattern of a small sealed labour receipt rather than read sign by sign.\\n\\n- **Obverse line 1:** the count could be 2(u) or 1(u) 2(disz).\\n- **Obverse lines 2–3:** the field name is not legible; \\\"kab2-ku5 a-sza3\\\" and \\\"gub-ba\\\" are expected formula, not clear readings.\\n- **Obverse lines 4–5:** \\\"ugula\\\" and \\\"kiszib3\\\" fit the opening signs, but the personal names are uncertain or unread.\\n- **Reverse:** only the two lines below the seal impression are given, and the year name is a guess from faint traces; another year formula is quite possible.\",\"refusal\":null,\"reasoning\":\"I'm looking at a small Ur III tablet with a seal impression on the reverse and about five lines on the obverse. I'm starting to work through line 1, which seems to read as \\\"2(u) gurusz u4 1(disz)-sze3,\\\" though the wedges at the left are still uncertain.\\n\\nI'm working through the rest of the obverse, guessing at the lines after line 1: a line about a field and its guarantor, then an official's name and a seal. I'm also trying to reconstruct the reverse, where a year name seems to start with \\\"mu\\\" and probably ends with a \\\"ba-hul\\\" type form. I'm settling on a tentative reading, though most of the signs remain uncertain.\\n\\nI'm going back over the tablet's opening sign and settling on \\\"2(u) gurusz u4 1(disz)-sze3\\\" for line 1, though the left-hand wedges are still unclear. I'm then picturing line 2 as something like \\\"kab2-ku5 a-sza3 ... gub-ba,\\\" with line 4 starting with the cross-shaped \\\"ugula\\\" sign.\\n\\nI'm settling on the reverse reading now, guessing at the year name as \\\"mu {d}amar-{d}suen lugal-e ur-bi2-lum{ki} mu-hul\\\" over two lines, though it's only a guess.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at a small Ur III tablet with a seal impression on the reverse and about five lines on the obverse. I'm starting to work through line 1, which seems to read as \\\"2(u) gurusz u4 1(disz)-sze3,\\\" though the wedges at the left are still uncertain.\\n\\nI'm working through the rest of the obverse, guessing at the lines after line 1: a line about a field and its guarantor, then an official's name and a seal. I'm also trying to reconstruct the reverse, where a year name seems to start with \\\"mu\\\" and probably ends with a \\\"ba-hul\\\" type form. I'm settling on a tentative reading, though most of the signs remain uncertain.\\n\\nI'm going back over the tablet's opening sign and settling on \\\"2(u) gurusz u4 1(disz)-sze3\\\" for line 1, though the left-hand wedges are still unclear. I'm then picturing line 2 as something like \\\"kab2-ku5 a-sza3 ... gub-ba,\\\" with line 4 starting with the cross-shaped \\\"ugula\\\" sign.\\n\\nI'm settling on the reverse reading now, guessing at the year name as \\\"mu {d}amar-{d}suen lugal-e ur-bi2-lum{ki} mu-hul\\\" over two lines, though it's only a guess.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"CAQS1BMKEAgUGAI4AUIIdGhpbmtpbmcSDAbbU4WJ+KJecP0R0BoMHqT9uV53TVQMf8c3IjCLGYDeU7h1RxLTtoTLaVO7gDNl5s9b0qL+ZdZ14f/RxUzNrqSKE2vOTdW0P75fEMMq8RJ+W3CbG2hXdL/YNrRjC5HJMeixMF88UmzUSL6kRhgKkqyCMW53Jk+tex499h3Eyrc95AWefjqZqO1yq/sEdLKEKdsy46Fz92LoIfM4Va3uQ/k4rhYVjWLoEL7lGG9+qBeODkTFUexLA0fFw4NKNhQqdyNwiRhAcMNZaIJXUQr+xBT9AdTRGM9qMsuTK0cSI0fARotmnkmNrdYUo598i4dcCrWQiTegZAMsYo/xtUPS0CEZZEzi+Uz+TUWNRHJdxo5GiM4xIC3ypot6npMCsLIkOtNtlnRkBW0U7Y39EolFY8zm41smZufbb0u5I50QHI4Kbvn9GM2Oir9N0bBehefqdJ5ykYrQ80M114YR+d4BJXTv8T+wHdrum/9ItlGMjAW0ySbqovPLRSnXHGqR6YjIDDL/wgXLUYe4Vlgj3XQ8z7Goix8KE1NQ/GxEuj4q3G8YhoSAXggmi5zlor6EVlDaGnjeRm+snnNKCSOyMpV0C8Cw38T2sAhEYyt2/hzHsCdEG1DoGjriGWENwPiXgh38kllJyBbnD6X6i51yO0YoIFUTXyan8Q3n7qEONJO6MTqS7A703xkwp9hBT5g8qEJjOTkJtSH2Y87bbMk4iFywzXRGySBd4G2XPnh/4Yl6TMI4IlpzRLeRQRzR0/yGrPj4Jsxq8hEepx1qahJZwBHnZXbhfx/8xAIcQTCFJ040BdwddwFrQV9cMwhWsB+O172yrm25TtHTra43qNI+/Xk9I3fnE7nNf/yPwmGEbcU/b5BdAYxuzwK1olY8q0KxnDUiOIy41pNP1AnKRf7rpvDPtpL0Zaeguq5HOAK2ovdrAMF5Ll6/BxyfHtvJIqTR9ZPuNzbRAVpfY+MmT68/z3DCaVh2NSFtc4FakWZiJMyLZ1hE6Y8q7aPZH6p89lNkOdn7qZIxTvQCeYKJ5OF+ecfDvTBUU4s0pHDDZFtMPc5SG+A20DztXm/FURbL4PaNKdacOnrIW4e98Ao/PjbIie2An1nA9m/O1X9hZwPli9hRmwUsleICr8FA9hcUja7OI6LLZl3GxUhgUWv5XqEmD82OiuphHBofMTW3aBR4dMfvHPckm4AX1TIGtgJURP7Tcwc6OmxSLxfSHufZCNrLeQTvmYdmhkykChRTLR2cXAIK0/EVTdw2XMqkv3uSDBhFvhTWeRjlSi4MqWe0pw8+HNLEzLtfSdGsPXLa7rwvfgiXWISF8dvu7lcEr0AjV4pwGvXZA+fPKG2RAf08VBG7YAn6PK9j5gOeAJ5wyJOLUY2Zi2bTD7DkiZFWaPOFZzjN6w19fDTfmgxN4OSdOBTowr4I6QoHtlsuSEROZcpt6kQV1qaYpsBTsRlPJuSE3aHwp0+WRmEQEY2T0+0G0F9QfSMfFhCzMgF+TTiPhOu37M9ATQJVu3BQV8Z+AgA+FzHnfqADME76Da8428OqONh+/oEXHaLuXHTr+ivTzXizIl24k7eB9HT3KPdE4oP8bbtUTs4N4504yMYP+fJhI/jcMjNWnB+/sMh5CF1ztG4O3XklWgpqt6oqpXlE6r6u5EE7xL+jcrVWu8GBcx2AAV6VECCVPCYhCvvjcZYbernDPCTBDDvr7+X5zA7LAA4VvWirYgnDzH1ZIFxpBJ/4v9ldQIdHq70eGefVjnDQhRMZ7RqXOKAJea6Ono+NI8mqlbIUBDLJduEbOKMp5qFbYwFNPlEV7Bt/XcR7gOhsdvLTDLRyHFTLxzCBXZVZh6KhL3FDW2veIupm9/e1NuW4je7P37HDaBb3TDtA4fc3k9+fBMCvkTMTDi3CJYF7PPN/TNgTsvRanlQIW5ko0vgNmfCW9bPLDg3el0p0mWrGM7FxTR4pPDz3wZKi/TBzvSeYeeqsFP+82xuah7YyYIwfQRSJcvv31F/+hbYFaYWkddv3YCnP0aaM9yZh3/Qc4bYYH5DBGRS6Oyl5yWeHQlJ8xQ2Ep3w2lqXCGjesmskxwiV5hzmTq18pP0WIxXNsCn/2MvrWerCjvQRQJZrybsuiu5N4VCdMs1sqws69aSrpQnW7M4qpPNTH+4H4oWARMurWTPIP6oZ3WhKaSWMVnsaTiz+BsCvkMvnfrAg3TwnRKnX0klO6hF7qC/xfNBqlQFdK5D+EgeqfOFTeKKhTyGS8sCHaNSD6IpaehpPli58jBG5h1w1m3saD/0VibKIE3EbtucCgdqnwgGnU7wbvK0JtGxxP13HA8kG6GppwujOItDNT1j8J6gEyJGSkUcHtUokvCmGZ6kcYiWzYZ4gDZMDNKgK2Dc+hZLAMPYaemP4XbI/gt6wzjYVPufriIDH+AADPNgTF59aIw1dt0k1y67cONgl2xAkLdyJvXDCsvZqCm3bHhjSsDcVT5Hcmtd2x/puiOf7OIzy5lRXopF9GuX0GcgQiLgsaXoWSprBMH/ukxJr1quklvCnMkkDm6rXd8srRqAMNjOkKq6/ams973FJnTG1TEljMfSpwYoItEmJrN+mCMnpVbhG2DT1vKb1bDz7GvZcW14VklYRUMSlO1lfOkLX8QvcpJhpnk2zlLEDSTjt9JQ0AAa7IYwtDZn/dtwNAsWu4BuIsyrKyGHih07iqElpAwoUukhvqlYsuEXTZeRemq88Mq1cVALlvmQJU0t/dykbut4iDL358f/xq/RTW1kMEUIjSIeVjIIND/PM5xbfIbiIriOGBf692lc+CItC0JmyL071jSsvONlITJ1W90hwvndqVbcmTvI2tmNExYhiV9ap9PKz6AM9NlEAErswKxCVfTUF6irL+JAew0AZJkK3HCoi05TyaoYls8/wbzkx/QAH2HNH0LiLxkej4JDumD+Vd4JZgFSVM85G+6ShAcqiZmJOcyLOMeCFh0ruhrlEGjaPtk4rb0kieJ71SpSnw4oftnzHQsURnEeUC1+VCoJz6UjQFsBTE00OFTYmNeIM+3pRS45ouVKpOzHdy9w4p1lFzr/pW9Udph+Prc1deoMlQTfMCK34e5YqzX6TDM6uMTsCV/fsBsnlkppq7GhEpmlg8+H+960/HD9g3EqM+isOGuv5f2DheQ2ImleQ1v32hBAbXVFiTNmNlprZ1jml3o6sLKSB4dnBX+JSr4I32UdWOEfx+8RWcr3ciFPFDx0FiMNbPe1TFleQl9ZTTt39UiNw5JJw2cVjRycurj/sfGzWK8jgzpjg4ohdnhwweRIiUa1jU29PqZLljl0gYnPMVTgV4CO/dIBgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":9735,\"completion_tokens\":1449,\"total_tokens\":11184,\"cost\":0.13584,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.13584,\"upstream_inference_prompt_cost\":0.07788,\"upstream_inference_completions_cost\":0.05796},\"completion_tokens_details\":{\"reasoning_tokens\":1043,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9735,
+    "completion_tokens": 1449,
+    "total_tokens": 11184,
+    "cost": 0.13584,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.13584,
+      "upstream_inference_prompt_cost": 0.07788,
+      "upstream_inference_completions_cost": 0.05796
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1043,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725414-Tb9ckTYBVKTY4uZeup0K",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"2(u) gurusz u4 1(disz)-sze3\",\n    \"kab2-ku5 a-sza3 x x\",\n    \"x x gub-ba\",\n    \"ugula lu2-{d}szara2\",\n    \"kiszib3 x x x\"\n  ],\n  \"reverse\": [\n    \"mu {d}amar-{d}suen lugal-e\",\n    \"ur-bi2-lum{ki} mu-hul\"\n  ]\n}\n```\n\nThis reading is low-confidence: the surface is worn and much of it is reconstructed from the usual pattern of a small sealed labour receipt rather than read sign by sign.\n\n- **Obverse line 1:** the count could be 2(u) or 1(u) 2(disz).\n- **Obverse lines 2–3:** the field name is not legible; \"kab2-ku5 a-sza3\" and \"gub-ba\" are expected formula, not clear readings.\n- **Obverse lines 4–5:** \"ugula\" and \"kiszib3\" fit the opening signs, but the personal names are uncertain or unread.\n- **Reverse:** only the two lines below the seal impression are given, and the year name is a guess from faint traces; another year formula is quite possible.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 19.045567375142127
+}

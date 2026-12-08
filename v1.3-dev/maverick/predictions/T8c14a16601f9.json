@@ -1,0 +1,69 @@
+{
+  "id": "T8c14a16601f9",
+  "system": "meta-llama/llama-4-maverick",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "837d940aecc912b765cc33942a330d3fee21fd29882e3a6b906c994f4622c4df",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:32:25.559559+00:00",
+  "reserved_usd": 0.18554879999999999,
+  "counted_input_tokens": null,
+  "cost_usd": 0.00194946,
+  "lines": {
+    "obverse": [
+      "1(u) 4(disz) sila3 kasz",
+      "1(u) 4(disz) sila3 ninda",
+      "1(u) 4(disz) sila3 zu2-lum",
+      "1(u) 4(disz) gin2 i3",
+      "1(u) 4(disz) gin2 naga",
+      "szu-nigin2 1(barig) 4(ban2) 4(disz) sila3",
+      "szu-nigin2 1(barig) 4(ban2) 4(disz) sila3"
+    ],
+    "reverse": [
+      "1(u) 4(disz) gin2 i3-sag",
+      "1(u) 4(disz) gin2 i3-gesz",
+      "1(u) 4(disz) gin2 szaman2",
+      "1(u) 4(disz) gin2 szaman2",
+      "szu-nigin2 1(barig) 4(ban2) 4(disz) sila3",
+      "szu-nigin2 1(barig) 4(ban2) 4(disz) sila3",
+      "1(barig) 4(ban2) 4(disz) sila3 ninda x x x x x"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n{\"id\":\"gen-1796725946-c3DQerIHRsiVogep2mbY\",\"object\":\"chat.completion\",\"created\":1796725946,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 4(disz) sila3 kasz\\\",\\n    \\\"1(u) 4(disz) sila3 ninda\\\",\\n    \\\"1(u) 4(disz) sila3 zu2-lum\\\",\\n    \\\"1(u) 4(disz) gin2 i3\\\",\\n    \\\"1(u) 4(disz) gin2 naga\\\",\\n    \\\"szu-nigin2 1(barig) 4(ban2) 4(disz) sila3\\\",\\n    \\\"szu-nigin2 1(barig) 4(ban2) 4(disz) sila3\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(u) 4(disz) gin2 i3-sag\\\",\\n    \\\"1(u) 4(disz) gin2 i3-gesz\\\",\\n    \\\"1(u) 4(disz) gin2 szaman2\\\",\\n    \\\"1(u) 4(disz) gin2 szaman2\\\",\\n    \\\"szu-nigin2 1(barig) 4(ban2) 4(disz) sila3\\\",\\n    \\\"szu-nigin2 1(barig) 4(ban2) 4(disz) sila3\\\",\\n    \\\"1(barig) 4(ban2) 4(disz) sila3 ninda x x x x x\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4790,\"completion_tokens\":296,\"total_tokens\":5086,\"cost\":0.00194946,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":128,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00194946,\"upstream_inference_prompt_cost\":0.00165346,\"upstream_inference_completions_cost\":0.000296},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 4790,
+    "completion_tokens": 296,
+    "total_tokens": 5086,
+    "cost": 0.00194946,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00194946,
+      "upstream_inference_prompt_cost": 0.00165346,
+      "upstream_inference_completions_cost": 0.000296
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725946-c3DQerIHRsiVogep2mbY",
+  "served_model": "meta-llama/llama-4-maverick",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 4(disz) sila3 kasz\",\n    \"1(u) 4(disz) sila3 ninda\",\n    \"1(u) 4(disz) sila3 zu2-lum\",\n    \"1(u) 4(disz) gin2 i3\",\n    \"1(u) 4(disz) gin2 naga\",\n    \"szu-nigin2 1(barig) 4(ban2) 4(disz) sila3\",\n    \"szu-nigin2 1(barig) 4(ban2) 4(disz) sila3\"\n  ],\n  \"reverse\": [\n    \"1(u) 4(disz) gin2 i3-sag\",\n    \"1(u) 4(disz) gin2 i3-gesz\",\n    \"1(u) 4(disz) gin2 szaman2\",\n    \"1(u) 4(disz) gin2 szaman2\",\n    \"szu-nigin2 1(barig) 4(ban2) 4(disz) sila3\",\n    \"szu-nigin2 1(barig) 4(ban2) 4(disz) sila3\",\n    \"1(barig) 4(ban2) 4(disz) sila3 ninda x x x x x\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 7.891042334027588
+}

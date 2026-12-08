@@ -1,0 +1,62 @@
+{
+  "id": "T4c6c997f44dc",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "a7dd0177aa52c776b49f8c7c4be8b5d6033a0a93e0c395b93ad72cda768d3a8a",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:23.520399+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.116,
+  "lines": {
+    "obverse": [
+      "1(disz) sila4",
+      "ki ab-ba-sa6-ga-ta",
+      "kiszib3 lu2-kal-la",
+      "x x x"
+    ],
+    "reverse": [
+      "iti ezem-{d}szul-gi",
+      "mu {d}amar-{d}suen lugal-e",
+      "ur-bi2-lum{ki} mu-hul"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725223-FHgcIIOO9eLtG6RudT8q\",\"object\":\"chat.completion\",\"created\":1796725223,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) sila4\\\",\\n    \\\"ki ab-ba-sa6-ga-ta\\\",\\n    \\\"kiszib3 lu2-kal-la\\\",\\n    \\\"x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"iti ezem-{d}szul-gi\\\",\\n    \\\"mu {d}amar-{d}suen lugal-e\\\",\\n    \\\"ur-bi2-lum{ki} mu-hul\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely a guess: the signs are heavily obscured by a seal impression rolled over both faces, and I could not read most of them with confidence. The line count and general layout (a short receipt with a month and year formula on the reverse) are what the photographs support; the specific names, commodity and date formula are plausible restorations, not secure readings.\",\"refusal\":null,\"reasoning\":\"I'm looking at what seems to be a small Ur III tablet, probably from Drehem or Umma, with a seal impression rolled across it. The obverse has a few lines that might read something like \\\"1 udu ... / ki ... -ta\\\", though I'm only guessing at the signs for now.\\n\\nI'm still trying to read the signs on this Ur III tablet, guessing at the obverse and reverse lines. The reverse seems to open with an \\\"iti\\\" month name and close with a \\\"mu\\\" year formula, though I can't make out the signs clearly yet.\\n\\nI'm still weighing whether the signs on the right side are a messenger designation or just a guess at a sign value.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at what seems to be a small Ur III tablet, probably from Drehem or Umma, with a seal impression rolled across it. The obverse has a few lines that might read something like \\\"1 udu ... / ki ... -ta\\\", though I'm only guessing at the signs for now.\\n\\nI'm still trying to read the signs on this Ur III tablet, guessing at the obverse and reverse lines. The reverse seems to open with an \\\"iti\\\" month name and close with a \\\"mu\\\" year formula, though I can't make out the signs clearly yet.\\n\\nI'm still weighing whether the signs on the right side are a messenger designation or just a guess at a sign value.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":9730,\"completion_tokens\":954,\"total_tokens\":10684,\"cost\":0.116,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.116,\"upstream_inference_prompt_cost\":0.07784,\"upstream_inference_completions_cost\":0.03816},\"completion_tokens_details\":{\"reasoning_tokens\":692,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9730,
+    "completion_tokens": 954,
+    "total_tokens": 10684,
+    "cost": 0.116,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.116,
+      "upstream_inference_prompt_cost": 0.07784,
+      "upstream_inference_completions_cost": 0.03816
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 692,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725223-FHgcIIOO9eLtG6RudT8q",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sila4\",\n    \"ki ab-ba-sa6-ga-ta\",\n    \"kiszib3 lu2-kal-la\",\n    \"x x x\"\n  ],\n  \"reverse\": [\n    \"iti ezem-{d}szul-gi\",\n    \"mu {d}amar-{d}suen lugal-e\",\n    \"ur-bi2-lum{ki} mu-hul\"\n  ]\n}\n```\n\nThis reading is largely a guess: the signs are heavily obscured by a seal impression rolled over both faces, and I could not read most of them with confidence. The line count and general layout (a short receipt with a month and year formula on the reverse) are what the photographs support; the specific names, commodity and date formula are plausible restorations, not secure readings.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 14.784029999747872
+}

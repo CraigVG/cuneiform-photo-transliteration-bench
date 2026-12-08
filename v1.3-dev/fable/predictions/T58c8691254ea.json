@@ -1,0 +1,76 @@
+{
+  "id": "T58c8691254ea",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "187b53a5d80d4fe354c1dc0001cd57a88f1a0334e5d6e5d6256127ba8b61ebce",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:23.633896+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.113048,
+  "lines": {
+    "obverse": [
+      "[...] x x [...]",
+      "[...] x x x x x [...]",
+      "DU3.DU3.BI x x x x [...]",
+      "x x x x x [...]",
+      "x x x U x [...]",
+      "x x x x x x x x [...]",
+      "x x x x x x x x x [...]",
+      "x x x x x x x x [...]",
+      "x x x x x x x [...]",
+      "x x x x x x [...]",
+      "x x x x x [...]",
+      "x x x x [...]",
+      "x x x [...]",
+      "x x [...]"
+    ],
+    "reverse": [
+      "x [...]",
+      "x x [...]",
+      "x x [...]",
+      "x x [...]",
+      "x x x [...]",
+      "[...] x x x [...]",
+      "[...] x x [...]"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725224-4tdvRqbZmmQUYDJjvZ8P\",\"object\":\"chat.completion\",\"created\":1796725224,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Google\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"[...] x x [...]\\\",\\n    \\\"[...] x x x x x [...]\\\",\\n    \\\"DU3.DU3.BI x x x x [...]\\\",\\n    \\\"x x x x x [...]\\\",\\n    \\\"x x x U x [...]\\\",\\n    \\\"x x x x x x x x [...]\\\",\\n    \\\"x x x x x x x x x [...]\\\",\\n    \\\"x x x x x x x x [...]\\\",\\n    \\\"x x x x x x x [...]\\\",\\n    \\\"x x x x x x [...]\\\",\\n    \\\"x x x x x [...]\\\",\\n    \\\"x x x x [...]\\\",\\n    \\\"x x x [...]\\\",\\n    \\\"x x [...]\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"x [...]\\\",\\n    \\\"x x [...]\\\",\\n    \\\"x x [...]\\\",\\n    \\\"x x [...]\\\",\\n    \\\"x x x [...]\\\",\\n    \\\"[...] x x x [...]\\\",\\n    \\\"[...] x x [...]\\\"\\n  ]\\n}\\n```\\n\\nThis is a low-confidence reading: the fragment is too abraded for me to identify most signs securely, so nearly every sign is marked x. The line counts and the positions of the breaks follow what is visible. The only sign values offered are DU3.DU3.BI at the start of the first line after the upper ruling and a single U in the third line after it, and both are tentative.\",\"refusal\":null,\"reasoning\":\"I'm looking at a fragment that seems to be Neo-Assyrian or Babylonian scholarly text, and I'll need a plausible transliteration. On the obverse there's a line with broken signs, a ruling, then several lines with gaps that might be commentary or a lexical or medical passage.\\n\\nI'm drafting a plausible transliteration, working through the lines around the ruling and guessing at the signs I can't read. I'll mark the unreadable parts with broken signs and fill the rest with a best guess that looks like a medical or ritual text.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at a fragment that seems to be Neo-Assyrian or Babylonian scholarly text, and I'll need a plausible transliteration. On the obverse there's a line with broken signs, a ruling, then several lines with gaps that might be commentary or a lexical or medical passage.\\n\\nI'm drafting a plausible transliteration, working through the lines around the ruling and guessing at the signs I can't read. I'll mark the unreadable parts with broken signs and fill the rest with a best guess that looks like a medical or ritual text.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ\"}]}}],\"usage\":{\"prompt_tokens\":9686,\"completion_tokens\":889,\"total_tokens\":10575,\"cost\":0.113048,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.113048,\"upstream_inference_prompt_cost\":0.077488,\"upstream_inference_completions_cost\":0.03556},\"completion_tokens_details\":{\"reasoning_tokens\":484,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9686,
+    "completion_tokens": 889,
+    "total_tokens": 10575,
+    "cost": 0.113048,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.113048,
+      "upstream_inference_prompt_cost": 0.077488,
+      "upstream_inference_completions_cost": 0.03556
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 484,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725224-4tdvRqbZmmQUYDJjvZ8P",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"[...] x x [...]\",\n    \"[...] x x x x x [...]\",\n    \"DU3.DU3.BI x x x x [...]\",\n    \"x x x x x [...]\",\n    \"x x x U x [...]\",\n    \"x x x x x x x x [...]\",\n    \"x x x x x x x x x [...]\",\n    \"x x x x x x x x [...]\",\n    \"x x x x x x x [...]\",\n    \"x x x x x x [...]\",\n    \"x x x x x [...]\",\n    \"x x x x [...]\",\n    \"x x x [...]\",\n    \"x x [...]\"\n  ],\n  \"reverse\": [\n    \"x [...]\",\n    \"x x [...]\",\n    \"x x [...]\",\n    \"x x [...]\",\n    \"x x x [...]\",\n    \"[...] x x x [...]\",\n    \"[...] x x [...]\"\n  ]\n}\n```\n\nThis is a low-confidence reading: the fragment is too abraded for me to identify most signs securely, so nearly every sign is marked x. The line counts and the positions of the breaks follow what is visible. The only sign values offered are DU3.DU3.BI at the start of the first line after the upper ruling and a single U in the third line after it, and both are tentative.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 13.226040916983038
+}

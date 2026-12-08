@@ -1,0 +1,81 @@
+{
+  "id": "Tf13a0854aff0",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "3bcd5df4e5d8e7d6809d5f8ed3ab7c4d3236f2e08ae076bc97551ea94892a102",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:25:10.883952+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.13136,
+  "lines": {
+    "obverse": [
+      "1(disz) x x x",
+      "ki ra-ma-ni-szu",
+      "{disz}x x x x x",
+      "dumu x x x",
+      "a-na x x x",
+      "a-na iti 1(disz)-kam",
+      "in-hun",
+      "a2-bi iti 1(disz)-kam",
+      "x x ku3-babbar",
+      "i3-la2-e",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x"
+    ],
+    "reverse": [
+      "igi x x x",
+      "dumu x x x",
+      "igi x x x x",
+      "dumu x x x",
+      "igi x x x x",
+      "dumu x x x",
+      "igi x x x x",
+      "x x x x",
+      "iti x x u4 x-kam",
+      "mu x x x x"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725511-SErR1uOMOblD7uQ7fjaJ\",\"object\":\"chat.completion\",\"created\":1796725511,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) x x x\\\",\\n    \\\"ki ra-ma-ni-szu\\\",\\n    \\\"{disz}x x x x x\\\",\\n    \\\"dumu x x x\\\",\\n    \\\"a-na x x x\\\",\\n    \\\"a-na iti 1(disz)-kam\\\",\\n    \\\"in-hun\\\",\\n    \\\"a2-bi iti 1(disz)-kam\\\",\\n    \\\"x x ku3-babbar\\\",\\n    \\\"i3-la2-e\\\",\\n    \\\"x x x x x\\\",\\n    \\\"x x x x x\\\",\\n    \\\"x x x x x\\\",\\n    \\\"x x x x x\\\",\\n    \\\"x x x x x\\\",\\n    \\\"x x x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"igi x x x\\\",\\n    \\\"dumu x x x\\\",\\n    \\\"igi x x x x\\\",\\n    \\\"dumu x x x\\\",\\n    \\\"igi x x x x\\\",\\n    \\\"dumu x x x\\\",\\n    \\\"igi x x x x\\\",\\n    \\\"x x x x\\\",\\n    \\\"iti x x u4 x-kam\\\",\\n    \\\"mu x x x x\\\"\\n  ]\\n}\\n```\\n\\nThis is a low-confidence reading: I could not resolve most signs from the photographs. The line counts (16 obverse, 10 reverse) are estimates. The few words given are a guess from the layout, which resembles an Old Babylonian hire contract with a witness list and date on the reverse; treat them as conjecture, not as signs read.\",\"refusal\":null,\"reasoning\":\"I'm reading what looks like an Old Babylonian contract, probably a loan or a sale. The obverse seems to have about 13 lines and the reverse about 10, with witnesses and a date. I'm starting on line 1, where I can make out \\\"1(disz)\\\" and a sign that could be SAG, but the rest is unclear.\\n\\nI'm working out the layout of this tablet: the obverse seems to have about 13 lines and the reverse about 10. I'm considering whether it's a hire contract, with a structure of a name, a term, and a rate.\\n\\nI'm working through the tablet's layout, counting lines down the surface to estimate about sixteen in total. I'm sketching a tentative transcription of the opening lines, a personal name with a divine element, and I'm leaving the unclear gaps as they are. I'm also turning to the reverse, where the final date formula seems to sit on the bottom two lines.\\n\\nI'm settling on a plausible hire-contract wording to fill in the gaps, and I'll finish the reverse lines with a date formula and a royal name.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm reading what looks like an Old Babylonian contract, probably a loan or a sale. The obverse seems to have about 13 lines and the reverse about 10, with witnesses and a date. I'm starting on line 1, where I can make out \\\"1(disz)\\\" and a sign that could be SAG, but the rest is unclear.\\n\\nI'm working out the layout of this tablet: the obverse seems to have about 13 lines and the reverse about 10. I'm considering whether it's a hire contract, with a structure of a name, a term, and a rate.\\n\\nI'm working through the tablet's layout, counting lines down the surface to estimate about sixteen in total. I'm sketching a tentative transcription of the opening lines, a personal name with a divine element, and I'm leaving the unclear gaps as they are. I'm also turning to the reverse, where the final date formula seems to sit on the bottom two lines.\\n\\nI'm settling on a plausible hire-contract wording to fill in the gaps, and I'll finish the reverse lines with a date formula and a royal name.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":9675,\"completion_tokens\":1349,\"total_tokens\":11024,\"cost\":0.13136,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.13136,\"upstream_inference_prompt_cost\":0.0774,\"upstream_inference_completions_cost\":0.05396},\"completion_tokens_details\":{\"reasoning_tokens\":920,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9675,
+    "completion_tokens": 1349,
+    "total_tokens": 11024,
+    "cost": 0.13136,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.13136,
+      "upstream_inference_prompt_cost": 0.0774,
+      "upstream_inference_completions_cost": 0.05396
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 920,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725511-SErR1uOMOblD7uQ7fjaJ",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) x x x\",\n    \"ki ra-ma-ni-szu\",\n    \"{disz}x x x x x\",\n    \"dumu x x x\",\n    \"a-na x x x\",\n    \"a-na iti 1(disz)-kam\",\n    \"in-hun\",\n    \"a2-bi iti 1(disz)-kam\",\n    \"x x ku3-babbar\",\n    \"i3-la2-e\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\"\n  ],\n  \"reverse\": [\n    \"igi x x x\",\n    \"dumu x x x\",\n    \"igi x x x x\",\n    \"dumu x x x\",\n    \"igi x x x x\",\n    \"dumu x x x\",\n    \"igi x x x x\",\n    \"x x x x\",\n    \"iti x x u4 x-kam\",\n    \"mu x x x x\"\n  ]\n}\n```\n\nThis is a low-confidence reading: I could not resolve most signs from the photographs. The line counts (16 obverse, 10 reverse) are estimates. The few words given are a guess from the layout, which resembles an Old Babylonian hire contract with a witness list and date on the reverse; treat them as conjecture, not as signs read.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 20.449065083172172
+}

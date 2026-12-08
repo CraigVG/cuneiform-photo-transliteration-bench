@@ -1,0 +1,63 @@
+{
+  "id": "Te395d4311ab1",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "60c9ec0e7bc9843a7bf7987004a64f20b23698493989733abc6ec8ec4fb7f3d5",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:24:43.766784+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.110864,
+  "lines": {
+    "obverse": [
+      "1(disz) sila4 x x",
+      "u4 2(u)-kam",
+      "ki ab-ba-sa6-ga-ta",
+      "x x x",
+      "i3-dab5"
+    ],
+    "reverse": [
+      "iti ezem-x",
+      "mu x x x",
+      "x x ba-hul"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725483-UUmk9YbZwPm0P5Kn6XLj\",\"object\":\"chat.completion\",\"created\":1796725483,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Google\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) sila4 x x\\\",\\n    \\\"u4 2(u)-kam\\\",\\n    \\\"ki ab-ba-sa6-ga-ta\\\",\\n    \\\"x x x\\\",\\n    \\\"i3-dab5\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"iti ezem-x\\\",\\n    \\\"mu x x x\\\",\\n    \\\"x x ba-hul\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely conjectural: the signs are crude and worn, and I could not read most of them with confidence. Only the opening numeral 1(disz) and the general layout (five lines on the obverse, three on the reverse above a blank space) are reasonably secure. The rest, including the day count and the name in obverse line 3, follows the usual pattern of a short Ur III livestock receipt with month and year date rather than clear sign-by-sign reading.\",\"refusal\":null,\"reasoning\":\"I'm looking at what seems to be a small Ur III tablet and trying to make out the first lines on the obverse. The opening sign looks like a \\\"1(disz)\\\" wedge, though I can't tell what follows, and I'm guessing at a few readings like \\\"udu niga\\\" and \\\"u4 n-kam\\\" for the lines after it.\\n\\nI'm working through the obverse lines of this small tablet, guessing at readings like \\\"1(disz) sila4 niga\\\" and \\\"u4 2(u)-kam\\\" and trying to fit them to typical Drehem phrasing. I'm also sketching a plausible reverse with an \\\"iti\\\" month line and a \\\"mu\\\" year line, though those are still tentative.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at what seems to be a small Ur III tablet and trying to make out the first lines on the obverse. The opening sign looks like a \\\"1(disz)\\\" wedge, though I can't tell what follows, and I'm guessing at a few readings like \\\"udu niga\\\" and \\\"u4 n-kam\\\" for the lines after it.\\n\\nI'm working through the obverse lines of this small tablet, guessing at readings like \\\"1(disz) sila4 niga\\\" and \\\"u4 2(u)-kam\\\" and trying to fit them to typical Drehem phrasing. I'm also sketching a plausible reverse with an \\\"iti\\\" month line and a \\\"mu\\\" year line, though those are still tentative.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ\"}]}}],\"usage\":{\"prompt_tokens\":9688,\"completion_tokens\":834,\"total_tokens\":10522,\"cost\":0.110864,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.110864,\"upstream_inference_prompt_cost\":0.077504,\"upstream_inference_completions_cost\":0.03336},\"completion_tokens_details\":{\"reasoning_tokens\":558,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9688,
+    "completion_tokens": 834,
+    "total_tokens": 10522,
+    "cost": 0.110864,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.110864,
+      "upstream_inference_prompt_cost": 0.077504,
+      "upstream_inference_completions_cost": 0.03336
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 558,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725483-UUmk9YbZwPm0P5Kn6XLj",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sila4 x x\",\n    \"u4 2(u)-kam\",\n    \"ki ab-ba-sa6-ga-ta\",\n    \"x x x\",\n    \"i3-dab5\"\n  ],\n  \"reverse\": [\n    \"iti ezem-x\",\n    \"mu x x x\",\n    \"x x ba-hul\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the signs are crude and worn, and I could not read most of them with confidence. Only the opening numeral 1(disz) and the general layout (five lines on the obverse, three on the reverse above a blank space) are reasonably secure. The rest, including the day count and the name in obverse line 3, follows the usual pattern of a short Ur III livestock receipt with month and year date rather than clear sign-by-sign reading.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 13.43504162505269
+}

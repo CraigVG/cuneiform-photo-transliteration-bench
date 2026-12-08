@@ -1,0 +1,73 @@
+{
+  "id": "T3cc8d9ffac0a",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "4b06e501b6bced339c8814a2f20d1799d7c9704a7c342d6e753716eb52945448",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:19:50.612678+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.110848,
+  "lines": {
+    "obverse": [
+      "[...] x x [...]",
+      "x ku3-babbar",
+      "masz2 {d}utu u2-s,a-ab",
+      "ki x x x",
+      "{m}x x x",
+      "dumu x x x",
+      "szu ba-an-ti",
+      "a-na x x x",
+      "ku3-babbar i3-la2-e"
+    ],
+    "reverse": [
+      "igi x x x x",
+      "dumu x x x",
+      "igi x x x",
+      "dumu x x x",
+      "igi x x x x",
+      "igi x x dub-sar",
+      "iti x x u4 1(u) x kam",
+      "mu x x x",
+      "x x x"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725191-HDR1bxLGkiuhMtPBAZ53\",\"object\":\"chat.completion\",\"created\":1796725191,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Google\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"[...] x x [...]\\\",\\n    \\\"x ku3-babbar\\\",\\n    \\\"masz2 {d}utu u2-s,a-ab\\\",\\n    \\\"ki x x x\\\",\\n    \\\"{m}x x x\\\",\\n    \\\"dumu x x x\\\",\\n    \\\"szu ba-an-ti\\\",\\n    \\\"a-na x x x\\\",\\n    \\\"ku3-babbar i3-la2-e\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"igi x x x x\\\",\\n    \\\"dumu x x x\\\",\\n    \\\"igi x x x\\\",\\n    \\\"dumu x x x\\\",\\n    \\\"igi x x x x\\\",\\n    \\\"igi x x dub-sar\\\",\\n    \\\"iti x x u4 1(u) x kam\\\",\\n    \\\"mu x x x\\\",\\n    \\\"x x x\\\"\\n  ]\\n}\\n```\\n\\nBoth faces are too worn or too densely written for me to read most signs with confidence. The obverse formulae (silver, interest, \\\"received\\\", \\\"will pay\\\") and the reverse witness-and-date layout are a best guess at an Old Babylonian loan, not a secure reading. Treat every line as tentative; the x marks stand for signs I could not identify.\",\"refusal\":null,\"reasoning\":\"I'm looking at what seems to be a small Old Babylonian tablet, possibly a loan or contract, with the obverse badly worn and the reverse carrying about eight or nine lines with witnesses and a date. I want to try for a plausible reading, starting with the obverse's damaged lines and a guess at the first, something like a silver amount.\\n\\nI'm drafting a hedged transcription of the reverse, with gaps marked by x and [...], since the signs are too worn to read with confidence. The last lines seem to carry a month and a year formula, and I'm working out a rough placement for those.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at what seems to be a small Old Babylonian tablet, possibly a loan or contract, with the obverse badly worn and the reverse carrying about eight or nine lines with witnesses and a date. I want to try for a plausible reading, starting with the obverse's damaged lines and a guess at the first, something like a silver amount.\\n\\nI'm drafting a hedged transcription of the reverse, with gaps marked by x and [...], since the signs are too worn to read with confidence. The last lines seem to carry a month and a year formula, and I'm working out a rough placement for those.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"CAQSuwsKEggUEAIYAjgBQgh0aGlua2luZxIM9bUgvRSIuQvCgxguGgxI6YqaUS9sOYN5iSgiMH/bFu9bl/bWHhXIU+AzbF3W+D7KFC/bI1N5SBfQLSjtNBBteCKDkxP6/PZJ6Dw9RyrWCtjR0EVw527EZ0EphgbOGTg7OGYKvMDwY/G6LUAvDmniT8GVbkh4piH7eUXR0pp88sdkUOdZw5hwBj/aAki1vZc49LpIC+902NCLIRHda2kDk58GSPVVFZFX9NF1TSAm42XugCoFHwk2TSEBTPeE0GJrVWcgWxrUraGK6JQDZHTNLxRjvVMDn9nwukSL0ZUol9EfG3agpoKxUMih2pvz2OKVOM4uyIJNT4TCcc4JPS/gldZkv4BJefU8jlUBw2ZkyGgEFumkkcu9Q7UUA3w+7XtkDpeD+VHk6jBnw2TbgYnL4gVIV0KDqA93+ch9oddcvZrRfTR4lHn7MO+W1ZoxgUBZZPSeEyoTxfENmj64UyUl3Ena59olBLTmw8gox1dz/+/TbfrlDR3Rb3Llne0R9kznzgChcPOz1P+7m2RYIZ33mj7SpQ6QI5jhtx434IWDNY51wU42wwqMScpB4XPqBWWOUNg/s9vxtMnWw+EUqGbHpLrZsI6UFtLXog3mW30Ettf/7PW/28PnAUppGO6da9aFYixvkvQ/T5AcpgsUf9lc11dytR2COzfTNvD5/t4cAalCmClEhU4yo0Y/TXeklhCC0q+lhcYmKr0MgfJtu7uoHP/gtwFJ9gM4A9he2NC1L3otL1Jjzgje+YhNE5yomasCmXdM/D40Yo0Rnk6MvaUQbZuJqgsOzvIt6XMJnLKxWWs1a0Bz7cOI9AobaUQOYcOk8oNNyyZM10Z/hwRsAw2AQUyMeisEZptdQ077+I5sFB7Lg0jLveUmNurtM8pfTXKjcLnOZYD0Nym8PXR27MaM6iS/nvqfLBlDUb7z5T2g3M9Zoo91q8rsaCiksBLzOBiWmiD6uGygs+nQdyUtFaZ/2bU9/c2NUUFQFLZNWEjrHkopNLJCA/tC596Ai2M6Q7TQQEsZTuXnp2QLIMdpjxl2fvXksn0IDIu3k8xN/qWqHVTkA/WF+9vHv2r/mvfR6bFADTTdCCsYhGeXVaLysGGviJP3mXBGlMBEoiBFIA7k6ZfdUPUy8og47HWZyI/RIVbmGTMqvedzLHbCLcykl91DHBbQifrv6g5ysRHYJYys6MJ7GNHnIfSPkbyy5VJVG2PPX0654YIfdP0QXpqVsBR9GpQ7QY1EUwd78aS5c2hy63equk66YE9nYmz2PTVDnhd4nTJhhL8mfshmNmk3R4VMVdx1SyWssXqYSF7cxVu+4HunMGg2YHYy28qLMKibPYpkQiw+rzVY9bkCGEh1+3KSvoTzVqpK0umoNRE1fsXT2iay0xEenSNe8K9j4t9H36vuq1lA2LMoSJmex6mbqc6ZQqkKTuHUmAPrhcqcRz2gn7JFYK6pJ2j2GRlE4A5xVqJcXkSZ403NRJr39WIOMgcq0/aJ4H5y2fZllWPDsejIITtraf5SMvdEDpt8S5hEjTt7/3a59E8kiZyTPs0tjgF6odNngTPtC5PDUUx4umsQBAQqazv2t6ssZktQNAFEzJXC8k3RiQkKPQ0TKyDBDwkI/SZCDylu/4/IFYZEVaRZb4KhwAZ3o+BTKeoIZROrP8j1IZUYPlAkwfq4vQzlDlcTHkt6zXpUz7KMANBbto+8pLMGB8+ve9ErGZldwt1HJw2L4RWlDXb+KMfM+9Gj+haW8hTZwgfFavwShfk1Ojykg+4trMRFw9G9RXwRiJ0GEEYAyno09L9UKzY9lvm+c01Qx0lFv6fs2ldtaKIpymHeLqOv15/lJhxDDqqaPKHJQkrzKf6OWvZWo05qxARCHqU12+qtua1Rp1hvT3yVpJPZ68+O/zvpDoQ56B1sX0h1lFItZnLoA6UYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ\"}]}}],\"usage\":{\"prompt_tokens\":9746,\"completion_tokens\":822,\"total_tokens\":10568,\"cost\":0.110848,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.110848,\"upstream_inference_prompt_cost\":0.077968,\"upstream_inference_completions_cost\":0.03288},\"completion_tokens_details\":{\"reasoning_tokens\":466,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9746,
+    "completion_tokens": 822,
+    "total_tokens": 10568,
+    "cost": 0.110848,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.110848,
+      "upstream_inference_prompt_cost": 0.077968,
+      "upstream_inference_completions_cost": 0.03288
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 466,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725191-HDR1bxLGkiuhMtPBAZ53",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"[...] x x [...]\",\n    \"x ku3-babbar\",\n    \"masz2 {d}utu u2-s,a-ab\",\n    \"ki x x x\",\n    \"{m}x x x\",\n    \"dumu x x x\",\n    \"szu ba-an-ti\",\n    \"a-na x x x\",\n    \"ku3-babbar i3-la2-e\"\n  ],\n  \"reverse\": [\n    \"igi x x x x\",\n    \"dumu x x x\",\n    \"igi x x x\",\n    \"dumu x x x\",\n    \"igi x x x x\",\n    \"igi x x dub-sar\",\n    \"iti x x u4 1(u) x kam\",\n    \"mu x x x\",\n    \"x x x\"\n  ]\n}\n```\n\nBoth faces are too worn or too densely written for me to read most signs with confidence. The obverse formulae (silver, interest, \"received\", \"will pay\") and the reverse witness-and-date layout are a best guess at an Old Babylonian loan, not a secure reading. Treat every line as tentative; the x marks stand for signs I could not identify.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 13.289141667075455
+}

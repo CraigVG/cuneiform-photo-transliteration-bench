@@ -1,0 +1,69 @@
+{
+  "id": "T78f2f8dd7cba",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "501d9c2f5e57dbad2cc0a63a7bfd0a9e87fdd0faad1e2207c8751fa3dcdb19e9",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:36.921736+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.130808,
+  "lines": {
+    "obverse": [
+      "[...] x x x x",
+      "{gesz}gu-za x x",
+      "{gesz}gu-za x x [...]",
+      "{gesz}gu-za x x [...]",
+      "{gesz}gu-za x [...]",
+      "{gesz}gu-za x x [...]",
+      "{gesz}gu-za x [...]",
+      "{gesz}gu-za x x [...]",
+      "{gesz}gu-za x x [...]",
+      "{gesz}gu-za x x [...]",
+      "{gesz}gu-za x x [...]",
+      "{gesz}gu-za x x x"
+    ],
+    "reverse": [
+      "x x",
+      "{d}nisaba za3-mi2"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725238-qQov7vY1TAmezOnaLInj\",\"object\":\"chat.completion\",\"created\":1796725238,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"[...] x x x x\\\",\\n    \\\"{gesz}gu-za x x\\\",\\n    \\\"{gesz}gu-za x x [...]\\\",\\n    \\\"{gesz}gu-za x x [...]\\\",\\n    \\\"{gesz}gu-za x [...]\\\",\\n    \\\"{gesz}gu-za x x [...]\\\",\\n    \\\"{gesz}gu-za x [...]\\\",\\n    \\\"{gesz}gu-za x x [...]\\\",\\n    \\\"{gesz}gu-za x x [...]\\\",\\n    \\\"{gesz}gu-za x x [...]\\\",\\n    \\\"{gesz}gu-za x x [...]\\\",\\n    \\\"{gesz}gu-za x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"x x\\\",\\n    \\\"{d}nisaba za3-mi2\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely conjectural: the surface is worn and I could not read most signs with confidence.\\n\\n- **Obverse:** it looks like a school lexical extract with a repeated opening sign group on each line. I have rendered that group as `{gesz}gu-za` (a list of wooden chairs), but that identification is a guess from the layout, not a secure reading. The right half of the face is broken away.\\n- **Reverse:** mostly blank. The `x x` at the left edge may be run-over from the obverse rather than a separate line. The single clear line I have taken as a closing doxology, `{d}nisaba za3-mi2`, which is also uncertain.\",\"refusal\":null,\"reasoning\":\"I'm looking at what seems to be an Old Babylonian school exercise tablet, probably lexical, with repeated signs in the left column of the obverse and a broken second column. The reverse is mostly blank. I'm guessing it could be a list of personal names or a syllable alphabet, since the lines seem to start with a numeral-type sign followed by more signs.\\n\\nI'm trying to pin down the reverse of this tablet, where there's a sign cluster at the left edge and a line that might read \\\"an an ... e2\\\", possibly star signs like \\\"dingir-dingir-e-ne\\\". The obverse is about twelve lines and hard to read, so I'm going to settle on a plausible reading despite the damage, maybe a lexical list like the wood list.\\n\\nI'm settling on a guessed reading for the obverse: a list of \\\"gesz gu-za\\\" entries, the first sign repeated down the left column with different suffixes after it. The reverse might be a doxology starting with \\\"{d}nisaba,\\\" though I'm far from sure.\\n\\nI'm weighing whether \\\"{d}nisaba za3-mi2\\\" fits the reverse signs, since the star-like element resembles the AN + NAGA of nisaba, though I'm not confident in it. I'll go with a rough reading of about twelve obverse lines, keeping the gesz entries generic given the damage.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at what seems to be an Old Babylonian school exercise tablet, probably lexical, with repeated signs in the left column of the obverse and a broken second column. The reverse is mostly blank. I'm guessing it could be a list of personal names or a syllable alphabet, since the lines seem to start with a numeral-type sign followed by more signs.\\n\\nI'm trying to pin down the reverse of this tablet, where there's a sign cluster at the left edge and a line that might read \\\"an an ... e2\\\", possibly star signs like \\\"dingir-dingir-e-ne\\\". The obverse is about twelve lines and hard to read, so I'm going to settle on a plausible reading despite the damage, maybe a lexical list like the wood list.\\n\\nI'm settling on a guessed reading for the obverse: a list of \\\"gesz gu-za\\\" entries, the first sign repeated down the left column with different suffixes after it. The reverse might be a doxology starting with \\\"{d}nisaba,\\\" though I'm far from sure.\\n\\nI'm weighing whether \\\"{d}nisaba za3-mi2\\\" fits the reverse signs, since the star-like element resembles the AN + NAGA of nisaba, though I'm not confident in it. I'll go with a rough reading of about twelve obverse lines, keeping the gesz entries generic given the damage.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":8506,\"completion_tokens\":1569,\"total_tokens\":10075,\"cost\":0.130808,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.130808,\"upstream_inference_prompt_cost\":0.068048,\"upstream_inference_completions_cost\":0.06276},\"completion_tokens_details\":{\"reasoning_tokens\":1100,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 8506,
+    "completion_tokens": 1569,
+    "total_tokens": 10075,
+    "cost": 0.130808,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.130808,
+      "upstream_inference_prompt_cost": 0.068048,
+      "upstream_inference_completions_cost": 0.06276
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1100,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725238-qQov7vY1TAmezOnaLInj",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"[...] x x x x\",\n    \"{gesz}gu-za x x\",\n    \"{gesz}gu-za x x [...]\",\n    \"{gesz}gu-za x x [...]\",\n    \"{gesz}gu-za x [...]\",\n    \"{gesz}gu-za x x [...]\",\n    \"{gesz}gu-za x [...]\",\n    \"{gesz}gu-za x x [...]\",\n    \"{gesz}gu-za x x [...]\",\n    \"{gesz}gu-za x x [...]\",\n    \"{gesz}gu-za x x [...]\",\n    \"{gesz}gu-za x x x\"\n  ],\n  \"reverse\": [\n    \"x x\",\n    \"{d}nisaba za3-mi2\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the surface is worn and I could not read most signs with confidence.\n\n- **Obverse:** it looks like a school lexical extract with a repeated opening sign group on each line. I have rendered that group as `{gesz}gu-za` (a list of wooden chairs), but that identification is a guess from the layout, not a secure reading. The right half of the face is broken away.\n- **Reverse:** mostly blank. The `x x` at the left edge may be run-over from the obverse rather than a separate line. The single clear line I have taken as a closing doxology, `{d}nisaba za3-mi2`, which is also uncertain.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 23.654358666855842
+}

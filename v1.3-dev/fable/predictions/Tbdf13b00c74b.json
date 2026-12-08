@@ -1,0 +1,71 @@
+{
+  "id": "Tbdf13b00c74b",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "68f3969a2a5498f21794f242f1674495f1bc7c13650a4c3f4a1faf8173dc56a0",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:24:13.684549+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.108736,
+  "lines": {
+    "obverse": [
+      "1/2(disz) ma-na 5(disz) gin2 ku3-babbar",
+      "s,a-ru-pa2-am i-s,e2-er",
+      "x x x x x",
+      "x x x x i-szu",
+      "isz-tu3 ha-musz-tim",
+      "sza x x x x",
+      "a-na x x x x",
+      "i-sza-qal szu-ma",
+      "la2 isz-qu2-ul",
+      "1(disz) 1/2(disz) gin2-ta",
+      "a-na 1(disz) ma-na-im",
+      "i-na iti 1(disz)-kam",
+      "s,i2-ib-tam2 u2-s,a-ab"
+    ],
+    "reverse": [
+      "[...]",
+      "x x [...]",
+      "[...]"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725453-W3GAYPJZCJmgG2ubiNih\",\"object\":\"chat.completion\",\"created\":1796725453,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1/2(disz) ma-na 5(disz) gin2 ku3-babbar\\\",\\n    \\\"s,a-ru-pa2-am i-s,e2-er\\\",\\n    \\\"x x x x x\\\",\\n    \\\"x x x x i-szu\\\",\\n    \\\"isz-tu3 ha-musz-tim\\\",\\n    \\\"sza x x x x\\\",\\n    \\\"a-na x x x x\\\",\\n    \\\"i-sza-qal szu-ma\\\",\\n    \\\"la2 isz-qu2-ul\\\",\\n    \\\"1(disz) 1/2(disz) gin2-ta\\\",\\n    \\\"a-na 1(disz) ma-na-im\\\",\\n    \\\"i-na iti 1(disz)-kam\\\",\\n    \\\"s,i2-ib-tam2 u2-s,a-ab\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"[...]\\\",\\n    \\\"x x [...]\\\",\\n    \\\"[...]\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely conjectural. The obverse is heavily encrusted and I could not read most signs with confidence, so I filled the 13 lines I counted with the formula of an Old Assyrian debt note, which is what the tablet's shape and script suggest. The numerals and the interest clause in particular are reconstructed from that formula rather than read from the clay. The reverse is almost entirely destroyed, with only traces of two signs near the upper left.\",\"refusal\":null,\"reasoning\":\"I'm looking at what seems to be an Old Assyrian tablet, likely a letter or legal document from Kültepe, with about ten or eleven lines on the obverse and the reverse largely destroyed. Reading it will be difficult, so I'm trying to work out a plausible text. I'm also estimating the line positions on the obverse from their rough vertical spacing.\\n\\nI'm estimating the line positions on the obverse from their vertical spacing, landing on about thirteen lines. I can't actually read the signs, so I'm drafting a plausible debt-note reading with a few uncertain signs at the top-left of the reverse, and I'll present it as a hedged transcription.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at what seems to be an Old Assyrian tablet, likely a letter or legal document from Kültepe, with about ten or eleven lines on the obverse and the reverse largely destroyed. Reading it will be difficult, so I'm trying to work out a plausible text. I'm also estimating the line positions on the obverse from their rough vertical spacing.\\n\\nI'm estimating the line positions on the obverse from their vertical spacing, landing on about thirteen lines. I can't actually read the signs, so I'm drafting a plausible debt-note reading with a few uncertain signs at the top-left of the reverse, and I'll present it as a hedged transcription.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"CAQSvwoKEAgUGAI4AUIIdGhpbmtpbmcSDI/gHMWg9leZyfiIHRoMZh5zwDE2ROH2FTIxIjDLUREYqf1DkA21adfNQMHlYj1fhzjzP48tMza/uNlgXbOGhEygN7o2teXsWvEj1t4q3AmnVg+zeWo6EkeaZCL/WevV1z3hX/1I3QO//CScfco6uZIzSDQg2FHbklQXpXTtvMMX+3r7eEnUG1Msa87Vwmq72UDpFOKa+FBwhaRvor7Bs6OP8Wd+9EERq8xW0NMgrCWkegtgd7GsV5/j6fBwReSYy8naj9pGS1AzVLlhvLYqaa/JB7yqau3xeg30kgmpNCaIBkKkDWV8Z+cSy1j5+ZlC9a7FcSMf9Cz488kR7n9iCLrHRt83Fbw3UhUM3vhnzqJbwyLQ5uPYV3G7Ut1jEb03BQ+pPYdNIt9TMnY2Sz7rueWV1YTY/2EKdb2dubzEjGbMJ0BLYcWBKysV9AVIs7Q78RY2iJC1/S/WvoR9uV3QqfGyblwZIH7OXiPig/KI8Ad/NFNAGMr1zGDXcvCtOT8ovdSXpITmozcOz9DrbJ1ZE6FWnHX+9sy8Wsx3JF/pAInY9zX6wziu+ciaFgxRpXxxy3DSlj7FvRm50R9DuddDTMYJzXGGNo7IhEiYiMXhnWVWYDlrGxUCwWo57VsISbZ51FIdt6Rkgu5vUbYeGSPmX2e8JRkrHDYyxGxkqZRJppqOqCLStyNPa7oOU5I1cgKT+pcVDxnGxXdTZaFdpxiBOwem28KyZidv+bpSFloR/G3YnIh6jWTlp71PpIQETO0lTu1TRrgyWFhCdCF3GQ9wHR/WntTWm5MGrNRZ3uHt8Ckntem7RgrKFp4feTna58o3gP3W59dQpFQJjuOAKxo0pxe3SztxEOELVshB38c69T7Je4PF33mze4sJ0Hjwa0Yh8S6BHjVN6HnlCAdqKwQCZ06OwszPkpvBmIRX4qzj9+BX73FwRHaJlBCpV1ZHwt9+eh/+vuGJ1FgOP/wg7gGCxRpomeJnllUceHcOVjXmfgPyddX3QdSDWp6myGCb7OgtHui1HzfqqUKxOp2niF7Yb8TGGMuhv525v13H03J5FIq78dO4MHBExFx7YX4xmpp9mEMKMWjoxbXowNVVOaUv+dYbu/LvmQ/7WSMCHQcDLM33JT15n81kK2Cg/4sFGdYztVE+3e+6wyyxtNf+svAifwJ3YwDAkINvcAozPVsYsYvnMNYHxaJrqUvMjTK7h7JUdF3cNKAYpybDYNQtH/S/PCnNHqQ139lcpSjhIWhbq9Ngv+DTQ5CrdukycG/oVKKNJsYbf2+9lo1f58PcgPJmUrnRIpuYEZ3FSm/5GTco7clSiYoUM9n1yASw5dwed15+cVcIhGdKbgEFAshpoG7tyX2fEtTsTOZ/icR6DK+IvYtcXXKp4QtlolhtyNeXQw1cgqxvwJK5fdYh175DetD83bF7kEByxY2sphtHCTWfmJ4noiz4GxjV12oq8OcGoaPfO7JsgJMp/rT98x9KWY6PQZxuChEv4LdC/r6aU7S7N9KayaUwFP45+QSJabL1iZfNs6j06BtxGc+XGRRMcodow1Ul69BG6jlKe5ZvvQQN0lcTpPhfbwEntxAUf+6XJYhxOvqSHcjveeaO01sqMsckF56sZQdq6LZDU44PSCOUrC+GFdSHKXpjQQVREqiOB/CWpAFMUa1Y8Cp7K34Ehra+F1/njEFSVeH3ufksJmnyLlMRlZdmDArhC4dJUditRS9ViqaXHQ5LNFS14dXEgMkFsV7NUDIIY92DVjgTxhgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":9742,\"completion_tokens\":770,\"total_tokens\":10512,\"cost\":0.108736,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.108736,\"upstream_inference_prompt_cost\":0.077936,\"upstream_inference_completions_cost\":0.0308},\"completion_tokens_details\":{\"reasoning_tokens\":335,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9742,
+    "completion_tokens": 770,
+    "total_tokens": 10512,
+    "cost": 0.108736,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.108736,
+      "upstream_inference_prompt_cost": 0.077936,
+      "upstream_inference_completions_cost": 0.0308
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 335,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725453-W3GAYPJZCJmgG2ubiNih",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1/2(disz) ma-na 5(disz) gin2 ku3-babbar\",\n    \"s,a-ru-pa2-am i-s,e2-er\",\n    \"x x x x x\",\n    \"x x x x i-szu\",\n    \"isz-tu3 ha-musz-tim\",\n    \"sza x x x x\",\n    \"a-na x x x x\",\n    \"i-sza-qal szu-ma\",\n    \"la2 isz-qu2-ul\",\n    \"1(disz) 1/2(disz) gin2-ta\",\n    \"a-na 1(disz) ma-na-im\",\n    \"i-na iti 1(disz)-kam\",\n    \"s,i2-ib-tam2 u2-s,a-ab\"\n  ],\n  \"reverse\": [\n    \"[...]\",\n    \"x x [...]\",\n    \"[...]\"\n  ]\n}\n```\n\nThis reading is largely conjectural. The obverse is heavily encrusted and I could not read most signs with confidence, so I filled the 13 lines I counted with the formula of an Old Assyrian debt note, which is what the tablet's shape and script suggest. The numerals and the interest clause in particular are reconstructed from that formula rather than read from the clay. The reverse is almost entirely destroyed, with only traces of two signs near the upper left.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 12.93155666673556
+}

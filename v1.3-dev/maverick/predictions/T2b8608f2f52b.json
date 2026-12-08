@@ -1,0 +1,61 @@
+{
+  "id": "T2b8608f2f52b",
+  "system": "meta-llama/llama-4-maverick",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "3f9a22063b7f47d40def90fabd5da4c10b2b9bc2d2f05525d80f7f930a086c78",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:29:25.335733+00:00",
+  "reserved_usd": 0.18554879999999999,
+  "counted_input_tokens": null,
+  "cost_usd": 0.00183496,
+  "lines": {
+    "obverse": [
+      "1(disz) sila gur",
+      "1(disz) sila gur",
+      "1(disz) sila gur",
+      "1(disz) sila gur"
+    ],
+    "reverse": [
+      "1(disz) sila gur x [...]",
+      "x x x x x x x x"
+    ]
+  },
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796725765-KxG8GFOQZzYWisClptm1\",\"object\":\"chat.completion\",\"created\":1796725765,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) sila gur\\\",\\n    \\\"1(disz) sila gur\\\",\\n    \\\"1(disz) sila gur\\\",\\n    \\\"1(disz) sila gur\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(disz) sila gur x [...]\\\",\\n    \\\"x x x x x x x x\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":5080,\"completion_tokens\":80,\"total_tokens\":5160,\"cost\":0.00183496,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":128,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00183496,\"upstream_inference_prompt_cost\":0.00175496,\"upstream_inference_completions_cost\":0.00008},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 5080,
+    "completion_tokens": 80,
+    "total_tokens": 5160,
+    "cost": 0.00183496,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00183496,
+      "upstream_inference_prompt_cost": 0.00175496,
+      "upstream_inference_completions_cost": 8e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725765-KxG8GFOQZzYWisClptm1",
+  "served_model": "meta-llama/llama-4-maverick",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sila gur\",\n    \"1(disz) sila gur\",\n    \"1(disz) sila gur\",\n    \"1(disz) sila gur\"\n  ],\n  \"reverse\": [\n    \"1(disz) sila gur x [...]\",\n    \"x x x x x x x x\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 3.130968499928713
+}

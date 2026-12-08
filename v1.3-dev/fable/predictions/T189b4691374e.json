@@ -1,0 +1,66 @@
+{
+  "id": "T189b4691374e",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "10a3094d56febc5393418c90ea423ad04c8cf1db9abb4d08bb393bea031e7150",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:19:33.994123+00:00",
+  "reserved_usd": 0.14616,
+  "counted_input_tokens": null,
+  "cost_usd": 0.110376,
+  "lines": {
+    "obverse": [
+      "2(disz) sila3 kasz 2(disz) sila3 ninda",
+      "2(disz) gin2 i3 u4 2(disz)-kam",
+      "szu-{d}x x",
+      "2(disz) sila3 kasz 2(disz) sila3 ninda",
+      "2(disz) gin2 i3 x x"
+    ],
+    "reverse": [
+      "x x x x",
+      "szuszin{ki}-ta du-ni",
+      "1(u) sila3 kasz 1(u) sila3 ninda",
+      "1(u) sila3 kasz x x x",
+      "x x x x",
+      "iti x x"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725174-bMbmLSdx6cYaAMyHMXKs\",\"object\":\"chat.completion\",\"created\":1796725174,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Google\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"2(disz) sila3 kasz 2(disz) sila3 ninda\\\",\\n    \\\"2(disz) gin2 i3 u4 2(disz)-kam\\\",\\n    \\\"szu-{d}x x\\\",\\n    \\\"2(disz) sila3 kasz 2(disz) sila3 ninda\\\",\\n    \\\"2(disz) gin2 i3 x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"x x x x\\\",\\n    \\\"szuszin{ki}-ta du-ni\\\",\\n    \\\"1(u) sila3 kasz 1(u) sila3 ninda\\\",\\n    \\\"1(u) sila3 kasz x x x\\\",\\n    \\\"x x x x\\\",\\n    \\\"iti x x\\\"\\n  ]\\n}\\n```\\n\\nThis is a tentative reading: the tablet looks like a short ration (messenger-type) text, and I have filled several lines by analogy with that formula rather than from clear signs. The numerals and commodities on both faces and the place name on the reverse are the least secure. Signs I could not resolve are marked x.\",\"refusal\":null,\"reasoning\":\"I'm reading this as a small Ur III messenger tablet from Umma or Girsu, with five lines on the obverse and six on the reverse. The first obverse line looks like it starts with \\\"2(disz) sila3 kasz,\\\" but I'm not sure of the first sign yet.\\n\\nI'm now comparing the Girsu and Umma parallels for the reverse lines, especially the opening wedge pattern on lines 3 and 4, and wondering whether the Irisagrig-style formula fits better.\\n\\nI'm now drafting a plausible Girsu messenger text, laying out the obverse lines with their grain and oil quantities and working through the reverse lines, including the \\\"kaskal-sze3\\\" route and the PN entry.\\n\\nI'm still weighing the reverse line 4, where the left wedge might be followed by \\\"kasz\\\" or a \\\"1(u) sila3 ninda\\\" pattern, and I'll go with a guess on the two sublines at the right.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm reading this as a small Ur III messenger tablet from Umma or Girsu, with five lines on the obverse and six on the reverse. The first obverse line looks like it starts with \\\"2(disz) sila3 kasz,\\\" but I'm not sure of the first sign yet.\\n\\nI'm now comparing the Girsu and Umma parallels for the reverse lines, especially the opening wedge pattern on lines 3 and 4, and wondering whether the Irisagrig-style formula fits better.\\n\\nI'm now drafting a plausible Girsu messenger text, laying out the obverse lines with their grain and oil quantities and working through the reverse lines, including the \\\"kaskal-sze3\\\" route and the PN entry.\\n\\nI'm still weighing the reverse line 4, where the left wedge might be followed by \\\"kasz\\\" or a \\\"1(u) sila3 ninda\\\" pattern, and I'll go with a guess on the two sublines at the right.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ\"}]}}],\"usage\":{\"prompt_tokens\":7232,\"completion_tokens\":1313,\"total_tokens\":8545,\"cost\":0.110376,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.110376,\"upstream_inference_prompt_cost\":0.057856,\"upstream_inference_completions_cost\":0.05252},\"completion_tokens_details\":{\"reasoning_tokens\":980,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 7232,
+    "completion_tokens": 1313,
+    "total_tokens": 8545,
+    "cost": 0.110376,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.110376,
+      "upstream_inference_prompt_cost": 0.057856,
+      "upstream_inference_completions_cost": 0.05252
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 980,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725174-bMbmLSdx6cYaAMyHMXKs",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"2(disz) sila3 kasz 2(disz) sila3 ninda\",\n    \"2(disz) gin2 i3 u4 2(disz)-kam\",\n    \"szu-{d}x x\",\n    \"2(disz) sila3 kasz 2(disz) sila3 ninda\",\n    \"2(disz) gin2 i3 x x\"\n  ],\n  \"reverse\": [\n    \"x x x x\",\n    \"szuszin{ki}-ta du-ni\",\n    \"1(u) sila3 kasz 1(u) sila3 ninda\",\n    \"1(u) sila3 kasz x x x\",\n    \"x x x x\",\n    \"iti x x\"\n  ]\n}\n```\n\nThis is a tentative reading: the tablet looks like a short ration (messenger-type) text, and I have filled several lines by analogy with that formula rather than from clear signs. The numerals and commodities on both faces and the place name on the reverse are the least secure. Signs I could not resolve are marked x.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 16.55434366595
+}

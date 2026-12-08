@@ -1,0 +1,31 @@
+{
+  "dev_tablets": 45,
+  "native_images": 90,
+  "image_bytes": 121656909,
+  "unique_image_hashes": 90,
+  "attempt_receipts": 137,
+  "coverage": {
+    "fable": {
+      "unparseable": 3,
+      "parsed": 42
+    },
+    "maverick": {
+      "unparseable": 22,
+      "parsed": 23
+    },
+    "sol": {
+      "parsed": 45
+    },
+    "carbon": {}
+  },
+  "spend_usd": {
+    "OpenRouter": 5.427203529999999,
+    "OpenAI": 2.1674179999999996,
+    "Gemini": 0
+  },
+  "unknown_reserved_usd": {
+    "OpenRouter": 0,
+    "OpenAI": 0,
+    "Gemini": 0
+  }
+}

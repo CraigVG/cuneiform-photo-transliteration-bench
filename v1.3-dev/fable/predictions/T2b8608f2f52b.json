@@ -1,0 +1,63 @@
+{
+  "id": "T2b8608f2f52b",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "3f9a22063b7f47d40def90fabd5da4c10b2b9bc2d2f05525d80f7f930a086c78",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:19:47.415541+00:00",
+  "reserved_usd": 0.13496,
+  "counted_input_tokens": null,
+  "cost_usd": 0.080816,
+  "lines": {
+    "obverse": [
+      "1(disz) sila4",
+      "u4 2(u)-kam",
+      "ki ab-ba-sa6-ga-ta",
+      "in-ta-e3-a",
+      "i3-dab5"
+    ],
+    "reverse": [
+      "iti ezem-{d}nin-a-zu",
+      "mu ur-bi2-lum{ki}",
+      "ba-hul"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725187-hgVfaswc7N3N9yrWdnOa\",\"object\":\"chat.completion\",\"created\":1796725187,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"This reading is largely a guess: the signs are too worn and encrusted in the photographs for me to read with confidence. I have reconstructed it on the assumption that it is a small Ur III livestock receipt, and the animal entry, the personal names, the month and the year name should all be treated as uncertain.\\n\\n```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) sila4\\\",\\n    \\\"u4 2(u)-kam\\\",\\n    \\\"ki ab-ba-sa6-ga-ta\\\",\\n    \\\"in-ta-e3-a\\\",\\n    \\\"i3-dab5\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"iti ezem-{d}nin-a-zu\\\",\\n    \\\"mu ur-bi2-lum{ki}\\\",\\n    \\\"ba-hul\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":\"I'm guessing this is a small Ur III tablet, likely from Umma or Drehem, with about five obverse lines and three date lines on the reverse after some blank space. I'm starting to read the obverse, with a possible \\\"1(disz) udu\\\" opening on line 1, though the signs are hard to make out.\\n\\nI'm now drafting a plausible Drehem-style text for the tablet, with the obverse lines giving a quantity of sheep and a date, and the reverse lines giving a month name and a year formula. These readings are guesses, since the signs are hard to make out.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm guessing this is a small Ur III tablet, likely from Umma or Drehem, with about five obverse lines and three date lines on the reverse after some blank space. I'm starting to read the obverse, with a possible \\\"1(disz) udu\\\" opening on line 1, though the signs are hard to make out.\\n\\nI'm now drafting a plausible Drehem-style text for the tablet, with the obverse lines giving a quantity of sheep and a date, and the reverse lines giving a month name and a year formula. These readings are guesses, since the signs are hard to make out.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":5832,\"completion_tokens\":854,\"total_tokens\":6686,\"cost\":0.080816,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.080816,\"upstream_inference_prompt_cost\":0.046656,\"upstream_inference_completions_cost\":0.03416},\"completion_tokens_details\":{\"reasoning_tokens\":607,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 5832,
+    "completion_tokens": 854,
+    "total_tokens": 6686,
+    "cost": 0.080816,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.080816,
+      "upstream_inference_prompt_cost": 0.046656,
+      "upstream_inference_completions_cost": 0.03416
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 607,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725187-hgVfaswc7N3N9yrWdnOa",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "This reading is largely a guess: the signs are too worn and encrusted in the photographs for me to read with confidence. I have reconstructed it on the assumption that it is a small Ur III livestock receipt, and the animal entry, the personal names, the month and the year name should all be treated as uncertain.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) sila4\",\n    \"u4 2(u)-kam\",\n    \"ki ab-ba-sa6-ga-ta\",\n    \"in-ta-e3-a\",\n    \"i3-dab5\"\n  ],\n  \"reverse\": [\n    \"iti ezem-{d}nin-a-zu\",\n    \"mu ur-bi2-lum{ki}\",\n    \"ba-hul\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 13.404440375044942
+}

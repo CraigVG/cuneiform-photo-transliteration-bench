@@ -1,0 +1,71 @@
+{
+  "id": "T012f5d78519d",
+  "system": "meta-llama/llama-4-maverick",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "9e1e2c25eb4ebd01802bceed6277d86374356e01b00bcabf53e086e7787728ec",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:28:21.764992+00:00",
+  "reserved_usd": 0.18554879999999999,
+  "counted_input_tokens": null,
+  "cost_usd": 0.0019595,
+  "lines": {
+    "obverse": [
+      "1(u) 8(disz) gu2 1/2(disz) ma-na siki",
+      "1(u) gin2 igi-4(disz)-gal2 ku3-babbar",
+      "1(u) 5(disz) gin2 igi-4(disz)-gal2 ku3-babbar",
+      "1(u) 2(disz) gin2 ku3-babbar",
+      "1(u) gin2 ku3-babbar",
+      "1(u) gin2 ku3-babbar",
+      "1(u) 2(disz) gin2 ku3-babbar",
+      "1(u) gin2 ku3-babbar",
+      "1(u) gin2 ku3-babbar",
+      "1(u) 2(disz) gin2 ku3-babbar"
+    ],
+    "reverse": [
+      "szu+gid2-bi 1(u) 4(disz) gin2 igi-4(disz)-gal2 ku3-babbar",
+      "nig2-ka9-ak giri3-ni-i3-sa6",
+      "mu en {d}inanna ba-hun",
+      "[...] x x x x",
+      "[...] x x",
+      "[]"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n{\"id\":\"gen-1796725702-Fn53hfDAXmJycZ3tpm78\",\"object\":\"chat.completion\",\"created\":1796725702,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 8(disz) gu2 1/2(disz) ma-na siki\\\",\\n    \\\"1(u) gin2 igi-4(disz)-gal2 ku3-babbar\\\",\\n    \\\"1(u) 5(disz) gin2 igi-4(disz)-gal2 ku3-babbar\\\",\\n    \\\"1(u) 2(disz) gin2 ku3-babbar\\\",\\n    \\\"1(u) gin2 ku3-babbar\\\",\\n    \\\"1(u) gin2 ku3-babbar\\\",\\n    \\\"1(u) 2(disz) gin2 ku3-babbar\\\",\\n    \\\"1(u) gin2 ku3-babbar\\\",\\n    \\\"1(u) gin2 ku3-babbar\\\",\\n    \\\"1(u) 2(disz) gin2 ku3-babbar\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"szu+gid2-bi 1(u) 4(disz) gin2 igi-4(disz)-gal2 ku3-babbar\\\",\\n    \\\"nig2-ka9-ak giri3-ni-i3-sa6\\\",\\n    \\\"mu en {d}inanna ba-hun\\\",\\n    \\\"[...] x x x x\\\",\\n    \\\"[...] x x\\\",\\n    \\\"[]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4790,\"completion_tokens\":283,\"total_tokens\":5073,\"cost\":0.0019595,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0019595,\"upstream_inference_prompt_cost\":0.0016765,\"upstream_inference_completions_cost\":0.000283},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 4790,
+    "completion_tokens": 283,
+    "total_tokens": 5073,
+    "cost": 0.0019595,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0019595,
+      "upstream_inference_prompt_cost": 0.0016765,
+      "upstream_inference_completions_cost": 0.000283
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725702-Fn53hfDAXmJycZ3tpm78",
+  "served_model": "meta-llama/llama-4-maverick",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 8(disz) gu2 1/2(disz) ma-na siki\",\n    \"1(u) gin2 igi-4(disz)-gal2 ku3-babbar\",\n    \"1(u) 5(disz) gin2 igi-4(disz)-gal2 ku3-babbar\",\n    \"1(u) 2(disz) gin2 ku3-babbar\",\n    \"1(u) gin2 ku3-babbar\",\n    \"1(u) gin2 ku3-babbar\",\n    \"1(u) 2(disz) gin2 ku3-babbar\",\n    \"1(u) gin2 ku3-babbar\",\n    \"1(u) gin2 ku3-babbar\",\n    \"1(u) 2(disz) gin2 ku3-babbar\"\n  ],\n  \"reverse\": [\n    \"szu+gid2-bi 1(u) 4(disz) gin2 igi-4(disz)-gal2 ku3-babbar\",\n    \"nig2-ka9-ak giri3-ni-i3-sa6\",\n    \"mu en {d}inanna ba-hun\",\n    \"[...] x x x x\",\n    \"[...] x x\",\n    \"[]\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 7.892589874565601
+}

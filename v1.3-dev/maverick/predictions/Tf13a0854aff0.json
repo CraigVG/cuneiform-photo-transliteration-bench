@@ -1,0 +1,75 @@
+{
+  "id": "Tf13a0854aff0",
+  "system": "meta-llama/llama-4-maverick",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "3bcd5df4e5d8e7d6809d5f8ed3ab7c4d3236f2e08ae076bc97551ea94892a102",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:34:08.834514+00:00",
+  "reserved_usd": 0.18554879999999999,
+  "counted_input_tokens": null,
+  "cost_usd": 0.00192946,
+  "lines": {
+    "obverse": [
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 ninda",
+      "1(disz) gin2 i3",
+      "1(disz) gin2 zu2-lum",
+      "1(u) gin2 szesz",
+      "1(u) gin2 naga",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 ninda",
+      "1(disz) gin2 i3",
+      "1(disz) gin2 zu2-lum",
+      "1(u) gin2 szesz",
+      "1(u) gin2 naga"
+    ],
+    "reverse": [
+      "szu-nigin2 2(disz) sila3 kasz",
+      "szu-nigin2 2(disz) sila3 ninda",
+      "szu-nigin2 2(disz) gin2 i3",
+      "szu-nigin2 2(disz) gin2 zu2-lum",
+      "szu-nigin2 2(u) gin2 szesz",
+      "szu-nigin2 2(u) gin2 naga",
+      "igi x x x x",
+      "x x x x x x x x x"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796726049-9JOlGHJ5hbmSlhlPl2zG\",\"object\":\"chat.completion\",\"created\":1796726049,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) sila3 kasz\\\",\\n    \\\"1(disz) sila3 ninda\\\",\\n    \\\"1(disz) gin2 i3\\\",\\n    \\\"1(disz) gin2 zu2-lum\\\",\\n    \\\"1(u) gin2 szesz\\\",\\n    \\\"1(u) gin2 naga\\\",\\n    \\\"1(disz) sila3 kasz\\\",\\n    \\\"1(disz) sila3 ninda\\\",\\n    \\\"1(disz) gin2 i3\\\",\\n    \\\"1(disz) gin2 zu2-lum\\\",\\n    \\\"1(u) gin2 szesz\\\",\\n    \\\"1(u) gin2 naga\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"szu-nigin2 2(disz) sila3 kasz\\\",\\n    \\\"szu-nigin2 2(disz) sila3 ninda\\\",\\n    \\\"szu-nigin2 2(disz) gin2 i3\\\",\\n    \\\"szu-nigin2 2(disz) gin2 zu2-lum\\\",\\n    \\\"szu-nigin2 2(u) gin2 szesz\\\",\\n    \\\"szu-nigin2 2(u) gin2 naga\\\",\\n    \\\"igi x x x x\\\",\\n    \\\"x x x x x x x x x\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4790,\"completion_tokens\":276,\"total_tokens\":5066,\"cost\":0.00192946,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":128,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00192946,\"upstream_inference_prompt_cost\":0.00165346,\"upstream_inference_completions_cost\":0.000276},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 4790,
+    "completion_tokens": 276,
+    "total_tokens": 5066,
+    "cost": 0.00192946,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00192946,
+      "upstream_inference_prompt_cost": 0.00165346,
+      "upstream_inference_completions_cost": 0.000276
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796726049-9JOlGHJ5hbmSlhlPl2zG",
+  "served_model": "meta-llama/llama-4-maverick",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda\",\n    \"1(disz) gin2 i3\",\n    \"1(disz) gin2 zu2-lum\",\n    \"1(u) gin2 szesz\",\n    \"1(u) gin2 naga\",\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda\",\n    \"1(disz) gin2 i3\",\n    \"1(disz) gin2 zu2-lum\",\n    \"1(u) gin2 szesz\",\n    \"1(u) gin2 naga\"\n  ],\n  \"reverse\": [\n    \"szu-nigin2 2(disz) sila3 kasz\",\n    \"szu-nigin2 2(disz) sila3 ninda\",\n    \"szu-nigin2 2(disz) gin2 i3\",\n    \"szu-nigin2 2(disz) gin2 zu2-lum\",\n    \"szu-nigin2 2(u) gin2 szesz\",\n    \"szu-nigin2 2(u) gin2 naga\",\n    \"igi x x x x\",\n    \"x x x x x x x x x\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 6.994631666690111
+}

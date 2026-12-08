@@ -1,0 +1,64 @@
+{
+  "id": "T3215779a3738",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "15802ac5c0fa8f9f5e634e784a8b8448a3f876a209cd77252cc920101b71f10b",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:19:50.343004+00:00",
+  "reserved_usd": 0.115648,
+  "counted_input_tokens": null,
+  "cost_usd": 0.082544,
+  "lines": {
+    "obverse": [
+      "1(disz) sila4",
+      "ensi2 nibru{ki}",
+      "x x x",
+      "u4 2(u) 6(disz)-kam"
+    ],
+    "reverse": [
+      "mu-kux(DU)",
+      "ab-ba-sa6-ga",
+      "i3-dab5",
+      "iti ezem-mah",
+      "mu en eridu{ki} ba-hun"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725190-Vd3UUB8uribGXrkfUtbn\",\"object\":\"chat.completion\",\"created\":1796725190,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"This is a tentative reading: the signs are worn and I could not read most of them with confidence. The layout follows a standard Ur III livestock receipt, and the personal name, month and year lines in particular are reconstructed from that formula rather than read clearly.\\n\\n```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) sila4\\\",\\n    \\\"ensi2 nibru{ki}\\\",\\n    \\\"x x x\\\",\\n    \\\"u4 2(u) 6(disz)-kam\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"mu-kux(DU)\\\",\\n    \\\"ab-ba-sa6-ga\\\",\\n    \\\"i3-dab5\\\",\\n    \\\"iti ezem-mah\\\",\\n    \\\"mu en eridu{ki} ba-hun\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":\"I'm reading this as a small Ur III tablet, likely a Drehem or Umma tag. On the obverse I'm trying to make out the first line, something like \\\"1(disz) sila4\\\" followed by a personal name, and the fourth line, which may end in \\\"-kam\\\" with a number in front of it.\\n\\nI'm still weighing the obverse readings for line 4, which might be \\\"u4 2(u) 6(disz)-kam\\\" based on the stacked wedges at the right edge. On the reverse I'm tentatively sorting out lines like \\\"mu-kux(DU)\\\" and \\\"ab-ba-sa6-ga i3-dab5\\\", though the exact reading is still uncertain.\\n\\nI'm working through the line 4 reading, which I'm weighing as \\\"u4 2(u) 6(disz)-kam\\\" against \\\"u4 n-kam\\\" with the count unclear. Line 1 on the obverse looks like a vertical wedge for \\\"1(disz)\\\" followed by a box sign for \\\"sila4\\\", and I'm thinking line 2 might start with \\\"ensi2\\\". On the reverse I'm tentatively matching \\\"mu-kux(DU)\\\" on line 1, with \\\"ab-ba-sa6-ga\\\" and \\\"i3-dab5\\\" on the next two lines.\\n\\nI'm working through the reverse of this Ur III tablet, where the rows look like five lines: \\\"mu-kux(DU)\\\", \\\"ab-ba-sa6-ga\\\", \\\"i3-dab5\\\", an \\\"iti\\\" line, and a closing \\\"mu\\\" line. For the obverse I'm considering \\\"1(disz) sila4\\\" followed by an \\\"ensi2\\\" reading, though I haven't settled on the exact sign.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm reading this as a small Ur III tablet, likely a Drehem or Umma tag. On the obverse I'm trying to make out the first line, something like \\\"1(disz) sila4\\\" followed by a personal name, and the fourth line, which may end in \\\"-kam\\\" with a number in front of it.\\n\\nI'm still weighing the obverse readings for line 4, which might be \\\"u4 2(u) 6(disz)-kam\\\" based on the stacked wedges at the right edge. On the reverse I'm tentatively sorting out lines like \\\"mu-kux(DU)\\\" and \\\"ab-ba-sa6-ga i3-dab5\\\", though the exact reading is still uncertain.\\n\\nI'm working through the line 4 reading, which I'm weighing as \\\"u4 2(u) 6(disz)-kam\\\" against \\\"u4 n-kam\\\" with the count unclear. Line 1 on the obverse looks like a vertical wedge for \\\"1(disz)\\\" followed by a box sign for \\\"sila4\\\", and I'm thinking line 2 might start with \\\"ensi2\\\". On the reverse I'm tentatively matching \\\"mu-kux(DU)\\\" on line 1, with \\\"ab-ba-sa6-ga\\\" and \\\"i3-dab5\\\" on the next two lines.\\n\\nI'm working through the reverse of this Ur III tablet, where the rows look like five lines: \\\"mu-kux(DU)\\\", \\\"ab-ba-sa6-ga\\\", \\\"i3-dab5\\\", an \\\"iti\\\" line, and a closing \\\"mu\\\" line. For the obverse I'm considering \\\"1(disz) sila4\\\" followed by an \\\"ensi2\\\" reading, though I haven't settled on the exact sign.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":3418,\"completion_tokens\":1380,\"total_tokens\":4798,\"cost\":0.082544,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.082544,\"upstream_inference_prompt_cost\":0.027344,\"upstream_inference_completions_cost\":0.0552},\"completion_tokens_details\":{\"reasoning_tokens\":1141,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 3418,
+    "completion_tokens": 1380,
+    "total_tokens": 4798,
+    "cost": 0.082544,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.082544,
+      "upstream_inference_prompt_cost": 0.027344,
+      "upstream_inference_completions_cost": 0.0552
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1141,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725190-Vd3UUB8uribGXrkfUtbn",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "This is a tentative reading: the signs are worn and I could not read most of them with confidence. The layout follows a standard Ur III livestock receipt, and the personal name, month and year lines in particular are reconstructed from that formula rather than read clearly.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) sila4\",\n    \"ensi2 nibru{ki}\",\n    \"x x x\",\n    \"u4 2(u) 6(disz)-kam\"\n  ],\n  \"reverse\": [\n    \"mu-kux(DU)\",\n    \"ab-ba-sa6-ga\",\n    \"i3-dab5\",\n    \"iti ezem-mah\",\n    \"mu en eridu{ki} ba-hun\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 17.63892304105684
+}

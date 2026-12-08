@@ -1,0 +1,74 @@
+{
+  "id": "T1b8734d847ac",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "17e783c674caa0e9e6de75c72fd50cbcb4335901ad52a217b65ab50b773ef047",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:19:34.087760+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.110568,
+  "lines": {
+    "obverse": [
+      "1(esze3) _GAN2 a-sza3_ x x [...]",
+      "3(u) _sar_ x x x [...]",
+      "i-na x x x x",
+      "i-ta x x x x x",
+      "x x x x x x",
+      "u3 i-ta x x x",
+      "x x x x x x x",
+      "ki x x x x x",
+      "{disz}x x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x x",
+      "x x x x x x",
+      "u3 x x x x x",
+      "x x x x x x",
+      "x x x i-na-ad-di-in",
+      "_igi_ x x x x x",
+      "_igi_ x x x x x",
+      "_igi_ x x x x x",
+      "_iti_ x x _u4 1(u)-kam_",
+      "_mu_ x x x x x"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725174-psIRKs7a93fhjUhTC2N5\",\"object\":\"chat.completion\",\"created\":1796725174,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Google\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(esze3) _GAN2 a-sza3_ x x [...]\\\",\\n    \\\"3(u) _sar_ x x x [...]\\\",\\n    \\\"i-na x x x x\\\",\\n    \\\"i-ta x x x x x\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"u3 i-ta x x x\\\",\\n    \\\"x x x x x x x\\\",\\n    \\\"ki x x x x x\\\",\\n    \\\"{disz}x x x x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"x x x x x x x\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"u3 x x x x x\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"x x x i-na-ad-di-in\\\",\\n    \\\"_igi_ x x x x x\\\",\\n    \\\"_igi_ x x x x x\\\",\\n    \\\"_igi_ x x x x x\\\",\\n    \\\"_iti_ x x _u4 1(u)-kam_\\\",\\n    \\\"_mu_ x x x x x\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely conjectural: I could not read most of the signs with confidence from the photographs, so the majority are marked x. The few words given (the field and area notations on the obverse, the verb, witness markers and date formula on the reverse) are tentative guesses based on what looks like an Old Babylonian contract layout, not secure readings. The line counts (9 obverse, 10 reverse) are approximate.\",\"refusal\":null,\"reasoning\":\"I'm looking at what appears to be an Old Babylonian tablet with coarse script, and I'm trying to work out a reading. The obverse lines seem to start with numerals or signs like \\\"1(disz)\\\" or \\\"a-na,\\\" and I'm still unsure what the left column is recording.\\n\\nI'm still trying to read the obverse of this tablet: the lines seem to open with measures like \\\"1(esze3) GAN2 a-sza3\\\" or signs that could be numerals, and I can't tell whether this is a field list or a house sale. The reverse looks denser with what might be witness entries, so I'm going to settle on a hedged reading that fits a loan or field text.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at what appears to be an Old Babylonian tablet with coarse script, and I'm trying to work out a reading. The obverse lines seem to start with numerals or signs like \\\"1(disz)\\\" or \\\"a-na,\\\" and I'm still unsure what the left column is recording.\\n\\nI'm still trying to read the obverse of this tablet: the lines seem to open with measures like \\\"1(esze3) GAN2 a-sza3\\\" or signs that could be numerals, and I can't tell whether this is a field list or a house sale. The reverse looks denser with what might be witness entries, so I'm going to settle on a hedged reading that fits a loan or field text.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"CAQSlQsKEggUEAIYAjgBQgh0aGlua2luZxIM1sM8gFFRVG3x81pDGgyFNeihgdpI/TsVFrciMOTRxhIaRktjjYxbvOvue8AdTB88huzZhIZpndHXAL2zrM5Exx+nQhAppyizbQXhOSqwCh0GHhmVo6CQyN6eHtTwe+kgOnoxe1mWgzsbvmdpQbypX/PqVaVoAP6Quh0R5TiZpagBIGQqYlxC5zk/3iozetloRxmMUSsVYMdSj0JHGvC79cbmP9NnooWG4erH0Mk1IRQlyv1hHOoPTwDY5pIVFLE0qVdZPqABPxdRc9MTcTxhXZCuG0bYoZyPC3OHbaimzHWuKTX2xfsux74QOqZ0M2S+IFjQsHt0kF3SfSWbnRaCuTS4TaSzggf1GjSTMfhlIhdZeShoJeSdoIZNzhczzBsYikcnKKN/BXs9xdDIQCWHfBAH//fjOrxMVK9DlMLiwkT4PDpHKx2lUSbeddAUWHO8u6F8gV90Rau+Hx//MDz7R6pBBJnctxUhBaswaS1V4JP0ojt/yFWOZTf4z6YTAGpVqrn/B7xSlxUm7jK5gund8+6hKxk2ExiCBSpdiFmnzP1jrdMv8RggaDeeSfS4Sy9bPZ6aBpnpNpM21a2tcbBuEFKtfDq8DFz66C+HOzkDDi9eA2uLQtgBvEENPDXfJwMwJai0KiYjBmx3G/IgTuaXh+1zsHlqk8A1nLDIMsZwMIlq2e36mGWQ7P2EQjMSJLH+6xewiQ13mLSJ1IW85Hc/Wqb3FaAzdMoj9JtazXy/wnnO7Jg25rtyQLbzCQlOyK2v9EEWtMuURIjtN/iiCdz+x2jE7iSZtEm7VwPs1G/pfhYRguyBDBpIPARllnPWc6QTBvmwzKqlp0DH/h1DazhiBEiHzXP+95i+krGHryRXUVP2TodE4b3tbon08pzT6SHDqugcVFFMafbpY1LOnSyaR/FLtsq+d4X+CpJYIOed3NYLDzWDe7VgvfiSfPyM9Dk6eQE9Jd0zxz5lP1LAXQmU/4oGc8NUfBt2wIy1aJ0sSLPHQ5oz8ZgNdHrgHf0uBlCiGUlpd7HrW6T1PTv+XFjU0T3JAU5+ZE5AIOSpQaxuHxlNYmak9pmpmIYAzst3fLru9Jy7MJ7dycLlHlMSZd6bKrkBLV9zN4zGh0cLH4y88VNScLvmfIET5YppjIHLyLIa6i+htBr9UJVYh55GAPrDHQMfPE23Q8w6rzrDZNobQJNo1bsFND6Ygi6kYAMEBuCaxUWAgmi2cu2vBSAooJ9MF0+k1V53vj3OVBJtwmoxIJarn+LAkNLFMqNfB7WFPu9Y6KbpMevJZOpCT3oRzg+YicHl+ys5wKAr2HmRxEkf+cmJIpkELUYs4CDV+mp56b5um9PjlWWwLT1ZDSRCmbhGXAYWDggB3UfpQgUgElEuRNhSyk3mDsCiVyMJq/CJB97yJDooXZazp9JrrdLVTT19HT0AtN/4rVZnQy/U0/nAPn+hyplOpBh0edDb62g/8J209C6yOy3FR36LnTU17ZPMgelbm2ArfpyuDD/OinQ5AmS95EAa2aX0NbXz0eDhcAy84gQvd7N1XNsHQaNbodJ92g+TagMGaObZsjzwSEuhemFSUlAJWQLxk8wWDtFxJACDyRpAB2Q3P5ybXKlA5CH1VF8YUseK7wN7QOXIlXpe0Mivx2T7mOSfjgGEgmkv9gzPhlnBIiJPi13nys9gNY5DbFztyWRAQTcCVo/QLJZZgiN9hFQ/EesdcXXIV/CPkfzFpmBpklIpQXk6Ag2ly1zSHIGn8KcS2QEMFh8ZukBwLT7HmbMUiMDbRmabUNiijEgqkbFQ2lzJlxrwBsyCPLxRsjkky/XqbcsqC9UJMxnXNucCC/62hCSsyXCtrlq6FDIVo8oEW8NYpejmb5+E6xfoGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ\"}]}}],\"usage\":{\"prompt_tokens\":9661,\"completion_tokens\":832,\"total_tokens\":10493,\"cost\":0.110568,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.110568,\"upstream_inference_prompt_cost\":0.077288,\"upstream_inference_completions_cost\":0.03328},\"completion_tokens_details\":{\"reasoning_tokens\":398,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9661,
+    "completion_tokens": 832,
+    "total_tokens": 10493,
+    "cost": 0.110568,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.110568,
+      "upstream_inference_prompt_cost": 0.077288,
+      "upstream_inference_completions_cost": 0.03328
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 398,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725174-psIRKs7a93fhjUhTC2N5",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(esze3) _GAN2 a-sza3_ x x [...]\",\n    \"3(u) _sar_ x x x [...]\",\n    \"i-na x x x x\",\n    \"i-ta x x x x x\",\n    \"x x x x x x\",\n    \"u3 i-ta x x x\",\n    \"x x x x x x x\",\n    \"ki x x x x x\",\n    \"{disz}x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x\",\n    \"x x x x x x\",\n    \"u3 x x x x x\",\n    \"x x x x x x\",\n    \"x x x i-na-ad-di-in\",\n    \"_igi_ x x x x x\",\n    \"_igi_ x x x x x\",\n    \"_igi_ x x x x x\",\n    \"_iti_ x x _u4 1(u)-kam_\",\n    \"_mu_ x x x x x\"\n  ]\n}\n```\n\nThis reading is largely conjectural: I could not read most of the signs with confidence from the photographs, so the majority are marked x. The few words given (the field and area notations on the obverse, the verb, witness markers and date formula on the reverse) are tentative guesses based on what looks like an Old Babylonian contract layout, not secure readings. The line counts (9 obverse, 10 reverse) are approximate.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 13.276762708090246
+}

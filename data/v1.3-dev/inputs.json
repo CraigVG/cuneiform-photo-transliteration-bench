@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "T012f5d78519d",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/adb0eb74-3d88-4546-b371-b0a6331976fa",
+    "source_size": [
+      6081,
+      10997
+    ],
+    "credit": "BC.008436: (photo by Wagensonner, K., 2022)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T012f5d78519d-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2386,
+          3718
+        ],
+        "sha256": "29f538c79110852c36476eccd31e15d597447c9b5c6fe5b0e5aea94ee0f1b002",
+        "bytes": 2012220,
+        "region": [
+          2280,
+          1388,
+          2386,
+          3718
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:adb0eb74-3d88-4546-b371-b0a6331976fa/2280,1388,2386,3718/full/0/default.jpg"
+      },
+      {
+        "file": "T012f5d78519d-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2386,
+          3718
+        ],
+        "sha256": "abdb951b29f1751c77d3f8d7f9765e5e74950781dcaf0fc509a84ac13ce6b461",
+        "bytes": 2062190,
+        "region": [
+          2280,
+          6310,
+          2386,
+          3718
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:adb0eb74-3d88-4546-b371-b0a6331976fa/2280,6310,2386,3718/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T17c733785d5c",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/27ee0c32-ad03-4251-98a7-583c16a9e418",
+    "source_size": [
+      6330,
+      12739
+    ],
+    "credit": "BC.026329: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T17c733785d5c-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2604,
+          4550
+        ],
+        "sha256": "418a29d8937e69a78e1fc681c1c737f724481e679a4f61b38848ff4538d4e8e4",
+        "bytes": 2610735,
+        "region": [
+          2272,
+          1395,
+          2604,
+          4550
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:27ee0c32-ad03-4251-98a7-583c16a9e418/2272,1395,2604,4550/full/0/default.jpg"
+      },
+      {
+        "file": "T17c733785d5c-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2604,
+          4489
+        ],
+        "sha256": "dc970cc67cdf15c84019bf6b459c42bded864d35ace2e938a1718761b78bc3ef",
+        "bytes": 2415940,
+        "region": [
+          2272,
+          7219,
+          2604,
+          4489
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:27ee0c32-ad03-4251-98a7-583c16a9e418/2272,7219,2604,4489/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T189b4691374e",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/1f559ce3-384b-4664-949d-8f598dfb328b",
+    "source_size": [
+      4816,
+      6637
+    ],
+    "credit": "BC.023054: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T189b4691374e-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1577,
+          1726
+        ],
+        "sha256": "d088495b0fdbcfdab0e05c9eca1f91001bc73ffe29a188720044e5316de77a68",
+        "bytes": 615493,
+        "region": [
+          1960,
+          1145,
+          1577,
+          1726
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:1f559ce3-384b-4664-949d-8f598dfb328b/1960,1145,1577,1726/full/0/default.jpg"
+      },
+      {
+        "file": "T189b4691374e-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1561,
+          1726
+        ],
+        "sha256": "2bbdaa1d84fb7ae547308f6eb69ad7eeec7a45473e2b8d575dab5c83035ea141",
+        "bytes": 618123,
+        "region": [
+          1976,
+          3899,
+          1561,
+          1726
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:1f559ce3-384b-4664-949d-8f598dfb328b/1976,3899,1561,1726/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T1b8734d847ac",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/62c804fc-dd68-416f-9e44-3e742d416445",
+    "source_size": [
+      5845,
+      10549
+    ],
+    "credit": "BC.018631: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T1b8734d847ac-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2308,
+          3390
+        ],
+        "sha256": "b1f1e18a60a8bda65c8c31217431764090d967d2243378556c6ce50f60314b5c",
+        "bytes": 1405471,
+        "region": [
+          2007,
+          1407,
+          2308,
+          3390
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:62c804fc-dd68-416f-9e44-3e742d416445/2007,1407,2308,3390/full/0/default.jpg"
+      },
+      {
+        "file": "T1b8734d847ac-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2333,
+          3466
+        ],
+        "sha256": "7294e50fd1dfa6dd974a672bac0ca6be96c0b151377d5e4f2316dd6845af6fee",
+        "bytes": 1379345,
+        "region": [
+          2007,
+          5953,
+          2333,
+          3466
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:62c804fc-dd68-416f-9e44-3e742d416445/2007,5953,2333,3466/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T2885cc7e6951",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/7a0a239a-0f63-4dd7-b63e-b9dab81970ef",
+    "source_size": [
+      5923,
+      10978
+    ],
+    "credit": "BC.021071: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T2885cc7e6951-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2479,
+          3555
+        ],
+        "sha256": "67f2758788c055b7a504a07f3a27f8736a622e22c3e0796626a26bc70d2ec562",
+        "bytes": 1774692,
+        "region": [
+          1957,
+          1411,
+          2479,
+          3555
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:7a0a239a-0f63-4dd7-b63e-b9dab81970ef/1957,1411,2479,3555/full/0/default.jpg"
+      },
+      {
+        "file": "T2885cc7e6951-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2479,
+          3555
+        ],
+        "sha256": "db861a02aed07dde6e25d6cd0e9a8f809b016b16dc3a197b06b494a6545cf45b",
+        "bytes": 1819038,
+        "region": [
+          1957,
+          6195,
+          2479,
+          3555
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:7a0a239a-0f63-4dd7-b63e-b9dab81970ef/1957,6195,2479,3555/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T28d2898ae181",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/e5c3ec38-e381-4493-b0c5-5b6e86c80006",
+    "source_size": [
+      5436,
+      8269
+    ],
+    "credit": "BC.018940: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T28d2898ae181-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2028,
+          2205
+        ],
+        "sha256": "57472ebff359a2b1180bab683e0edde561ca16173e021cc567c68cef94ffffb0",
+        "bytes": 867498,
+        "region": [
+          2088,
+          1398,
+          2028,
+          2205
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:e5c3ec38-e381-4493-b0c5-5b6e86c80006/2088,1398,2028,2205/full/0/default.jpg"
+      },
+      {
+        "file": "T28d2898ae181-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2068,
+          2225
+        ],
+        "sha256": "e92b8b2e14ea400b9b6d6f7e7a3b897d57ff2fa42c39f792fc3c17cd1549ce60",
+        "bytes": 933986,
+        "region": [
+          2068,
+          4745,
+          2068,
+          2225
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:e5c3ec38-e381-4493-b0c5-5b6e86c80006/2068,4745,2068,2225/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T2b8608f2f52b",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/9f00eb2f-ecd6-4468-9605-f560874cca7f",
+    "source_size": [
+      4816,
+      5944
+    ],
+    "credit": "BC.024900: (photo by Wagensonner, K., 2023)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T2b8608f2f52b-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1395,
+          1527
+        ],
+        "sha256": "55b5fd0eec9880c7fa06ba89469bdb2bd8e1d4423b03df26944c5f98a0a54791",
+        "bytes": 417710,
+        "region": [
+          1810,
+          1013,
+          1395,
+          1527
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:9f00eb2f-ecd6-4468-9605-f560874cca7f/1810,1013,1395,1527/full/0/default.jpg"
+      },
+      {
+        "file": "T2b8608f2f52b-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1412,
+          1544
+        ],
+        "sha256": "ffefa5d011537f3fddf66238c26ebdb66732ba9e8b752ad5257d47759f36d4b6",
+        "bytes": 441333,
+        "region": [
+          1810,
+          3387,
+          1412,
+          1544
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:9f00eb2f-ecd6-4468-9605-f560874cca7f/1810,3387,1412,1544/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T3215779a3738",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/17ae6ed0-fa8f-48f1-840c-de39078a7bb0",
+    "source_size": [
+      4816,
+      4828
+    ],
+    "credit": "BC.022208: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T3215779a3738-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1063,
+          1161
+        ],
+        "sha256": "f57970e54a0c837002b71d1b336f738b8147aaa7a6465c53fe2b38e15f079630",
+        "bytes": 253305,
+        "region": [
+          1661,
+          830,
+          1063,
+          1161
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:17ae6ed0-fa8f-48f1-840c-de39078a7bb0/1661,830,1063,1161/full/0/default.jpg"
+      },
+      {
+        "file": "T3215779a3738-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1063,
+          1161
+        ],
+        "sha256": "264f6136e607871dc9bcdd40864aa8c14d19fff0409d2610de78346302adc61d",
+        "bytes": 256355,
+        "region": [
+          1661,
+          2655,
+          1063,
+          1161
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:17ae6ed0-fa8f-48f1-840c-de39078a7bb0/1661,2655,1063,1161/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T3cc8d9ffac0a",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/a193a94f-1ba7-43b1-8e73-17701716c239",
+    "source_size": [
+      5916,
+      10627
+    ],
+    "credit": "BC.019114: (photo by Wagensonner, K., 2022)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T3cc8d9ffac0a-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2300,
+          3517
+        ],
+        "sha256": "82f788db5a0d18a995382df55caea0a4c782e4a4d1b1ef2e351ae317bf77003f",
+        "bytes": 1506440,
+        "region": [
+          2225,
+          1392,
+          2300,
+          3517
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:a193a94f-1ba7-43b1-8e73-17701716c239/2225,1392,2300,3517/full/0/default.jpg"
+      },
+      {
+        "file": "T3cc8d9ffac0a-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2300,
+          3542
+        ],
+        "sha256": "d5f03c1619c534a2efcad2fd87c0b38322f18702ddc1e349187dc1721b0bff76",
+        "bytes": 1597507,
+        "region": [
+          2225,
+          6098,
+          2300,
+          3542
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:a193a94f-1ba7-43b1-8e73-17701716c239/2225,6098,2300,3542/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T3e2dcfb79aa2",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/c1258bdb-e886-429e-9111-674ae264c327",
+    "source_size": [
+      6048,
+      11719
+    ],
+    "credit": "BC.015896: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T3e2dcfb79aa2-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2424,
+          4102
+        ],
+        "sha256": "8799f2ff466b0016eda6bc41ad4ca6e1661af1ac0fc386ef78a4235bfa64a2f8",
+        "bytes": 1980154,
+        "region": [
+          2230,
+          1395,
+          2424,
+          4102
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:c1258bdb-e886-429e-9111-674ae264c327/2230,1395,2424,4102/full/0/default.jpg"
+      },
+      {
+        "file": "T3e2dcfb79aa2-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2424,
+          4073
+        ],
+        "sha256": "7545612dc9025ce89779e25a6bcf4c356ee86e0ad4b8637e099473e3706ba1d3",
+        "bytes": 1970736,
+        "region": [
+          2230,
+          6669,
+          2424,
+          4073
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:c1258bdb-e886-429e-9111-674ae264c327/2230,6669,2424,4073/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T3f7df281e7f6",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/3a66d6b5-1a25-43ef-9d33-a6ce64f475bb",
+    "source_size": [
+      4816,
+      6457
+    ],
+    "credit": "BC.015442: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T3f7df281e7f6-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1611,
+          1776
+        ],
+        "sha256": "3a62471fcdd944de70ba84fc05cc69a08b955bfc7a75b1990ca09aa9785030f8",
+        "bytes": 574862,
+        "region": [
+          1843,
+          1029,
+          1611,
+          1776
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:3a66d6b5-1a25-43ef-9d33-a6ce64f475bb/1843,1029,1611,1776/full/0/default.jpg"
+      },
+      {
+        "file": "T3f7df281e7f6-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1628,
+          1776
+        ],
+        "sha256": "3583b21d7a08737fe08890af0151111ce6ba534f87e910b11d15001864d35a2f",
+        "bytes": 597610,
+        "region": [
+          1843,
+          3668,
+          1628,
+          1776
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:3a66d6b5-1a25-43ef-9d33-a6ce64f475bb/1843,3668,1628,1776/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T41bc76374ba7",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/c86b8720-fd15-49da-b834-750541359a18",
+    "source_size": [
+      5851,
+      10824
+    ],
+    "credit": "BC.016139: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T41bc76374ba7-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2526,
+          3737
+        ],
+        "sha256": "61b641794f4087145df476867dbb82eb89356d82e1efe402a2b4acf405abe350",
+        "bytes": 1883932,
+        "region": [
+          2114,
+          1263,
+          2526,
+          3737
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:c86b8720-fd15-49da-b834-750541359a18/2114,1263,2526,3737/full/0/default.jpg"
+      },
+      {
+        "file": "T41bc76374ba7-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2500,
+          3865
+        ],
+        "sha256": "757224668c0cd260f2e31a833dc30af68aee37f5dccea567003a040c9abbfff6",
+        "bytes": 1821173,
+        "region": [
+          2114,
+          6031,
+          2500,
+          3865
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:c86b8720-fd15-49da-b834-750541359a18/2114,6031,2500,3865/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T45691de5df97",
+    "tier": "C",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/18d5713f-735f-4199-b9f7-7e2b8990da9b",
+    "source_size": [
+      7223,
+      4911
+    ],
+    "credit": "BC.013883: (photo by Wagensonner, K., 2019)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T45691de5df97-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2715,
+          4213
+        ],
+        "sha256": "4079a57e05c64aec397f76c450d3906597e56b0db5b1987bcf9062a0e560f46a",
+        "bytes": 2037465,
+        "region": [
+          249,
+          374,
+          2715,
+          4213
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:18d5713f-735f-4199-b9f7-7e2b8990da9b/249,374,2715,4213/full/0/default.jpg"
+      },
+      {
+        "file": "T45691de5df97-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2740,
+          4213
+        ],
+        "sha256": "f05f4a3ae8d518111fcff0618954bd9c784f23416f67710b799eac8f3d52ece9",
+        "bytes": 1983261,
+        "region": [
+          4234,
+          374,
+          2740,
+          4213
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:18d5713f-735f-4199-b9f7-7e2b8990da9b/4234,374,2740,4213/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T478196de9248",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/52b7df40-03fe-4361-9e30-e977fdbc3c37",
+    "source_size": [
+      8295,
+      9009
+    ],
+    "credit": "BC.019653: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T478196de9248-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2489,
+          5549
+        ],
+        "sha256": "3167febcc5e9a60bf04405d33e0d99dc57cda2dc77d775bc4c9681c596faf004",
+        "bytes": 2310414,
+        "region": [
+          2002,
+          1401,
+          2489,
+          5549
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:52b7df40-03fe-4361-9e30-e977fdbc3c37/2002,1401,2489,5549/full/0/default.jpg"
+      },
+      {
+        "file": "T478196de9248-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2488,
+          5720
+        ],
+        "sha256": "9d4e0f8a12d196bd05bcda6e7799e9242c2db662078e39837d9937c4fde36cc3",
+        "bytes": 2131862,
+        "region": [
+          5721,
+          1258,
+          2488,
+          5720
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:52b7df40-03fe-4361-9e30-e977fdbc3c37/5721,1258,2488,5720/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T4c6c997f44dc",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/779ed751-8f0e-4ce7-ba35-eaa7e14de4db",
+    "source_size": [
+      5027,
+      6885
+    ],
+    "credit": "BC.016484: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T4c6c997f44dc-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2133,
+          1977
+        ],
+        "sha256": "ddcdcba2252eb7b327b956cd37e23bcc99836e16ed2f19f3ae1632153186dfd7",
+        "bytes": 938052,
+        "region": [
+          1837,
+          1041,
+          2133,
+          1977
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:779ed751-8f0e-4ce7-ba35-eaa7e14de4db/1837,1041,2133,1977/full/0/default.jpg"
+      },
+      {
+        "file": "T4c6c997f44dc-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2133,
+          1977
+        ],
+        "sha256": "361a5a70e25039010ecaa5f24954d5132c29599b6f0bdef3e58ed1e7928fbd2e",
+        "bytes": 938914,
+        "region": [
+          1837,
+          3902,
+          2133,
+          1977
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:779ed751-8f0e-4ce7-ba35-eaa7e14de4db/1837,3902,2133,1977/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T58c8691254ea",
+    "tier": "C",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/9880b94c-fdd7-4950-acfe-9a819b2b673e",
+    "source_size": [
+      5436,
+      10411
+    ],
+    "credit": "BC.021209: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T58c8691254ea-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2234,
+          3545
+        ],
+        "sha256": "d4f7f9695ffe5f1c666bfc5b9d36c7ff9fdfb576c3583b6ac7d98e396627e4af",
+        "bytes": 991294,
+        "region": [
+          1961,
+          1190,
+          2234,
+          3545
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:9880b94c-fdd7-4950-acfe-9a819b2b673e/1961,1190,2234,3545/full/0/default.jpg"
+      },
+      {
+        "file": "T58c8691254ea-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2234,
+          3470
+        ],
+        "sha256": "2d39e4afc80bb676a0441ff27b5a238e38748b546153e916e42bc540865ffeb4",
+        "bytes": 1059811,
+        "region": [
+          1961,
+          5776,
+          2234,
+          3470
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:9880b94c-fdd7-4950-acfe-9a819b2b673e/1961,5776,2234,3470/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T67ec715c77a9",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/bd233e80-0290-461f-ad07-c9de3d0c4c34",
+    "source_size": [
+      5012,
+      7058
+    ],
+    "credit": "BC.015697: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T67ec715c77a9-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2039,
+          2007
+        ],
+        "sha256": "cf13ea173434d38703d708ff21cd8527fe40ff382ff067360cfdb3b1d4ffa0a5",
+        "bytes": 856342,
+        "region": [
+          1901,
+          1090,
+          2039,
+          2007
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:bd233e80-0290-461f-ad07-c9de3d0c4c34/1901,1090,2039,2007/full/0/default.jpg"
+      },
+      {
+        "file": "T67ec715c77a9-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2039,
+          2006
+        ],
+        "sha256": "f9051fc1d145e9574dfc6cedecf4fb29ba36ccd8485c95d7dde1f7620b1de659",
+        "bytes": 900946,
+        "region": [
+          1901,
+          4031,
+          2039,
+          2006
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:bd233e80-0290-461f-ad07-c9de3d0c4c34/1901,4031,2039,2006/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T703360128078",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/1d786bc2-ef13-40a8-b3d6-adf5b547ef54",
+    "source_size": [
+      4816,
+      5785
+    ],
+    "credit": "BC.023036: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T703360128078-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1395,
+          1429
+        ],
+        "sha256": "c25f39e91ae987e9566a88e3f6e2b7f753b3a11eb12a58cbe32151e8456b4b37",
+        "bytes": 417598,
+        "region": [
+          1843,
+          1031,
+          1395,
+          1429
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:1d786bc2-ef13-40a8-b3d6-adf5b547ef54/1843,1031,1395,1429/full/0/default.jpg"
+      },
+      {
+        "file": "T703360128078-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1412,
+          1430
+        ],
+        "sha256": "3fb33cbeddc78567a48eaa899b00cfc66f5a0b6ac9772633e0630bdde0b01677",
+        "bytes": 426756,
+        "region": [
+          1843,
+          3341,
+          1412,
+          1430
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:1d786bc2-ef13-40a8-b3d6-adf5b547ef54/1843,3341,1412,1430/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T78f2f8dd7cba",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/77a57ba7-3469-46f3-8f87-f543d12bffbb",
+    "source_size": [
+      8618,
+      8425
+    ],
+    "credit": "BC.018572: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T78f2f8dd7cba-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2437,
+          5061
+        ],
+        "sha256": "5e18b977a2b384f661a68ad60a2d94018965953fd524d7e60298a117ff5da2a0",
+        "bytes": 2369279,
+        "region": [
+          2199,
+          1310,
+          2437,
+          5061
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:77a57ba7-3469-46f3-8f87-f543d12bffbb/2199,1310,2437,5061/full/0/default.jpg"
+      },
+      {
+        "file": "T78f2f8dd7cba-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2556,
+          5239
+        ],
+        "sha256": "aa42171203e00df24e4b95c823cc2158ee68e316237eb412e36292843326b240",
+        "bytes": 2175472,
+        "region": [
+          5943,
+          1191,
+          2556,
+          5239
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:77a57ba7-3469-46f3-8f87-f543d12bffbb/5943,1191,2556,5239/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T791d18d50a93",
+    "tier": "C",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/f55fb77e-ff2a-4436-9c63-2d23a8b5dd95",
+    "source_size": [
+      7215,
+      9859
+    ],
+    "credit": "BC.016721: (photo by Wagensonner, K., 2023)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T791d18d50a93-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2911,
+          2813
+        ],
+        "sha256": "3c8d76d975172d0a6e8e4e29915b3bd89da425ef922e7b16038be40af4fac62b",
+        "bytes": 1591280,
+        "region": [
+          2612,
+          1768,
+          2911,
+          2813
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:f55fb77e-ff2a-4436-9c63-2d23a8b5dd95/2612,1768,2911,2813/full/0/default.jpg"
+      },
+      {
+        "file": "T791d18d50a93-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2936,
+          2813
+        ],
+        "sha256": "b6bfc3f7a9f6ac1b4cf444436ab6b86896c280464516a7bcc8216df0f17d2b94",
+        "bytes": 1517839,
+        "region": [
+          2587,
+          6050,
+          2936,
+          2813
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:f55fb77e-ff2a-4436-9c63-2d23a8b5dd95/2587,6050,2936,2813/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T7a8beb1dac20",
+    "tier": "C",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/e9915e11-eb2a-4b0b-9a12-0d7c59ec38cb",
+    "source_size": [
+      5433,
+      10475
+    ],
+    "credit": "BC.013958: (photo by Wagensonner, K., 2022)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T7a8beb1dac20-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2741,
+          3616
+        ],
+        "sha256": "785585a540ffbed8c5e6b9c93de6502c6153355db53e6fee702030c8b6489019",
+        "bytes": 1897146,
+        "region": [
+          1421,
+          1222,
+          2741,
+          3616
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:e9915e11-eb2a-4b0b-9a12-0d7c59ec38cb/1421,1222,2741,3616/full/0/default.jpg"
+      },
+      {
+        "file": "T7a8beb1dac20-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2766,
+          3741
+        ],
+        "sha256": "afaea8eb7f5c1f657a27f3ad51470e47c07fb27951ff7f7c75fe05bc73db3be6",
+        "bytes": 1915547,
+        "region": [
+          1421,
+          5886,
+          2766,
+          3741
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:e9915e11-eb2a-4b0b-9a12-0d7c59ec38cb/1421,5886,2766,3741/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T7ccd39c1e592",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/265164fb-5049-4ffc-9195-1e40e11aa4ad",
+    "source_size": [
+      5939,
+      12468
+    ],
+    "credit": "BC.018590: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T7ccd39c1e592-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2791,
+          4482
+        ],
+        "sha256": "124e411aefdc7edf68cabdf7e0b83a83bc0c52512dc73d900b33c86564c2d59f",
+        "bytes": 2220792,
+        "region": [
+          1663,
+          1425,
+          2791,
+          4482
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:265164fb-5049-4ffc-9195-1e40e11aa4ad/1663,1425,2791,4482/full/0/default.jpg"
+      },
+      {
+        "file": "T7ccd39c1e592-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2761,
+          4483
+        ],
+        "sha256": "42c1180034fbcfc94669133133b3cf43ad1ba44f8110021ce306333e816f735e",
+        "bytes": 2116016,
+        "region": [
+          1693,
+          7065,
+          2761,
+          4483
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:265164fb-5049-4ffc-9195-1e40e11aa4ad/1693,7065,2761,4483/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T80e1dc2d952b",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/26d54f2b-d8bf-4c2a-a6f1-918c10528fd2",
+    "source_size": [
+      5534,
+      10968
+    ],
+    "credit": "BC.018614: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T80e1dc2d952b-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2376,
+          3787
+        ],
+        "sha256": "c20ece57632b5f8d7edc7d0c02570a9bbd9794353fbe681e712f37456858c87b",
+        "bytes": 1677869,
+        "region": [
+          1618,
+          1410,
+          2376,
+          3787
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:26d54f2b-d8bf-4c2a-a6f1-918c10528fd2/1618,1410,2376,3787/full/0/default.jpg"
+      },
+      {
+        "file": "T80e1dc2d952b-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2324,
+          3813
+        ],
+        "sha256": "6e13c65da63b0dfe742604967b4fa26f6146dc544b5c8fa633b5d579f132eb4c",
+        "bytes": 1465992,
+        "region": [
+          1618,
+          6372,
+          2324,
+          3813
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:26d54f2b-d8bf-4c2a-a6f1-918c10528fd2/1618,6372,2324,3813/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T84047ea261f3",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/9b57514f-6176-408f-b72a-16530356285b",
+    "source_size": [
+      4816,
+      6396
+    ],
+    "credit": "BC.014577: (photo by Wagensonner, K., 2022)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T84047ea261f3-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1611,
+          1727
+        ],
+        "sha256": "e9fc2092278d46220aa47d075deee7b26b7dca8f5d87354f78d131092387cbe6",
+        "bytes": 642848,
+        "region": [
+          1860,
+          1047,
+          1611,
+          1727
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:9b57514f-6176-408f-b72a-16530356285b/1860,1047,1611,1727/full/0/default.jpg"
+      },
+      {
+        "file": "T84047ea261f3-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1611,
+          1728
+        ],
+        "sha256": "71dae672c30d232e7019e3719409a774b28ddb181c8574eb7198549b5aeae1cc",
+        "bytes": 630703,
+        "region": [
+          1860,
+          3655,
+          1611,
+          1728
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:9b57514f-6176-408f-b72a-16530356285b/1860,3655,1611,1728/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T86aae655aefb",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/5fb7667b-2a15-4fe5-992c-6e1b089bf7a6",
+    "source_size": [
+      5902,
+      11561
+    ],
+    "credit": "BC.018630: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T86aae655aefb-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2636,
+          4019
+        ],
+        "sha256": "4a9b2a79042c20e01c2f8032c4cfdb88c12aac666699eee9a953a939bd664190",
+        "bytes": 1801676,
+        "region": [
+          1729,
+          1349,
+          2636,
+          4019
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:5fb7667b-2a15-4fe5-992c-6e1b089bf7a6/1729,1349,2636,4019/full/0/default.jpg"
+      },
+      {
+        "file": "T86aae655aefb-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2636,
+          3991
+        ],
+        "sha256": "0776af94094107c32d191064eac97bbb69e2044b3114395670453671764a1bbb",
+        "bytes": 1732815,
+        "region": [
+          1729,
+          6579,
+          2636,
+          3991
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:5fb7667b-2a15-4fe5-992c-6e1b089bf7a6/1729,6579,2636,3991/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T89ad3ce9d3a2",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/6b5a9a2e-8662-47e9-9559-f4e8f3dd58f6",
+    "source_size": [
+      4816,
+      6245
+    ],
+    "credit": "BC.015044: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T89ad3ce9d3a2-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1810,
+          1728
+        ],
+        "sha256": "1864bf13e3611e9a89229631749776c4a677dc695c8a4cd4b898e98013aae6fa",
+        "bytes": 730032,
+        "region": [
+          1777,
+          963,
+          1810,
+          1728
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:6b5a9a2e-8662-47e9-9559-f4e8f3dd58f6/1777,963,1810,1728/full/0/default.jpg"
+      },
+      {
+        "file": "T89ad3ce9d3a2-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1810,
+          1727
+        ],
+        "sha256": "57e8342c16e85a1efa5a70a979af328709539070f12582358b09418f77b37970",
+        "bytes": 738416,
+        "region": [
+          1777,
+          3505,
+          1810,
+          1727
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:6b5a9a2e-8662-47e9-9559-f4e8f3dd58f6/1777,3505,1810,1727/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T8c14a16601f9",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/ada0b0bd-df4a-46be-901f-f1eb5994f9d9",
+    "source_size": [
+      6519,
+      12734
+    ],
+    "credit": "BC.008276: (photo by Wagensonner, K., 2022)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T8c14a16601f9-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2699,
+          4366
+        ],
+        "sha256": "0e7bcd8ffed2eee71c8eb2f5c81dc340da76a6c0e23b7c87f497791b2fe479ac",
+        "bytes": 2473139,
+        "region": [
+          2365,
+          1486,
+          2699,
+          4366
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:ada0b0bd-df4a-46be-901f-f1eb5994f9d9/2365,1486,2699,4366/full/0/default.jpg"
+      },
+      {
+        "file": "T8c14a16601f9-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2759,
+          4517
+        ],
+        "sha256": "7579eae8347a995c8d525b3b3fe84094cb66e993f80db0843b8156f84f78cebf",
+        "bytes": 2406460,
+        "region": [
+          2335,
+          7277,
+          2759,
+          4517
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:ada0b0bd-df4a-46be-901f-f1eb5994f9d9/2335,7277,2759,4517/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T9259a8218511",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/a1ab251b-e72d-4fed-9dea-9ebfd396b884",
+    "source_size": [
+      5552,
+      9544
+    ],
+    "credit": "BC.020119: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T9259a8218511-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2185,
+          2999
+        ],
+        "sha256": "c6b0a0636d0af1da42ea64aa173045f86086de44e43fe14a7a184a9d35a84e77",
+        "bytes": 1341405,
+        "region": [
+          2116,
+          1341,
+          2185,
+          2999
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:a1ab251b-e72d-4fed-9dea-9ebfd396b884/2116,1341,2185,2999/full/0/default.jpg"
+      },
+      {
+        "file": "T9259a8218511-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2162,
+          2999
+        ],
+        "sha256": "65e57166941ad191b815e6269a270beba993b708b94d8711d32e2d142e2b8ae6",
+        "bytes": 1375422,
+        "region": [
+          2116,
+          5545,
+          2162,
+          2999
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:a1ab251b-e72d-4fed-9dea-9ebfd396b884/2116,5545,2162,2999/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "T927146e90b04",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/06108b9f-a0f0-4516-ae82-c95177038ff0",
+    "source_size": [
+      6204,
+      10458
+    ],
+    "credit": "BC.019534: (photo by Wagensonner, K., 2023)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "T927146e90b04-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2317,
+          3337
+        ],
+        "sha256": "5ef7f7ea8ebab76e77253131ada63f342f8eab4c8fd288b55dd66b3f600fef71",
+        "bytes": 1431993,
+        "region": [
+          2392,
+          1469,
+          2317,
+          3337
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:06108b9f-a0f0-4516-ae82-c95177038ff0/2392,1469,2317,3337/full/0/default.jpg"
+      },
+      {
+        "file": "T927146e90b04-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2292,
+          3362
+        ],
+        "sha256": "b0376003513c030f205c254824caea1d2a8097c24fda4311c6383564b9767ba2",
+        "bytes": 1420060,
+        "region": [
+          2392,
+          6100,
+          2292,
+          3362
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:06108b9f-a0f0-4516-ae82-c95177038ff0/2392,6100,2292,3362/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Ta7f6b9398edf",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/66fcdcde-bd16-448c-807a-22a149ff2248",
+    "source_size": [
+      5081,
+      7234
+    ],
+    "credit": "BC.015761: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Ta7f6b9398edf-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2120,
+          2120
+        ],
+        "sha256": "a595860479b979121b4e34a9bdb6cf1b5dfed34b1fee640de1b53b746aa6a415",
+        "bytes": 1074721,
+        "region": [
+          1892,
+          1068,
+          2120,
+          2120
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:66fcdcde-bd16-448c-807a-22a149ff2248/1892,1068,2120,2120/full/0/default.jpg"
+      },
+      {
+        "file": "Ta7f6b9398edf-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2120,
+          2102
+        ],
+        "sha256": "dca4d9f6dfffa89e023cbc1c41d6b568927b08e36b601ee7acbb7be5ddad926f",
+        "bytes": 1044248,
+        "region": [
+          1892,
+          4116,
+          2120,
+          2102
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:66fcdcde-bd16-448c-807a-22a149ff2248/1892,4116,2120,2102/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Taee7d1571e9c",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/e2c29fae-4f87-426f-b580-cfeeb1faefb0",
+    "source_size": [
+      5414,
+      7480
+    ],
+    "credit": "BC.015775: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Taee7d1571e9c-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2333,
+          2164
+        ],
+        "sha256": "9e26c5e2dfff382e1336b0536c7487680317ae595a62c82830938b1626e5d395",
+        "bytes": 1107614,
+        "region": [
+          1942,
+          1175,
+          2333,
+          2164
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:e2c29fae-4f87-426f-b580-cfeeb1faefb0/1942,1175,2333,2164/full/0/default.jpg"
+      },
+      {
+        "file": "Taee7d1571e9c-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2297,
+          2164
+        ],
+        "sha256": "a6339b26edd0c79de91f2b068e282dbc3efedf1327742a21ee33b56750f45b27",
+        "bytes": 1075781,
+        "region": [
+          1960,
+          4309,
+          2297,
+          2164
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:e2c29fae-4f87-426f-b580-cfeeb1faefb0/1960,4309,2297,2164/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Tb012e69b26ba",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/2557af67-7562-4b53-9a44-f874177604f0",
+    "source_size": [
+      4816,
+      5422
+    ],
+    "credit": "BC.017289: (photo by Wagensonner, K., 2022)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Tb012e69b26ba-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1311,
+          1393
+        ],
+        "sha256": "025e969de2a4d7754eb6e57d9a44eac262c0bd7445a8088ee138995b78abc6a3",
+        "bytes": 391322,
+        "region": [
+          1711,
+          895,
+          1311,
+          1393
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:2557af67-7562-4b53-9a44-f874177604f0/1711,895,1311,1393/full/0/default.jpg"
+      },
+      {
+        "file": "Tb012e69b26ba-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1345,
+          1393
+        ],
+        "sha256": "806b1f8a9cff159160b0f5184d93dc10058c37091fffc708e1e13cbb8256dc89",
+        "bytes": 408001,
+        "region": [
+          1694,
+          3018,
+          1345,
+          1393
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:2557af67-7562-4b53-9a44-f874177604f0/1694,3018,1345,1393/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Tbb92f5d8e07d",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/d8b98850-dbb5-4822-b568-51df15e2aa95",
+    "source_size": [
+      7237,
+      12227
+    ],
+    "credit": "BC.008263: (photo by Wagensonner, K., 2022)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Tbb92f5d8e07d-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2761,
+          4367
+        ],
+        "sha256": "6775fc2c6eba45bf3e44d1b914818d1a004c88c787d244116925caf557e0ef36",
+        "bytes": 2523397,
+        "region": [
+          2180,
+          1368,
+          2761,
+          4367
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:d8b98850-dbb5-4822-b568-51df15e2aa95/2180,1368,2761,4367/full/0/default.jpg"
+      },
+      {
+        "file": "Tbb92f5d8e07d-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2732,
+          4337
+        ],
+        "sha256": "52fe1a98467d6f09205c637ee1ba9d598758f3e8169f138eceb4856b3855ef58",
+        "bytes": 2547432,
+        "region": [
+          2180,
+          6929,
+          2732,
+          4337
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:d8b98850-dbb5-4822-b568-51df15e2aa95/2180,6929,2732,4337/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Tbdac1d3680f3",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/1d056ae4-a4ff-452f-8e33-ae82249a5678",
+    "source_size": [
+      4839,
+      6997
+    ],
+    "credit": "BC.026405: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Tbdac1d3680f3-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1902,
+          2004
+        ],
+        "sha256": "e03613cf92e21acf25b4a8de01b57c0c3e1c2c8cc3e8ebb66237390fc7724221",
+        "bytes": 846302,
+        "region": [
+          1886,
+          1069,
+          1902,
+          2004
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:1d056ae4-a4ff-452f-8e33-ae82249a5678/1886,1069,1902,2004/full/0/default.jpg"
+      },
+      {
+        "file": "Tbdac1d3680f3-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1902,
+          2004
+        ],
+        "sha256": "5e3995f0d34e041be4c8d0a71860bf39a7e943cc9d97f2fe95af1be7b9a6e8b8",
+        "bytes": 816075,
+        "region": [
+          1886,
+          3974,
+          1902,
+          2004
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:1d056ae4-a4ff-452f-8e33-ae82249a5678/1886,3974,1902,2004/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Tbdf13b00c74b",
+    "tier": "C",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/f0ac9f11-e1be-40a4-80fa-afeb753ddf6c",
+    "source_size": [
+      5613,
+      9036
+    ],
+    "credit": "BC.023886: (photo by Wagensonner, K., 2024)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Tbdf13b00c74b-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2172,
+          2797
+        ],
+        "sha256": "0688662ed6d7492792bba54e483c314e3cc041ef214e8457b7e1de231bb022f8",
+        "bytes": 1093330,
+        "region": [
+          2151,
+          1312,
+          2172,
+          2797
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:f0ac9f11-e1be-40a4-80fa-afeb753ddf6c/2151,1312,2172,2797/full/0/default.jpg"
+      },
+      {
+        "file": "Tbdf13b00c74b-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2172,
+          2818
+        ],
+        "sha256": "d34eff81391f435fd09dec9cc324b79e0cd78c1a3567bf7eefcfb48718f98d45",
+        "bytes": 1185331,
+        "region": [
+          2151,
+          5228,
+          2172,
+          2818
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:f0ac9f11-e1be-40a4-80fa-afeb753ddf6c/2151,5228,2172,2818/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Tc32bc34bb229",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/228357b3-d945-4669-a1b8-23ff2b24884e",
+    "source_size": [
+      4816,
+      6576
+    ],
+    "credit": "BC.014304: (photo by Wagensonner, K., 2022)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Tc32bc34bb229-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1693,
+          1826
+        ],
+        "sha256": "63d9d7b6443bf880cb8dbcb3252ef0ea1b97c11d97cc5cb0865c6ea70b018f8f",
+        "bytes": 698598,
+        "region": [
+          1877,
+          1030,
+          1693,
+          1826
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:228357b3-d945-4669-a1b8-23ff2b24884e/1877,1030,1693,1826/full/0/default.jpg"
+      },
+      {
+        "file": "Tc32bc34bb229-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1677,
+          1827
+        ],
+        "sha256": "8cb6e3acaa541dcf62b6971f9e1b56baf6a97f2ed7c13ece887ef16e9fd0c583",
+        "bytes": 682884,
+        "region": [
+          1877,
+          3736,
+          1677,
+          1827
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:228357b3-d945-4669-a1b8-23ff2b24884e/1877,3736,1677,1827/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Tcf08d2d17993",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/037ca1a0-46a8-40a6-bc82-ddee280fc55c",
+    "source_size": [
+      5534,
+      12131
+    ],
+    "credit": "BC.019527: (photo by Wagensonner, K., 2022)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Tcf08d2d17993-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2565,
+          4390
+        ],
+        "sha256": "5d8210179d40f9a8b92d81f389c9cbdad503f6f8f4638591a4f2f2afb32d0059",
+        "bytes": 2212743,
+        "region": [
+          1528,
+          1329,
+          2565,
+          4390
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:037ca1a0-46a8-40a6-bc82-ddee280fc55c/1528,1329,2565,4390/full/0/default.jpg"
+      },
+      {
+        "file": "Tcf08d2d17993-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2536,
+          4419
+        ],
+        "sha256": "c78b3790e74205622c512edd679fb7cc0ce8315aa5eccfa2acdaa9cd41a290f3",
+        "bytes": 2095552,
+        "region": [
+          1528,
+          6932,
+          2536,
+          4419
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:037ca1a0-46a8-40a6-bc82-ddee280fc55c/1528,6932,2536,4419/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Te395d4311ab1",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/b169f092-56a6-4dfc-92a6-3ab7d67312f2",
+    "source_size": [
+      6287,
+      9194
+    ],
+    "credit": "BC.018607: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Te395d4311ab1-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2015,
+          2912
+        ],
+        "sha256": "9c51fa5fd9a43c313f6e127ef0ce3ead29038a858167b3e98be314ae77c17c6a",
+        "bytes": 997672,
+        "region": [
+          1950,
+          1116,
+          2015,
+          2912
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:b169f092-56a6-4dfc-92a6-3ab7d67312f2/1950,1116,2015,2912/full/0/default.jpg"
+      },
+      {
+        "file": "Te395d4311ab1-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2016,
+          2934
+        ],
+        "sha256": "63186d070587d24df4cbb9d5ec855eb3740fcf3ae55a7e894c832b0071136912",
+        "bytes": 949192,
+        "region": [
+          2059,
+          5144,
+          2016,
+          2934
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:b169f092-56a6-4dfc-92a6-3ab7d67312f2/2059,5144,2016,2934/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Te692c19f6f08",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/d1edc72b-c817-4f74-a763-50e1a8c02c1e",
+    "source_size": [
+      5444,
+      9652
+    ],
+    "credit": "BC.018648: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Te692c19f6f08-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2160,
+          3102
+        ],
+        "sha256": "818735292a3bb4a49cce7bc5117ed4626bc006c9b785e8b236555f26f17dbbaf",
+        "bytes": 1061685,
+        "region": [
+          2090,
+          1264,
+          2160,
+          3102
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:d1edc72b-c817-4f74-a763-50e1a8c02c1e/2090,1264,2160,3102/full/0/default.jpg"
+      },
+      {
+        "file": "Te692c19f6f08-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2160,
+          3148
+        ],
+        "sha256": "e07ce1930d694239ad48ec77a70c0dcd868de22d5bed1f2c3a74713f798d214d",
+        "bytes": 1115318,
+        "region": [
+          2113,
+          5309,
+          2160,
+          3148
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:d1edc72b-c817-4f74-a763-50e1a8c02c1e/2113,5309,2160,3148/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Tebf8017750c1",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/0f2dcb47-3b3b-4ca2-8146-92fd3b5788f9",
+    "source_size": [
+      6554,
+      11156
+    ],
+    "credit": "BC.018592: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Tebf8017750c1-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2733,
+          3798
+        ],
+        "sha256": "d0e7c5d1d1c33b6309068396302ea5a0119ad4d2e63605247ce22f39407ac340",
+        "bytes": 1880759,
+        "region": [
+          1592,
+          1461,
+          2733,
+          3798
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:0f2dcb47-3b3b-4ca2-8146-92fd3b5788f9/1592,1461,2733,3798/full/0/default.jpg"
+      },
+      {
+        "file": "Tebf8017750c1-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2627,
+          3771
+        ],
+        "sha256": "fc3331a4e734ff9774f1bb5ec80636bbfb822484e828207f3e0e39726339d266",
+        "bytes": 1844601,
+        "region": [
+          1725,
+          6455,
+          2627,
+          3771
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:0f2dcb47-3b3b-4ca2-8146-92fd3b5788f9/1725,6455,2627,3771/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Tefded1f894db",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/038f7a09-0477-4de0-a8b5-c3cc0f402350",
+    "source_size": [
+      4900,
+      7481
+    ],
+    "credit": "BC.016400: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Tefded1f894db-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1907,
+          2209
+        ],
+        "sha256": "ddd9fffa25a1d0d78a307f44870e2fb6cd6e337f165e0177457c4c0af9fc7828",
+        "bytes": 918988,
+        "region": [
+          1924,
+          1104,
+          1907,
+          2209
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:038f7a09-0477-4de0-a8b5-c3cc0f402350/1924,1104,1907,2209/full/0/default.jpg"
+      },
+      {
+        "file": "Tefded1f894db-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1907,
+          2209
+        ],
+        "sha256": "04c87b65b81e528e30e8cf0fbdbed158bf844a55f7be6df88615c27b71f4433c",
+        "bytes": 868683,
+        "region": [
+          1924,
+          4257,
+          1907,
+          2209
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:038f7a09-0477-4de0-a8b5-c3cc0f402350/1924,4257,1907,2209/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Tf13a0854aff0",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/9ef6e41a-61d1-491c-a25e-2bbbdab971e2",
+    "source_size": [
+      5802,
+      12241
+    ],
+    "credit": "BC.021124: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Tf13a0854aff0-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2624,
+          4401
+        ],
+        "sha256": "aa1ade2b0ad4b369e43ff9447407df6fe6396224cd75127f57cd774b551858c2",
+        "bytes": 1780238,
+        "region": [
+          1749,
+          1370,
+          2624,
+          4401
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:9ef6e41a-61d1-491c-a25e-2bbbdab971e2/1749,1370,2624,4401/full/0/default.jpg"
+      },
+      {
+        "file": "Tf13a0854aff0-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2507,
+          4342
+        ],
+        "sha256": "5d8b0e0868f825fe483811beff82e23eb0982d7b64693006df0103cbb097e2f1",
+        "bytes": 1981013,
+        "region": [
+          1866,
+          6995,
+          2507,
+          4342
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:9ef6e41a-61d1-491c-a25e-2bbbdab971e2/1866,6995,2507,4342/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Tf43bd92d9dbe",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/28b3902e-31c7-4c28-9797-30eb2873cf79",
+    "source_size": [
+      4816,
+      5896
+    ],
+    "credit": "BC.016337: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Tf43bd92d9dbe-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1495,
+          1527
+        ],
+        "sha256": "3ebf4bf57464a93b38ed5f4ebe37606797e749767c5b8800c77738bd3e75f08e",
+        "bytes": 536182,
+        "region": [
+          1760,
+          997,
+          1495,
+          1527
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:28b3902e-31c7-4c28-9797-30eb2873cf79/1760,997,1495,1527/full/0/default.jpg"
+      },
+      {
+        "file": "Tf43bd92d9dbe-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          1512,
+          1528
+        ],
+        "sha256": "f42d9cc12ee9fbcb67d642becc8c75896a4c806ed3f3bd094b9113a13763fc69",
+        "bytes": 496588,
+        "region": [
+          1760,
+          3355,
+          1512,
+          1528
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:28b3902e-31c7-4c28-9797-30eb2873cf79/1760,3355,1512,1528/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Tf60c90c3784f",
+    "tier": "B",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/5100d49a-7078-436e-9a8d-6548da049a94",
+    "source_size": [
+      6261,
+      11740
+    ],
+    "credit": "BC.019525: (photo by Wagensonner, K., 2023)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Tf60c90c3784f-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2292,
+          3998
+        ],
+        "sha256": "3ce9d42fd2a98d04111cfa8ce10ff0ef83e4e66da72751ba34ecb244c191fbc2",
+        "bytes": 1539430,
+        "region": [
+          2404,
+          1481,
+          2292,
+          3998
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:5100d49a-7078-436e-9a8d-6548da049a94/2404,1481,2292,3998/full/0/default.jpg"
+      },
+      {
+        "file": "Tf60c90c3784f-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2348,
+          3942
+        ],
+        "sha256": "617e99b2252a4c949edee3dc83a77192e9c162a0cbd8ded34d5efc3984c1137e",
+        "bytes": 1568563,
+        "region": [
+          2404,
+          6820,
+          2348,
+          3942
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:5100d49a-7078-436e-9a8d-6548da049a94/2404,6820,2348,3942/full/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Tf8eeddbf542c",
+    "tier": "A",
+    "split": "dev",
+    "source_canvas": "https://manifests.collections.yale.edu/canvas/ypm/134e06cd-d02d-4aa8-b6e9-499783ab3883",
+    "source_size": [
+      5044,
+      7361
+    ],
+    "credit": "BC.023754: (photo by Wagensonner, K., 2021)",
+    "license": "CC0-1.0",
+    "images": [
+      {
+        "file": "Tf8eeddbf542c-obverse-1-1.jpg",
+        "face": "obverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2014,
+          2103
+        ],
+        "sha256": "ecf62d6f6a1646a7e156e0c8461c6c933cdc6c5ba1f6ea4d9cf2ee7a56809b90",
+        "bytes": 923366,
+        "region": [
+          1927,
+          1122,
+          2014,
+          2103
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:134e06cd-d02d-4aa8-b6e9-499783ab3883/1927,1122,2014,2103/full/0/default.jpg"
+      },
+      {
+        "file": "Tf8eeddbf542c-reverse-1-1.jpg",
+        "face": "reverse",
+        "tile": [
+          1,
+          1
+        ],
+        "tiles": [
+          1,
+          1
+        ],
+        "size": [
+          2014,
+          2103
+        ],
+        "sha256": "fc097206a2662983d4d86ff41ed48615e4f7f7b05f2c9d988ba906af4289c4cd",
+        "bytes": 910536,
+        "region": [
+          1927,
+          4241,
+          2014,
+          2103
+        ],
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:134e06cd-d02d-4aa8-b6e9-499783ab3883/1927,4241,2014,2103/full/0/default.jpg"
+      }
+    ]
+  }
+]

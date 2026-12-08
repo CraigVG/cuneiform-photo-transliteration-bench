@@ -1,0 +1,19 @@
+{
+  "id": "T9259a8218511",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "rejected",
+  "input_hash": "f670fd9405cf446d47b3eaeca9c587203b5fe3eca1a88cdd8d0beed865a9330f",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:21:09.769474+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0,
+  "lines": {},
+  "raw_response_text": "{\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\":\"Retry after your in-flight requests settle (see the Retry-After header). Adding credits at https://openrouter.ai/settings/credits raises your in-flight budget, up to a capped ceiling.\",\"headers\":{\"Retry-After\":\"120\"},\"provider_name\":null}},\"user_id\":\"user_3GbmSqw5BVWeNF4pyuPkdBfms9s\"}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 402,
+  "latency_s": 0.45777770783752203
+}

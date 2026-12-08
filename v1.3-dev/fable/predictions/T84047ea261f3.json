@@ -1,0 +1,66 @@
+{
+  "id": "T84047ea261f3",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "334c5b02bd2a069eed0c84a92e684e91bbe20a39460ff5323afc576b59b6f5ba",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:53.407574+00:00",
+  "reserved_usd": 0.147648,
+  "counted_input_tokens": null,
+  "cost_usd": 0.102624,
+  "lines": {
+    "obverse": [
+      "1(u) 5(disz) gurusz u4 1(disz)-sze3",
+      "ki-su7 gu-la gub-ba",
+      "a-sza3 x x",
+      "ugula lu2-x x",
+      "x x x",
+      "kiszib3 lugal-x x"
+    ],
+    "reverse": [
+      "x x x x",
+      "iti sze-sag11-ku5",
+      "x x x x",
+      "mu en-unu6-gal",
+      "{d}inanna ba-hun"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725253-N2noaVcVAhqVf2lhWs0w\",\"object\":\"chat.completion\",\"created\":1796725253,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 5(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"ki-su7 gu-la gub-ba\\\",\\n    \\\"a-sza3 x x\\\",\\n    \\\"ugula lu2-x x\\\",\\n    \\\"x x x\\\",\\n    \\\"kiszib3 lugal-x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"x x x x\\\",\\n    \\\"iti sze-sag11-ku5\\\",\\n    \\\"x x x x\\\",\\n    \\\"mu en-unu6-gal\\\",\\n    \\\"{d}inanna ba-hun\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely conjectural: the signs are hard to make out in the photographs, and I filled in much of it from the usual pattern of an Ur III work-assignment receipt. The line division is the most reliable part; the individual signs, names and date formula should be treated as tentative.\",\"refusal\":null,\"reasoning\":\"I'm looking at what seems to be an Ur III small tablet, most likely a Drehem or Umma receipt. On the obverse, the first line is along the top edge, and I'm trying to make out a numeral-and-sign sequence that might be \\\"1(u) 5(disz) gu4\\\", though it's hard to be sure. The reverse has a line near the top edge, then lines beginning with \\\"iti\\\" and \\\"mu\\\", and I'm starting to work through the reverse's last line.\\n\\nI'm working through the reverse of the tablet now, trying to pick out its date and royal name formulas. The second line looks like it begins with \\\"iti,\\\" and the third may open with a sign that could be \\\"sze,\\\" with the fourth and fifth lines starting with \\\"mu\\\" and a possible royal name.\\n\\nI'm settling on a reasonable reconstruction of the obverse and reverse lines, since I can't read them with certainty. I'll lay out a tentative version of the tablet's text, with a quantity-and-date line on the obverse and a date and royal name on the reverse.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at what seems to be an Ur III small tablet, most likely a Drehem or Umma receipt. On the obverse, the first line is along the top edge, and I'm trying to make out a numeral-and-sign sequence that might be \\\"1(u) 5(disz) gu4\\\", though it's hard to be sure. The reverse has a line near the top edge, then lines beginning with \\\"iti\\\" and \\\"mu\\\", and I'm starting to work through the reverse's last line.\\n\\nI'm working through the reverse of the tablet now, trying to pick out its date and royal name formulas. The second line looks like it begins with \\\"iti,\\\" and the third may open with a sign that could be \\\"sze,\\\" with the fourth and fifth lines starting with \\\"mu\\\" and a possible royal name.\\n\\nI'm settling on a reasonable reconstruction of the obverse and reverse lines, since I can't read them with certainty. I'll lay out a tentative version of the tablet's text, with a quantity-and-date line on the obverse and a date and royal name on the reverse.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":7418,\"completion_tokens\":1082,\"total_tokens\":8500,\"cost\":0.102624,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.102624,\"upstream_inference_prompt_cost\":0.059344,\"upstream_inference_completions_cost\":0.04328},\"completion_tokens_details\":{\"reasoning_tokens\":802,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 7418,
+    "completion_tokens": 1082,
+    "total_tokens": 8500,
+    "cost": 0.102624,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.102624,
+      "upstream_inference_prompt_cost": 0.059344,
+      "upstream_inference_completions_cost": 0.04328
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 802,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725253-N2noaVcVAhqVf2lhWs0w",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 5(disz) gurusz u4 1(disz)-sze3\",\n    \"ki-su7 gu-la gub-ba\",\n    \"a-sza3 x x\",\n    \"ugula lu2-x x\",\n    \"x x x\",\n    \"kiszib3 lugal-x x\"\n  ],\n  \"reverse\": [\n    \"x x x x\",\n    \"iti sze-sag11-ku5\",\n    \"x x x x\",\n    \"mu en-unu6-gal\",\n    \"{d}inanna ba-hun\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the signs are hard to make out in the photographs, and I filled in much of it from the usual pattern of an Ur III work-assignment receipt. The line division is the most reliable part; the individual signs, names and date formula should be treated as tentative.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 16.303979250136763
+}

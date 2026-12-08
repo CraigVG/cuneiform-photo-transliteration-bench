@@ -1,0 +1,63 @@
+{
+  "id": "Ta7f6b9398edf",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "0de0adf12cd1c4fd0911c99e517466a5f03a4837a1d4ba7dc0498fc803091943",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:23:31.904528+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.113944,
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "ki-su7 x x gub-ba",
+      "ugula lugal-ku3-zu",
+      "kiszib3 a-kal-la"
+    ],
+    "reverse": [
+      "iti x x",
+      "x x x",
+      "mu {d}szu-{d}suen lugal-e",
+      "x x x mu-du3"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725412-kU6oYeImtyb0PQzCm9GM\",\"object\":\"chat.completion\",\"created\":1796725412,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 2(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"ki-su7 x x gub-ba\\\",\\n    \\\"ugula lugal-ku3-zu\\\",\\n    \\\"kiszib3 a-kal-la\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"iti x x\\\",\\n    \\\"x x x\\\",\\n    \\\"mu {d}szu-{d}suen lugal-e\\\",\\n    \\\"x x x mu-du3\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely conjectural: the surface is worn and mottled, and I could not read most signs with confidence. The line count and layout (four lines on the obverse; two lines, a blank space, then two lines on the reverse) are what the photographs show. The specific signs, names and numerals are a best guess modelled on a typical Ur III work-assignment receipt and should not be relied on without collation.\",\"refusal\":null,\"reasoning\":\"I'm looking at a small Ur III tablet, probably from Drehem or Umma, and trying to make out the signs. The obverse seems to list quantities of cattle with some uncertain readings, and I'm tentatively working through the lines. The reverse has a month name and year formula, with a seal impression.\\n\\nI'm working through the obverse lines of this Drehem or Umma tablet, guessing at a plausible Umma work text with a gurusz count and a ugula and kiszib3 line. The reverse has a month name and year formula, with the seal impression sitting between two lines at the top and two at the bottom.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at a small Ur III tablet, probably from Drehem or Umma, and trying to make out the signs. The obverse seems to list quantities of cattle with some uncertain readings, and I'm tentatively working through the lines. The reverse has a month name and year formula, with a seal impression.\\n\\nI'm working through the obverse lines of this Drehem or Umma tablet, guessing at a plausible Umma work text with a gurusz count and a ugula and kiszib3 line. The reverse has a month name and year formula, with the seal impression sitting between two lines at the top and two at the bottom.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":9748,\"completion_tokens\":899,\"total_tokens\":10647,\"cost\":0.113944,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.113944,\"upstream_inference_prompt_cost\":0.077984,\"upstream_inference_completions_cost\":0.03596},\"completion_tokens_details\":{\"reasoning_tokens\":611,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9748,
+    "completion_tokens": 899,
+    "total_tokens": 10647,
+    "cost": 0.113944,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.113944,
+      "upstream_inference_prompt_cost": 0.077984,
+      "upstream_inference_completions_cost": 0.03596
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 611,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725412-kU6oYeImtyb0PQzCm9GM",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"ki-su7 x x gub-ba\",\n    \"ugula lugal-ku3-zu\",\n    \"kiszib3 a-kal-la\"\n  ],\n  \"reverse\": [\n    \"iti x x\",\n    \"x x x\",\n    \"mu {d}szu-{d}suen lugal-e\",\n    \"x x x mu-du3\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the surface is worn and mottled, and I could not read most signs with confidence. The line count and layout (four lines on the obverse; two lines, a blank space, then two lines on the reverse) are what the photographs show. The specific signs, names and numerals are a best guess modelled on a typical Ur III work-assignment receipt and should not be relied on without collation.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 14.15398362511769
+}

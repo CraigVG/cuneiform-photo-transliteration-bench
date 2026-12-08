@@ -1,0 +1,76 @@
+{
+  "id": "T7ccd39c1e592",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "c9f3fbb9160931d4aaa262729f6ba2fd5b43cf5a34db6732c7e521907c1f9737",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:50.334962+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.115768,
+  "lines": {
+    "obverse": [
+      "a-na a-wi-il-{d}iszkur",
+      "qi2-bi2-ma",
+      "um-ma {d}suen-i-din-nam-ma",
+      "{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka",
+      "asz-szum sze-e-em sza ta-asz-pu-ra-am",
+      "a-na x x x aq-bi-ma",
+      "u2-ul id-di-nam",
+      "um-ma szu-u2-ma",
+      "sze-um i-na qa2-ti-ia",
+      "u2-ul i-ba-asz-szi",
+      "a-na-ku a-na x x"
+    ],
+    "reverse": [
+      "[...]",
+      "a-na [...]",
+      "x x [...]",
+      "szu-up-ra-am [...]",
+      "x x x [...]",
+      "a-na x x x",
+      "i-di-in-ma",
+      "li-ib-lam",
+      "la tu-usz-ta-a-szu x x",
+      "ar-hi-isz szu-bi-lam"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725250-uzzKMDdZ250aRu7PNtaU\",\"object\":\"chat.completion\",\"created\":1796725250,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"a-na a-wi-il-{d}iszkur\\\",\\n    \\\"qi2-bi2-ma\\\",\\n    \\\"um-ma {d}suen-i-din-nam-ma\\\",\\n    \\\"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\\\",\\n    \\\"asz-szum sze-e-em sza ta-asz-pu-ra-am\\\",\\n    \\\"a-na x x x aq-bi-ma\\\",\\n    \\\"u2-ul id-di-nam\\\",\\n    \\\"um-ma szu-u2-ma\\\",\\n    \\\"sze-um i-na qa2-ti-ia\\\",\\n    \\\"u2-ul i-ba-asz-szi\\\",\\n    \\\"a-na-ku a-na x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"[...]\\\",\\n    \\\"a-na [...]\\\",\\n    \\\"x x [...]\\\",\\n    \\\"szu-up-ra-am [...]\\\",\\n    \\\"x x x [...]\\\",\\n    \\\"a-na x x x\\\",\\n    \\\"i-di-in-ma\\\",\\n    \\\"li-ib-lam\\\",\\n    \\\"la tu-usz-ta-a-szu x x\\\",\\n    \\\"ar-hi-isz szu-bi-lam\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely conjectural. The photographs show an Old Babylonian cursive tablet that looks like a letter, but I could not read most signs with confidence. The line counts and the general letter formulae (address, greeting, closing request) are my best fit to what is visible. The personal names and the body text in particular should be treated as placeholders, not as a verified transliteration.\",\"refusal\":null,\"reasoning\":\"I'm reading through what looks like an Old Babylonian letter or legal text, with about eleven lines on the obverse in cursive script. I'm trying to make out the opening formula, which seems to be a greeting with \\\"qi2-bi2-ma\\\" and \\\"um-ma,\\\" but the first line is hard to read, so I'm trying a plausible reading. The reverse has several partly preserved lines that I'm starting to look at.\\n\\nI'm working through the obverse of what looks like an Old Babylonian letter, trying to reconstruct the opening lines and the greeting formula, with the second line reading as \\\"qi2-bi2-ma.\\\" I'm also weighing possible readings for the first and third lines, since the signs there are hard to make out, and I'll settle on a plausible transcription with some hedging.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm reading through what looks like an Old Babylonian letter or legal text, with about eleven lines on the obverse in cursive script. I'm trying to make out the opening formula, which seems to be a greeting with \\\"qi2-bi2-ma\\\" and \\\"um-ma,\\\" but the first line is hard to read, so I'm trying a plausible reading. The reverse has several partly preserved lines that I'm starting to look at.\\n\\nI'm working through the obverse of what looks like an Old Babylonian letter, trying to reconstruct the opening lines and the greeting formula, with the second line reading as \\\"qi2-bi2-ma.\\\" I'm also weighing possible readings for the first and third lines, since the signs there are hard to make out, and I'll settle on a plausible transcription with some hedging.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":9676,\"completion_tokens\":959,\"total_tokens\":10635,\"cost\":0.115768,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.115768,\"upstream_inference_prompt_cost\":0.077408,\"upstream_inference_completions_cost\":0.03836},\"completion_tokens_details\":{\"reasoning_tokens\":458,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9676,
+    "completion_tokens": 959,
+    "total_tokens": 10635,
+    "cost": 0.115768,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.115768,
+      "upstream_inference_prompt_cost": 0.077408,
+      "upstream_inference_completions_cost": 0.03836
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 458,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725250-uzzKMDdZ250aRu7PNtaU",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"a-na a-wi-il-{d}iszkur\",\n    \"qi2-bi2-ma\",\n    \"um-ma {d}suen-i-din-nam-ma\",\n    \"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\",\n    \"asz-szum sze-e-em sza ta-asz-pu-ra-am\",\n    \"a-na x x x aq-bi-ma\",\n    \"u2-ul id-di-nam\",\n    \"um-ma szu-u2-ma\",\n    \"sze-um i-na qa2-ti-ia\",\n    \"u2-ul i-ba-asz-szi\",\n    \"a-na-ku a-na x x\"\n  ],\n  \"reverse\": [\n    \"[...]\",\n    \"a-na [...]\",\n    \"x x [...]\",\n    \"szu-up-ra-am [...]\",\n    \"x x x [...]\",\n    \"a-na x x x\",\n    \"i-di-in-ma\",\n    \"li-ib-lam\",\n    \"la tu-usz-ta-a-szu x x\",\n    \"ar-hi-isz szu-bi-lam\"\n  ]\n}\n```\n\nThis reading is largely conjectural. The photographs show an Old Babylonian cursive tablet that looks like a letter, but I could not read most signs with confidence. The line counts and the general letter formulae (address, greeting, closing request) are my best fit to what is visible. The personal names and the body text in particular should be treated as placeholders, not as a verified transliteration.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 15.46069641597569
+}

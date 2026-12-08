@@ -1,0 +1,75 @@
+{
+  "id": "T80e1dc2d952b",
+  "system": "meta-llama/llama-4-maverick",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "2797f9c93e84a1568eca9b66a7dd911cdbddde5b935482b51941227f4cca1178",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:31:42.002496+00:00",
+  "reserved_usd": 0.18554879999999999,
+  "counted_input_tokens": null,
+  "cost_usd": 0.00195546,
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) sila3 kasz",
+      "1(u) 1(disz) sila3 ninda",
+      "1(disz) dug dida sikil 1(disz) sila3",
+      "1(disz) sila3 i3-nun",
+      "1(disz) sila3 i3-sag",
+      "szu-nigin2 2(ban2) 4(disz) sila3",
+      "sza3-gal udu niga",
+      "u4 1(disz)-sze3",
+      "iti sze-sag11-ku5",
+      "mu en-mah-gal-an-na en {d}utu ba-hun"
+    ],
+    "reverse": [
+      "1(u) 1(disz) sila3 kasz",
+      "1(u) 1(disz) sila3 ninda",
+      "1(disz) dug dida sikil 1(disz) sila3",
+      "1(disz) sila3 i3-nun",
+      "1(disz) sila3 i3-sag",
+      "szu-nigin2 2(ban2) 4(disz) sila3",
+      "sza3-gal udu niga",
+      "u4 1(disz)-sze3",
+      "iti [...]",
+      "mu x [...] x"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n{\"id\":\"gen-1796725902-AN7BUBJOcgekrRn09dvE\",\"object\":\"chat.completion\",\"created\":1796725902,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 1(disz) sila3 kasz\\\",\\n    \\\"1(u) 1(disz) sila3 ninda\\\",\\n    \\\"1(disz) dug dida sikil 1(disz) sila3\\\",\\n    \\\"1(disz) sila3 i3-nun\\\",\\n    \\\"1(disz) sila3 i3-sag\\\",\\n    \\\"szu-nigin2 2(ban2) 4(disz) sila3\\\",\\n    \\\"sza3-gal udu niga\\\",\\n    \\\"u4 1(disz)-sze3\\\",\\n    \\\"iti sze-sag11-ku5\\\",\\n    \\\"mu en-mah-gal-an-na en {d}utu ba-hun\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(u) 1(disz) sila3 kasz\\\",\\n    \\\"1(u) 1(disz) sila3 ninda\\\",\\n    \\\"1(disz) dug dida sikil 1(disz) sila3\\\",\\n    \\\"1(disz) sila3 i3-nun\\\",\\n    \\\"1(disz) sila3 i3-sag\\\",\\n    \\\"szu-nigin2 2(ban2) 4(disz) sila3\\\",\\n    \\\"sza3-gal udu niga\\\",\\n    \\\"u4 1(disz)-sze3\\\",\\n    \\\"iti [...]\\\",\\n    \\\"mu x [...] x\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4790,\"completion_tokens\":302,\"total_tokens\":5092,\"cost\":0.00195546,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":128,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00195546,\"upstream_inference_prompt_cost\":0.00165346,\"upstream_inference_completions_cost\":0.000302},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 4790,
+    "completion_tokens": 302,
+    "total_tokens": 5092,
+    "cost": 0.00195546,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00195546,
+      "upstream_inference_prompt_cost": 0.00165346,
+      "upstream_inference_completions_cost": 0.000302
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725902-AN7BUBJOcgekrRn09dvE",
+  "served_model": "meta-llama/llama-4-maverick",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 1(disz) sila3 kasz\",\n    \"1(u) 1(disz) sila3 ninda\",\n    \"1(disz) dug dida sikil 1(disz) sila3\",\n    \"1(disz) sila3 i3-nun\",\n    \"1(disz) sila3 i3-sag\",\n    \"szu-nigin2 2(ban2) 4(disz) sila3\",\n    \"sza3-gal udu niga\",\n    \"u4 1(disz)-sze3\",\n    \"iti sze-sag11-ku5\",\n    \"mu en-mah-gal-an-na en {d}utu ba-hun\"\n  ],\n  \"reverse\": [\n    \"1(u) 1(disz) sila3 kasz\",\n    \"1(u) 1(disz) sila3 ninda\",\n    \"1(disz) dug dida sikil 1(disz) sila3\",\n    \"1(disz) sila3 i3-nun\",\n    \"1(disz) sila3 i3-sag\",\n    \"szu-nigin2 2(ban2) 4(disz) sila3\",\n    \"sza3-gal udu niga\",\n    \"u4 1(disz)-sze3\",\n    \"iti [...]\",\n    \"mu x [...] x\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 7.058780207764357
+}

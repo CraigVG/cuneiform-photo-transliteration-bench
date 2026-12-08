@@ -1,0 +1,62 @@
+{
+  "id": "T703360128078",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "a8d4bdae167b66ab355075348c1c06ca0a1f358008a20207beff7f5ce273ff6a",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:34.707770+00:00",
+  "reserved_usd": 0.132128,
+  "counted_input_tokens": null,
+  "cost_usd": 0.090304,
+  "lines": {
+    "obverse": [
+      "3(disz) udu niga",
+      "u4 2(u) 5(disz)-kam",
+      "ki ab-ba-sa6-ga-ta",
+      "na-lu5 i3-dab5"
+    ],
+    "reverse": [
+      "iti ezem-mah",
+      "mu en {d}nanna",
+      "masz-e i3-pa3"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725234-pf2UYAlOJvNxZ699qy5a\",\"object\":\"chat.completion\",\"created\":1796725234,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"3(disz) udu niga\\\",\\n    \\\"u4 2(u) 5(disz)-kam\\\",\\n    \\\"ki ab-ba-sa6-ga-ta\\\",\\n    \\\"na-lu5 i3-dab5\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"iti ezem-mah\\\",\\n    \\\"mu en {d}nanna\\\",\\n    \\\"masz-e i3-pa3\\\"\\n  ]\\n}\\n```\\n\\nThis reading is tentative: the signs are worn and several lines are reconstructed from the standard formula of small Ur III livestock receipts rather than read sign by sign. The least secure points are:\\n\\n- **Obverse line 1:** the count of three is clear, but the animal sign could be `udu` or `gu4`.\\n- **Obverse line 2:** the day number is uncertain.\\n- **Obverse line 4:** the recipient's name `na-lu5` is a guess; `i3-dab5` is more likely.\\n- **Reverse line 1:** the month name is a guess.\",\"refusal\":null,\"reasoning\":\"I'm trying to read a small Ur III tablet that might be a messenger text or an animal receipt. I'm guessing at the obverse lines, with a number and \\\"udu niga\\\" on the first, and I'm working out what the later lines could say.\\n\\nI'm working through the Ur III tablet's reverse, where the year formula looks like \\\"mu en dnanna masz-e i3-pa3,\\\" which points to AS 4 or Shulgi 43. For the obverse I'm settling on \\\"3(disz) udu niga\\\" for the first line, even though the sign after the blank could also be gu4.\\n\\nI'm settling on \\\"iti ezem-mah\\\" for the reverse's first line, since the signs at the right look like a short month name, though I'm unsure of the rest of that line.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm trying to read a small Ur III tablet that might be a messenger text or an animal receipt. I'm guessing at the obverse lines, with a number and \\\"udu niga\\\" on the first, and I'm working out what the later lines could say.\\n\\nI'm working through the Ur III tablet's reverse, where the year formula looks like \\\"mu en dnanna masz-e i3-pa3,\\\" which points to AS 4 or Shulgi 43. For the obverse I'm settling on \\\"3(disz) udu niga\\\" for the first line, even though the sign after the blank could also be gu4.\\n\\nI'm settling on \\\"iti ezem-mah\\\" for the reverse's first line, since the signs at the right look like a short month name, though I'm unsure of the rest of that line.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":5478,\"completion_tokens\":1162,\"total_tokens\":6640,\"cost\":0.090304,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.090304,\"upstream_inference_prompt_cost\":0.043824,\"upstream_inference_completions_cost\":0.04648},\"completion_tokens_details\":{\"reasoning_tokens\":836,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 5478,
+    "completion_tokens": 1162,
+    "total_tokens": 6640,
+    "cost": 0.090304,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.090304,
+      "upstream_inference_prompt_cost": 0.043824,
+      "upstream_inference_completions_cost": 0.04648
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 836,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725234-pf2UYAlOJvNxZ699qy5a",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"3(disz) udu niga\",\n    \"u4 2(u) 5(disz)-kam\",\n    \"ki ab-ba-sa6-ga-ta\",\n    \"na-lu5 i3-dab5\"\n  ],\n  \"reverse\": [\n    \"iti ezem-mah\",\n    \"mu en {d}nanna\",\n    \"masz-e i3-pa3\"\n  ]\n}\n```\n\nThis reading is tentative: the signs are worn and several lines are reconstructed from the standard formula of small Ur III livestock receipts rather than read sign by sign. The least secure points are:\n\n- **Obverse line 1:** the count of three is clear, but the animal sign could be `udu` or `gu4`.\n- **Obverse line 2:** the day number is uncertain.\n- **Obverse line 4:** the recipient's name `na-lu5` is a guess; `i3-dab5` is more likely.\n- **Reverse line 1:** the month name is a guess.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 15.572659291792661
+}

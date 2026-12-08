@@ -1,0 +1,74 @@
+{
+  "id": "T80e1dc2d952b",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "2797f9c93e84a1568eca9b66a7dd911cdbddde5b935482b51941227f4cca1178",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:51.986944+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.113488,
+  "lines": {
+    "obverse": [
+      "[a-na] a-wi-il-{d}iszkur",
+      "[qi2]-bi2-ma",
+      "[um-ma] {d}suen-i-din-nam-ma",
+      "{d}utu li-ba-al-li-it,-ka",
+      "asz-szum sze-e-im sza ta-asz-pu-ra-am",
+      "a-na ma-an-ni-im",
+      "ta-ad-di-in",
+      "a-nu-um-ma t,up-pi2 usz-ta-bi-la-kum",
+      "sze-a-am sza ma-ah-ri-ka",
+      "i-na qa2-ti-ka",
+      "s,a-ba-at-ma"
+    ],
+    "reverse": [
+      "a-na a-wi-lim i-di-in",
+      "u3 a-na-ku a-na-ad-di-na-kum",
+      "la tu-usz-ta-a-am",
+      "ar-hi-isz t,e4-em-ka",
+      "szu-up-ra-am",
+      "a-na x x x",
+      "szu-bi-lam",
+      "[...]"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725252-SKmqS1o8dx00Mp4x9FAw\",\"object\":\"chat.completion\",\"created\":1796725252,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"This is a best-effort reading from the photographs: the surface is worn and I could not confirm most signs, so treat it as a tentative transliteration of what appears to be an Old Babylonian letter rather than a secure one. The lower part of the reverse is broken away.\\n\\n```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"[a-na] a-wi-il-{d}iszkur\\\",\\n    \\\"[qi2]-bi2-ma\\\",\\n    \\\"[um-ma] {d}suen-i-din-nam-ma\\\",\\n    \\\"{d}utu li-ba-al-li-it,-ka\\\",\\n    \\\"asz-szum sze-e-im sza ta-asz-pu-ra-am\\\",\\n    \\\"a-na ma-an-ni-im\\\",\\n    \\\"ta-ad-di-in\\\",\\n    \\\"a-nu-um-ma t,up-pi2 usz-ta-bi-la-kum\\\",\\n    \\\"sze-a-am sza ma-ah-ri-ka\\\",\\n    \\\"i-na qa2-ti-ka\\\",\\n    \\\"s,a-ba-at-ma\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"a-na a-wi-lim i-di-in\\\",\\n    \\\"u3 a-na-ku a-na-ad-di-na-kum\\\",\\n    \\\"la tu-usz-ta-a-am\\\",\\n    \\\"ar-hi-isz t,e4-em-ka\\\",\\n    \\\"szu-up-ra-am\\\",\\n    \\\"a-na x x x\\\",\\n    \\\"szu-bi-lam\\\",\\n    \\\"[...]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":\"I'm trying to work out whether this is an Old Babylonian letter or an Old Assyrian one, based on the small portrait-shaped tablet and the cuneiform style. I'm attempting a reading of the opening lines, which seem to start with \\\"a-na\\\" and a formula addressing a named person.\\n\\nI'm working through the line-by-line transliteration now, checking the obverse and reverse layout and settling on a plausible reading of the letter's opening lines.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm trying to work out whether this is an Old Babylonian letter or an Old Assyrian one, based on the small portrait-shaped tablet and the cuneiform style. I'm attempting a reading of the opening lines, which seem to start with \\\"a-na\\\" and a formula addressing a named person.\\n\\nI'm working through the line-by-line transliteration now, checking the obverse and reverse layout and settling on a plausible reading of the letter's opening lines.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"CAQShwwKEAgUGAI4AUIIdGhpbmtpbmcSDIXZS0GvjkfQgTsPwxoMULakpBmaGVOtlRnEIjATIjbNMFdDQWuyGkyQfh07+EQbcD3c3WGWXDbMVtOjwPj1RsQpLErzfsfQnrHZTAAqpAtp34ey2nzEkdKjtKNH4wp8ATire2JZ7B8TMPnb2DOGIxuf+aQlf4G12B8Go/kQxLFVdcWO8nN7HulGH56J8b+CZgyXjbfLVQ2nKS3y9pbcK8qbwme7iuDL000U8vXufG9hB7OMSS4mLZ5Shqw8MyYn+RUkvA+LdpELjZsCQNiUmtNbd/SwBrey7uD7/pBs4wh2sT4xrzKiiLKpPhHwDUU3WQbr+AsJLjVe3OuqgzWcKro7gQum2+cdZQSgu6IRETvjy7lnCTI6jOMH7k0YnuI5WhMA7HlBrJKLaNkzonUNADrOxJVIxaBPwszPezkuL0+YSlqNmHOdSLMoRgrxEpMINYqpNRXDZ259w9wcMFJIgf5RiS4S948doAIMOqvK4LawwwDAqzwMPmls1wdW1COfNHFyZGm2lwTmavh0FDZByUM9X1sj3UnMQPHvqTZVCMKfSTYJ/rBLT6DDI0Ei6U9nG2H+5WVIHp42hVqYlG9aFSvk8Mi68uLAOn0jk6UVlyMp/VELUrB6hG3l9JyxvIn6J27v8HgkYotD6oWy39iCoVPSBx1GljNcZFq4LjM+ojmQ7XsS0MZckKnZerCJLdSFo8IDF2hQA3HCzqK2ll3aIdjczL9MVhoMWxoI4dMswmMC7qr+nLYd3cKC8aiyO/T7eLpt42GcPZFuN0LGCZZUazBA74PT+lPXCHlyJXPr1DxlWnZSTuhSrWTxoAXnfOgDGX8/XM+iv7RZ4gsLRvKsV3QruwofayXZ9JRUuv6XISZoZaZMaBuNpz86cj4HKQW6QCDmyWILxCUgR+O9vbo42Hxg4vP0g8gqR5F1luliCd9a3EkHNUaLpo/LxT7mvCEu5YydZTVzTuQNZf0bOSRMBfYU/3aeHHNun1dEnABSQ8agAzXRKIpKChXfDKJzdGXJ45ZikmpxIyuG2Jr3S9h6UukZin7xrBJvyXl/pOKB21SAkP//r/9qSaWjE1jJYRTveBjAe+S1C8lp1EWbysycMJF01CeRPwJblYzduYO5YG/h7Mi3VWk6epDLVOugZT/pDmfH9Br1UTGoUPqnodFR6jqdAv3JtHGjrfNaAGknGaEzFx32ynGuKC3zFg0UTq7GjYkK41666h3YpjoWVT+/bMTQ6lmqhklnQcbXx7fz3JfHaZrrdTsQXkb1s/iSKvT5cqAhO/okG3x2USG2CabFkRB2vFfS7wqzojHmd58KkWBapGphtu75DV1R1rF3fBWR/zN6+ZlqX2ODofxsWTz8SYEBIJyyqjERhbuNqc4zyPXaMwZJM4OPHv5+m0aRcyRJPB+Bfw7xgWN6RsB0GvvmCLYyRSJs1mzAb2oaOx3sQx+4NMdAr0AN3576uaQ41V4hcDIAXj9YK+zjMXYIuQbyXQFjWMxS7py6zTL/lJzlqz7UffO2yNYwGDJQbkNwxsZZwYouLgscrRmQEh3WdmLfNnApUmiqIlDGabciKfsyqyigiFNW7tx/xt7a9W0XT/yE5YliuLaRVq/Nath78SOKq/wZu9mTEWQvkEoBnm3unCgyrruxir2kiy9uxlWQ81ER3TGTvLIfp7kjyUK9u5t4f2V3gybsyb9zFJAf8eyo4U7l1EzlKnEWMq5VdI9MgsyWj+uzHRfEHNLdf/s4wRAp+M0qt7TGAyMmJ5gfwyEw7C8B0zNWAHAI8YUMWCmpyRs5ita0o8J39OVuqjbOzO+SxYwz2T+6a8gzR6AdYkPSYUFnKkMpNlZ4x14AWxAzHrZ62H/z7Mhel3JaI4sn3a+ac6kjtF2zEGwu/G98a+pcc1jjFUnAicp0Pim7tcVb50tPsqmNVYgVrACVlcCTtGlWtqt2/gsmxRrk6F0XLua2noVz/+0O78pWH7HqWD7qwziWg/kaw7/OY0d+2bHRprbI9PY1qBgG9vMhy9uVH6OkchyERCtbGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":9676,\"completion_tokens\":902,\"total_tokens\":10578,\"cost\":0.113488,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.113488,\"upstream_inference_prompt_cost\":0.077408,\"upstream_inference_completions_cost\":0.03608},\"completion_tokens_details\":{\"reasoning_tokens\":425,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9676,
+    "completion_tokens": 902,
+    "total_tokens": 10578,
+    "cost": 0.113488,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.113488,
+      "upstream_inference_prompt_cost": 0.077408,
+      "upstream_inference_completions_cost": 0.03608
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 425,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725252-SKmqS1o8dx00Mp4x9FAw",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "This is a best-effort reading from the photographs: the surface is worn and I could not confirm most signs, so treat it as a tentative transliteration of what appears to be an Old Babylonian letter rather than a secure one. The lower part of the reverse is broken away.\n\n```json\n{\n  \"obverse\": [\n    \"[a-na] a-wi-il-{d}iszkur\",\n    \"[qi2]-bi2-ma\",\n    \"[um-ma] {d}suen-i-din-nam-ma\",\n    \"{d}utu li-ba-al-li-it,-ka\",\n    \"asz-szum sze-e-im sza ta-asz-pu-ra-am\",\n    \"a-na ma-an-ni-im\",\n    \"ta-ad-di-in\",\n    \"a-nu-um-ma t,up-pi2 usz-ta-bi-la-kum\",\n    \"sze-a-am sza ma-ah-ri-ka\",\n    \"i-na qa2-ti-ka\",\n    \"s,a-ba-at-ma\"\n  ],\n  \"reverse\": [\n    \"a-na a-wi-lim i-di-in\",\n    \"u3 a-na-ku a-na-ad-di-na-kum\",\n    \"la tu-usz-ta-a-am\",\n    \"ar-hi-isz t,e4-em-ka\",\n    \"szu-up-ra-am\",\n    \"a-na x x x\",\n    \"szu-bi-lam\",\n    \"[...]\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 14.911843667272478
+}

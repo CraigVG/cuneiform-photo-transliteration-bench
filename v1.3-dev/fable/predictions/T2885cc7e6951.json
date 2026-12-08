@@ -1,0 +1,75 @@
+{
+  "id": "T2885cc7e6951",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "ab1262b316599c72ea2c610c77c501fe1dfc2eaf23604dc758db590cd4d4fe05",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:19:34.147188+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.122744,
+  "lines": {
+    "obverse": [
+      "1(disz) sag-geme2 x x x",
+      "ki x x x x",
+      "{disz}x x x x",
+      "dumu x x x",
+      "in-szi-sa10",
+      "sa10 til-la-bi-sze3",
+      "1/3(disz) ma-na ku3-babbar",
+      "in-na-an-la2",
+      "u4 kur2-sze3 lu2 lu2-ra",
+      "nu-mu-un-gi4-gi4-dam"
+    ],
+    "reverse": [
+      "mu lugal-bi in-pa3",
+      "igi x x x x",
+      "dumu x x x",
+      "igi x x x x",
+      "dumu x x x",
+      "igi x x x x",
+      "igi x x x dub-sar",
+      "kiszib lu2-inim-ma-bi-mesz",
+      "iti x x x",
+      "mu x x x x"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725175-bGhlSilZj9bG6SRQZx3F\",\"object\":\"chat.completion\",\"created\":1796725175,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) sag-geme2 x x x\\\",\\n    \\\"ki x x x x\\\",\\n    \\\"{disz}x x x x\\\",\\n    \\\"dumu x x x\\\",\\n    \\\"in-szi-sa10\\\",\\n    \\\"sa10 til-la-bi-sze3\\\",\\n    \\\"1/3(disz) ma-na ku3-babbar\\\",\\n    \\\"in-na-an-la2\\\",\\n    \\\"u4 kur2-sze3 lu2 lu2-ra\\\",\\n    \\\"nu-mu-un-gi4-gi4-dam\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"mu lugal-bi in-pa3\\\",\\n    \\\"igi x x x x\\\",\\n    \\\"dumu x x x\\\",\\n    \\\"igi x x x x\\\",\\n    \\\"dumu x x x\\\",\\n    \\\"igi x x x x\\\",\\n    \\\"igi x x x dub-sar\\\",\\n    \\\"kiszib lu2-inim-ma-bi-mesz\\\",\\n    \\\"iti x x x\\\",\\n    \\\"mu x x x x\\\"\\n  ]\\n}\\n```\\n\\nThis is a low-confidence reading: the signs are too worn and crowded in the photographs for me to read securely. I laid the lines out on the pattern of an Old Babylonian sale contract, which the layout loosely suggests (a main text followed by lines that look like a witness list and date). The formulaic lines are therefore reconstructed from that pattern rather than read sign by sign, and the document type itself is uncertain. Names and most line contents are marked x, and the line counts are approximate.\",\"refusal\":null,\"reasoning\":\"I'm working through an Old Babylonian tablet, YBC 70xx, and guessing it's a loan or legal document. On the obverse I'm trying to make out the first line, which seems to give a quantity of silver, though it's hard to read. The obverse has about nine lines and the reverse about ten, with witnesses and a date. I'm starting to guess at the remaining text.\\n\\nI'm trying to pin down a plausible guess at the text, since the signs are hard to read. A standard Old Babylonian loan format seems likely, but I'm also weighing whether it could be a hire contract, which feels riskier. I'll settle on the general loan pattern for now.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm working through an Old Babylonian tablet, YBC 70xx, and guessing it's a loan or legal document. On the obverse I'm trying to make out the first line, which seems to give a quantity of silver, though it's hard to read. The obverse has about nine lines and the reverse about ten, with witnesses and a date. I'm starting to guess at the remaining text.\\n\\nI'm trying to pin down a plausible guess at the text, since the signs are hard to read. A standard Old Babylonian loan format seems likely, but I'm also weighing whether it could be a hire contract, which feels riskier. I'll settle on the general loan pattern for now.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":9738,\"completion_tokens\":1121,\"total_tokens\":10859,\"cost\":0.122744,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.122744,\"upstream_inference_prompt_cost\":0.077904,\"upstream_inference_completions_cost\":0.04484},\"completion_tokens_details\":{\"reasoning_tokens\":646,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9738,
+    "completion_tokens": 1121,
+    "total_tokens": 10859,
+    "cost": 0.122744,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.122744,
+      "upstream_inference_prompt_cost": 0.077904,
+      "upstream_inference_completions_cost": 0.04484
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 646,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725175-bGhlSilZj9bG6SRQZx3F",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sag-geme2 x x x\",\n    \"ki x x x x\",\n    \"{disz}x x x x\",\n    \"dumu x x x\",\n    \"in-szi-sa10\",\n    \"sa10 til-la-bi-sze3\",\n    \"1/3(disz) ma-na ku3-babbar\",\n    \"in-na-an-la2\",\n    \"u4 kur2-sze3 lu2 lu2-ra\",\n    \"nu-mu-un-gi4-gi4-dam\"\n  ],\n  \"reverse\": [\n    \"mu lugal-bi in-pa3\",\n    \"igi x x x x\",\n    \"dumu x x x\",\n    \"igi x x x x\",\n    \"dumu x x x\",\n    \"igi x x x x\",\n    \"igi x x x dub-sar\",\n    \"kiszib lu2-inim-ma-bi-mesz\",\n    \"iti x x x\",\n    \"mu x x x x\"\n  ]\n}\n```\n\nThis is a low-confidence reading: the signs are too worn and crowded in the photographs for me to read securely. I laid the lines out on the pattern of an Old Babylonian sale contract, which the layout loosely suggests (a main text followed by lines that look like a witness list and date). The formulaic lines are therefore reconstructed from that pattern rather than read sign by sign, and the document type itself is uncertain. Names and most line contents are marked x, and the line counts are approximate.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 18.836928500328213
+}

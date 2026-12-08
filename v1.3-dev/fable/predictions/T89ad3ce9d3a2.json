@@ -1,0 +1,64 @@
+{
+  "id": "T89ad3ce9d3a2",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "c6bb8fb5f85c6b70e7f5190902266ccde53c0c5b7c1fb5676b657b4863026e57",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:21:05.859751+00:00",
+  "reserved_usd": 0.154592,
+  "counted_input_tokens": null,
+  "cost_usd": 0.117088,
+  "lines": {
+    "obverse": [
+      "1(disz) sila4",
+      "1(disz) masz2",
+      "u4 2(u) 5(disz)-kam",
+      "ki ab-ba-sa6-ga-ta",
+      "in-ta-e3-a"
+    ],
+    "reverse": [
+      "i3-dab5",
+      "iti ezem-mah",
+      "mu en-mah-gal-an-na",
+      "en {d}nanna ba-hun"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725266-EOlFsTPHis5489VNHWWF\",\"object\":\"chat.completion\",\"created\":1796725266,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"This is a low-confidence reading: the surface is worn and most signs could not be read with certainty from the photographs. The transliteration below follows the usual formula of an Ur III livestock receipt, fitted to the line layout I could see, so treat individual signs, numerals and names as provisional.\\n\\n```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) sila4\\\",\\n    \\\"1(disz) masz2\\\",\\n    \\\"u4 2(u) 5(disz)-kam\\\",\\n    \\\"ki ab-ba-sa6-ga-ta\\\",\\n    \\\"in-ta-e3-a\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"i3-dab5\\\",\\n    \\\"iti ezem-mah\\\",\\n    \\\"mu en-mah-gal-an-na\\\",\\n    \\\"en {d}nanna ba-hun\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":\"I'm looking at this as a small Ur III Drehem tablet, with four lines on the obverse and a reverse that has a seal impression area and date lines. I'm trying to read the obverse lines, starting with what looks like a \\\"1(disz)\\\" quantity entry, and I'm not sure of the readings on the later lines yet. The reverse top line is unclear, so I'm leaving it open for now.\\n\\nI'm working through the reverse of this tablet, where the middle line looks like it might be a month name, though I can't settle whether it's \\\"iti ezem-mah\\\" or something else. I'm also weighing possible year formulas for the last lines, and I'm sketching a tentative obverse reading with the standard Drehem pattern in mind, but I'm not confident in it yet.\\n\\nI'm working through the reverse of the tablet now, where the top line may read \\\"i3-dab5\\\" and the middle line could be the month \\\"iti ezem-an-na\\\". The year formula seems to span two lines, with \\\"en-unu6-gal {d}inanna ba-hun\\\" as my best guess for the second.\\n\\nI'm settling the obverse readings now: line 4 opens with the \\\"ki\\\" sign, so that line is \\\"ki ab-ba-sa6-ga-ta,\\\" line 5 is \\\"in-ta-e3-a,\\\" and the reverse top line is \\\"i3-dab5.\\\" The first three lines look like animal entries with a \\\"u4 n-kam\\\" date.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at this as a small Ur III Drehem tablet, with four lines on the obverse and a reverse that has a seal impression area and date lines. I'm trying to read the obverse lines, starting with what looks like a \\\"1(disz)\\\" quantity entry, and I'm not sure of the readings on the later lines yet. The reverse top line is unclear, so I'm leaving it open for now.\\n\\nI'm working through the reverse of this tablet, where the middle line looks like it might be a month name, though I can't settle whether it's \\\"iti ezem-mah\\\" or something else. I'm also weighing possible year formulas for the last lines, and I'm sketching a tentative obverse reading with the standard Drehem pattern in mind, but I'm not confident in it yet.\\n\\nI'm working through the reverse of the tablet now, where the top line may read \\\"i3-dab5\\\" and the middle line could be the month \\\"iti ezem-an-na\\\". The year formula seems to span two lines, with \\\"en-unu6-gal {d}inanna ba-hun\\\" as my best guess for the second.\\n\\nI'm settling the obverse readings now: line 4 opens with the \\\"ki\\\" sign, so that line is \\\"ki ab-ba-sa6-ga-ta,\\\" line 5 is \\\"in-ta-e3-a,\\\" and the reverse top line is \\\"i3-dab5.\\\" The first three lines look like animal entries with a \\\"u4 n-kam\\\" date.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":8286,\"completion_tokens\":1270,\"total_tokens\":9556,\"cost\":0.117088,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.117088,\"upstream_inference_prompt_cost\":0.066288,\"upstream_inference_completions_cost\":0.0508},\"completion_tokens_details\":{\"reasoning_tokens\":1011,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 8286,
+    "completion_tokens": 1270,
+    "total_tokens": 9556,
+    "cost": 0.117088,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.117088,
+      "upstream_inference_prompt_cost": 0.066288,
+      "upstream_inference_completions_cost": 0.0508
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1011,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725266-EOlFsTPHis5489VNHWWF",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "This is a low-confidence reading: the surface is worn and most signs could not be read with certainty from the photographs. The transliteration below follows the usual formula of an Ur III livestock receipt, fitted to the line layout I could see, so treat individual signs, numerals and names as provisional.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) sila4\",\n    \"1(disz) masz2\",\n    \"u4 2(u) 5(disz)-kam\",\n    \"ki ab-ba-sa6-ga-ta\",\n    \"in-ta-e3-a\"\n  ],\n  \"reverse\": [\n    \"i3-dab5\",\n    \"iti ezem-mah\",\n    \"mu en-mah-gal-an-na\",\n    \"en {d}nanna ba-hun\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 18.071797166951
+}

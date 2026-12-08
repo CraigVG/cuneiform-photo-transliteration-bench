@@ -1,0 +1,65 @@
+{
+  "id": "T3f7df281e7f6",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "20abe36864b960bca40879ea33588bb2ca8d94f1bb1fab929f58f04ec6d04683",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:00.863134+00:00",
+  "reserved_usd": 0.150016,
+  "counted_input_tokens": null,
+  "cost_usd": 0.124912,
+  "lines": {
+    "obverse": [
+      "1(disz) udu niga",
+      "ba-usz2",
+      "u4 2(u)-kam",
+      "ki na-lu5-ta",
+      "ur-nigar{gar}",
+      "szu ba-ti"
+    ],
+    "reverse": [
+      "x x",
+      "iti ezem-an-na",
+      "mu en-unu6-gal {d}inanna",
+      "unu{ki} ba-hun"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725201-hxudFh3AgU1Rwwcy6UzP\",\"object\":\"chat.completion\",\"created\":1796725201,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) udu niga\\\",\\n    \\\"ba-usz2\\\",\\n    \\\"u4 2(u)-kam\\\",\\n    \\\"ki na-lu5-ta\\\",\\n    \\\"ur-nigar{gar}\\\",\\n    \\\"szu ba-ti\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"x x\\\",\\n    \\\"iti ezem-an-na\\\",\\n    \\\"mu en-unu6-gal {d}inanna\\\",\\n    \\\"unu{ki} ba-hun\\\"\\n  ]\\n}\\n```\\n\\nThis is a low-confidence reading: the signs are hard to resolve in these photographs, and much of it is a best guess patterned on a typical Ur III livestock receipt rather than a sign-by-sign reading. The personal names, the day number, the month and the year name are the least secure. The first reverse line is given as unread signs.\",\"refusal\":null,\"reasoning\":\"I'm working through a small Ur III tablet, probably a messenger note or a livestock receipt. On the obverse, the first line seems to start with a \\\"1(disz)\\\" numeral, but the signs after it are unclear, so I'm trying a few readings.\\n\\nI'm still weighing readings for the obverse lines, which look like they could be a list of quantities or a set of dated entries. Line 2 seems to have a stretched sign, and I'm considering whether the lower lines might end in a common ablative or dative ending.\\n\\nI'm still trying to pin down the obverse line 2, which seems to start with a cluster of verticals and stretch out to a final sign that might be \\\"kam,\\\" as in \\\"u4 ... -kam.\\\" I'm also weighing whether the shorter lines are more like \\\"ba-usz2\\\" or \\\"zi-ga.\\\"\\n\\nI'm weighing whether the first obverse line ends in a \\\"sze3\\\" or \\\"e2\\\" sign, maybe \\\"e2-muhaldim-sze3,\\\" and still checking whether line 3 ends in \\\"kam.\\\"\\n\\nI'm settling on a concrete reading for the tablet now: a first line like \\\"1(disz) sila4 ga,\\\" then \\\"ba-usz2,\\\" then \\\"u4 2(u)-kam,\\\" with a \\\"ki\\\" line and a personal name before the closing \\\"szu ba-ti.\\\" I'll assign the reverse's first line as a short entry followed by the date.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm working through a small Ur III tablet, probably a messenger note or a livestock receipt. On the obverse, the first line seems to start with a \\\"1(disz)\\\" numeral, but the signs after it are unclear, so I'm trying a few readings.\\n\\nI'm still weighing readings for the obverse lines, which look like they could be a list of quantities or a set of dated entries. Line 2 seems to have a stretched sign, and I'm considering whether the lower lines might end in a common ablative or dative ending.\\n\\nI'm still trying to pin down the obverse line 2, which seems to start with a cluster of verticals and stretch out to a final sign that might be \\\"kam,\\\" as in \\\"u4 ... -kam.\\\" I'm also weighing whether the shorter lines are more like \\\"ba-usz2\\\" or \\\"zi-ga.\\\"\\n\\nI'm weighing whether the first obverse line ends in a \\\"sze3\\\" or \\\"e2\\\" sign, maybe \\\"e2-muhaldim-sze3,\\\" and still checking whether line 3 ends in \\\"kam.\\\"\\n\\nI'm settling on a concrete reading for the tablet now: a first line like \\\"1(disz) sila4 ga,\\\" then \\\"ba-usz2,\\\" then \\\"u4 2(u)-kam,\\\" with a \\\"ki\\\" line and a personal name before the closing \\\"szu ba-ti.\\\" I'll assign the reverse's first line as a short entry followed by the date.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":7714,\"completion_tokens\":1580,\"total_tokens\":9294,\"cost\":0.124912,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.124912,\"upstream_inference_prompt_cost\":0.061712,\"upstream_inference_completions_cost\":0.0632},\"completion_tokens_details\":{\"reasoning_tokens\":1313,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 7714,
+    "completion_tokens": 1580,
+    "total_tokens": 9294,
+    "cost": 0.124912,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.124912,
+      "upstream_inference_prompt_cost": 0.061712,
+      "upstream_inference_completions_cost": 0.0632
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1313,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725201-hxudFh3AgU1Rwwcy6UzP",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) udu niga\",\n    \"ba-usz2\",\n    \"u4 2(u)-kam\",\n    \"ki na-lu5-ta\",\n    \"ur-nigar{gar}\",\n    \"szu ba-ti\"\n  ],\n  \"reverse\": [\n    \"x x\",\n    \"iti ezem-an-na\",\n    \"mu en-unu6-gal {d}inanna\",\n    \"unu{ki} ba-hun\"\n  ]\n}\n```\n\nThis is a low-confidence reading: the signs are hard to resolve in these photographs, and much of it is a best guess patterned on a typical Ur III livestock receipt rather than a sign-by-sign reading. The personal names, the day number, the month and the year name are the least secure. The first reverse line is given as unread signs.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 22.497844833415
+}

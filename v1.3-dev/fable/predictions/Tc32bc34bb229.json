@@ -1,0 +1,63 @@
+{
+  "id": "Tc32bc34bb229",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "ad7bb31db06b38bc124687ce02467a7f289ca55834fdcfae6aead46f3cd2e9ac",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:24:26.670301+00:00",
+  "reserved_usd": 0.154,
+  "counted_input_tokens": null,
+  "cost_usd": 0.128416,
+  "lines": {
+    "obverse": [
+      "3(u) sa gi",
+      "sa2-du11",
+      "ki ur-{d}szul-pa-e3-ta",
+      "lu2-{d}en-lil2-la2",
+      "szu ba-ti"
+    ],
+    "reverse": [
+      "iti kin-{d}inanna",
+      "mu en {d}nanna",
+      "masz-e i3-pa3"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725466-yYB4qHtIjlagneWCOuQO\",\"object\":\"chat.completion\",\"created\":1796725466,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"3(u) sa gi\\\",\\n    \\\"sa2-du11\\\",\\n    \\\"ki ur-{d}szul-pa-e3-ta\\\",\\n    \\\"lu2-{d}en-lil2-la2\\\",\\n    \\\"szu ba-ti\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"iti kin-{d}inanna\\\",\\n    \\\"mu en {d}nanna\\\",\\n    \\\"masz-e i3-pa3\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely conjectural. Only the opening numeral 3(u) on the obverse is read with reasonable confidence. The rest of the obverse follows the usual pattern of a short receipt for reed bundles, and the personal names, the month and the year formula on the reverse are best guesses rather than secure readings. The blank space on the reverse between the first line and the last two is uninscribed.\",\"refusal\":null,\"reasoning\":\"I'm looking at a small Ur III tablet from Nippur, catalogue number N 11457, and starting to work out what the first obverse line says. The opening signs look like three Winkelhaken, which I'm reading as a numeral, and I'm weighing whether the next sign is \\\"sa\\\" and what follows it might be.\\n\\nI'm trying the first line as \\\"3(u) sa gi,\\\" with a possible \\\"gu-nigin2-ba\\\" after it, though I'm not sure the signs hold up. The indented second line might be \\\"sze gur,\\\" and I'm still unsure about the lines that follow.\\n\\nI'm sketching out a tentative reading of the tablet line by line: a numeral and a few signs on the obverse, a likely personal name with \\\"lu2\\\" in line 4, and a possible month name on the reverse that I'm checking against the Nippur month list.\\n\\nI'm now checking the reverse line 1 opener against the Nippur month names: the signs look more like an \\\"ab-e3\\\" or \\\"ziz2-a\\\" month than the initial long horizontals suggest. I'm also weighing whether it's a year formula, \\\"mu en eridu{ki} ba-hun\\\", and I'm considering the final reverse lines, possibly \\\"mu {d}i-bi2-{d}suen lugal\\\", though I haven't settled on that.\\n\\nI'm settling on a reading for the reverse: a month name like \\\"kin-dinanna\\\" on line 1, then a year formula with \\\"en\\\" and \\\"inanna\\\" and \\\"ba-hun\\\" on the next lines, though I'm only guessing at these signs.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at a small Ur III tablet from Nippur, catalogue number N 11457, and starting to work out what the first obverse line says. The opening signs look like three Winkelhaken, which I'm reading as a numeral, and I'm weighing whether the next sign is \\\"sa\\\" and what follows it might be.\\n\\nI'm trying the first line as \\\"3(u) sa gi,\\\" with a possible \\\"gu-nigin2-ba\\\" after it, though I'm not sure the signs hold up. The indented second line might be \\\"sze gur,\\\" and I'm still unsure about the lines that follow.\\n\\nI'm sketching out a tentative reading of the tablet line by line: a numeral and a few signs on the obverse, a likely personal name with \\\"lu2\\\" in line 4, and a possible month name on the reverse that I'm checking against the Nippur month list.\\n\\nI'm now checking the reverse line 1 opener against the Nippur month names: the signs look more like an \\\"ab-e3\\\" or \\\"ziz2-a\\\" month than the initial long horizontals suggest. I'm also weighing whether it's a year formula, \\\"mu en eridu{ki} ba-hun\\\", and I'm considering the final reverse lines, possibly \\\"mu {d}i-bi2-{d}suen lugal\\\", though I haven't settled on that.\\n\\nI'm settling on a reading for the reverse: a month name like \\\"kin-dinanna\\\" on line 1, then a year formula with \\\"en\\\" and \\\"inanna\\\" and \\\"ba-hun\\\" on the next lines, though I'm only guessing at these signs.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":8212,\"completion_tokens\":1568,\"total_tokens\":9780,\"cost\":0.128416,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.128416,\"upstream_inference_prompt_cost\":0.065696,\"upstream_inference_completions_cost\":0.06272},\"completion_tokens_details\":{\"reasoning_tokens\":1292,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 8212,
+    "completion_tokens": 1568,
+    "total_tokens": 9780,
+    "cost": 0.128416,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.128416,
+      "upstream_inference_prompt_cost": 0.065696,
+      "upstream_inference_completions_cost": 0.06272
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1292,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725466-yYB4qHtIjlagneWCOuQO",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"3(u) sa gi\",\n    \"sa2-du11\",\n    \"ki ur-{d}szul-pa-e3-ta\",\n    \"lu2-{d}en-lil2-la2\",\n    \"szu ba-ti\"\n  ],\n  \"reverse\": [\n    \"iti kin-{d}inanna\",\n    \"mu en {d}nanna\",\n    \"masz-e i3-pa3\"\n  ]\n}\n```\n\nThis reading is largely conjectural. Only the opening numeral 3(u) on the obverse is read with reasonable confidence. The rest of the obverse follows the usual pattern of a short receipt for reed bundles, and the personal names, the month and the year formula on the reverse are best guesses rather than secure readings. The blank space on the reverse between the first line and the last two is uninscribed.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 23.04703858308494
+}

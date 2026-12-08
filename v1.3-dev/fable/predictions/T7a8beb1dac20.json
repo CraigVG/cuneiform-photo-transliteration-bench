@@ -1,0 +1,71 @@
+{
+  "id": "T7a8beb1dac20",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "131230492ef2c291e32abb1cd30c5419ea3e834afd989beba3a382c3e8777340",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:40.420061+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.109608,
+  "lines": {
+    "obverse": [
+      "1(disz) gin2 ku3-babbar",
+      "ki ur-{d}x-ta",
+      "lu2-x-x",
+      "szu ba-ti",
+      "iti x x-ta",
+      "x x gi4-gi4-dam",
+      "tukum-bi nu-la2",
+      "mu lugal-bi in-pa3",
+      "igi lu2-{d}x",
+      "igi ur-{d}x x"
+    ],
+    "reverse": [
+      "igi x x x",
+      "igi x [...] x",
+      "[...] x",
+      "iti x [...]",
+      "mu x [...] x",
+      "x x [...]"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725240-TvcvzxPCezP1kZcQCgpq\",\"object\":\"chat.completion\",\"created\":1796725240,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Google\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"This reading is tentative: the surface is badly worn and most signs are not clearly legible, so the lines below are a best guess at a loan-type text with witnesses and a date, not a secure transliteration.\\n\\n```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) gin2 ku3-babbar\\\",\\n    \\\"ki ur-{d}x-ta\\\",\\n    \\\"lu2-x-x\\\",\\n    \\\"szu ba-ti\\\",\\n    \\\"iti x x-ta\\\",\\n    \\\"x x gi4-gi4-dam\\\",\\n    \\\"tukum-bi nu-la2\\\",\\n    \\\"mu lugal-bi in-pa3\\\",\\n    \\\"igi lu2-{d}x\\\",\\n    \\\"igi ur-{d}x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"igi x x x\\\",\\n    \\\"igi x [...] x\\\",\\n    \\\"[...] x\\\",\\n    \\\"iti x [...]\\\",\\n    \\\"mu x [...] x\\\",\\n    \\\"x x [...]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":\"I'm looking at an Ur III tablet from Nippur (N 1108) that's probably a loan or legal text. I'm trying to make out the obverse lines, which look like a silver amount, a location phrase, and a formula ending in \\\"in-pa3,\\\" but most of it is hard to read.\\n\\nI'm working through the reverse side now, which should have witness lines and a date formula. I'm also drafting a tentative reading of the obverse, with line-by-line guesses at the signs, and I'll mark those with uncertainty.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at an Ur III tablet from Nippur (N 1108) that's probably a loan or legal text. I'm trying to make out the obverse lines, which look like a silver amount, a location phrase, and a formula ending in \\\"in-pa3,\\\" but most of it is hard to read.\\n\\nI'm working through the reverse side now, which should have witness lines and a date formula. I'm also drafting a tentative reading of the obverse, with line-by-line guesses at the signs, and I'll mark those with uncertainty.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"CAQSnAsKEggUEAIYAjgBQgh0aGlua2luZxIM/seVJNWLssBps3d6GgwTfqZ3cMpKNBnUXDMiMMKqdemtSweh/Eszl3/3wIs5QTf+03XdMY///1NL31/LWJZuyoro4EUBdzZt7RDZvCq3CoyHdyE1LXSkKem5ZDFJFvRH39B9Owm7XHlA4CjEMw53LAIvkIsUXajgnb/yxuz/C0JlQGbfNUZOqAjMuk39c2JFxGrv9BeRpgRzOqsKz1QmiZooSFeVUMelM5KIUBk+Q3tC+2CVlb9BIc4usUzK+gKtK7wMW0FLFMFA3ntOGIVar7EaEL2FwxLjZx1a/wkdmbTVxznB97o25ZgLvwiSThvT7ikfN6WOWKCBBLNNNGq5yF+gu3LJV8JkVbxGB8CplZbIpJQbYndx2Ymldgn4qrb+apuX4/EYPzkBfhfC9xVgoYk88qqY/LQAh300M8dZ3UnH0qFet5WM1OFqEpmvBPZh/IykWYpEiT9PBmhfiTJ0A0cVYPg/YKnKgYew05QV3hGMivNNzPOxr6BJA+458MNm6JuCoeubuY5YufYobOKhmYbxUf0y4hbAyLda9B1yZJXwzj7fjcvpe3B8KDD5kfeyS/wv0yMtGCGM1xuAQ91q/9ZF18yty1LKDf3CWuv5LjCJFjrLtTyEx1KE7qa6J14/NJokzh+rMxmUoekQLwzz8vv4IfZCxTrduOdcQwggLsSD9e4T5xZDX+daNImhARio8nZXT6DAdn/+yhOvZBiEy4UQnJ/68t0uMe/PcsoqxOVL2GHTzOKKhC7YxW1sEC/Y0eEH6z5y7WSora8CzJge2Z26bWb7F0h1zB+lr8I+d8x0gOvCm74GsjeCF5n+kMf7KgL+/prQJKqwwGGLWg4NHG0vICmO78GsBAZsg0+/rqnDZa5DIerKUqReMJIjXPuzP7MrCrS+t+n+prTp5yi62imykplJ5xieS0ziAB4ja50lOaLQ07mEZhdR6nBpzpZdRF1YIWY2w0s1u+Yd7EwVKU/yY+V8hXKFcainBZHZWnqNI1emyaj56QRbsY5mMdXFzksyc8zuHOVb0Oy5sND7nfcjlU9DMVrsTYC+kbD5fINc5Ud7h1JyJNVxhqs24rHdhATefQs7jYsyRxxXIIRwkZDN0QC0MKdyswwrNsrq6d4hk/etFmmHZS44ct6XrUtJ2XjhOjcBPWAY3m5oEGN54y0hgRxetitGxjWie994vyDBbJJvUVtw+2m19O+KknbkoCzTeduArqYuhs69CsZ4yqVfDiFppkYHW5CWDuRYsu4EbeR1s0K63tNbzhmz2O/gb8rTggE8Jv+Zz/oGnYf6la+b/f50dDvCZUU5l/BkCLBvdWN/5IIFjH5+r3540XWw8nNpNOjxEkBIh8onLAMdau6Am6hNHszjw1jhakaWJ1f2ncWlBoBjvAt4cNkYyeFCdsrpZ29rRTRWdrzhMw58Aq5G0GIrurzNfJuZ9mf3OWXmeB1CD27VBQQ71EdQ3pgtxdtvEBklsXnBYGoqvLmOaCPhX/HaR8VtXG1YAvpF3/LrFCnGHZiYf3Bj163kneAxGVo4kn0TDxMP4iUIOAbpMyFKYF6YfmE6YchIN324R13waQPDwWKtKNbu8VsYRJxxyu5jQQ27CSWVDMToya/uKBKX5AO+mNC1BxoYLXtbH22+lJjvtvp8E4WW+T20gngLNsB5W3om0/5aF2ndpZVFnzU25Iuvqi7q9V3OMRENTWVUew+IRY0CKdol9dD3lcwqWWmvIaIBcaTwOnnjIeH5mUMrWREJwfRvBJDSlCu8n5gY65EKAPdkc32x86EVRFm7Y3snpH9o2wBosad/sb5HQyq9BRx44FPOc0xWcCCXpveQnRCjKYbAV515R/qGFMkBzkZzKc88ofLfzt3cQvA+NqysX8f5ThgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ\"}]}}],\"usage\":{\"prompt_tokens\":9686,\"completion_tokens\":803,\"total_tokens\":10489,\"cost\":0.109608,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.109608,\"upstream_inference_prompt_cost\":0.077488,\"upstream_inference_completions_cost\":0.03212},\"completion_tokens_details\":{\"reasoning_tokens\":502,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9686,
+    "completion_tokens": 803,
+    "total_tokens": 10489,
+    "cost": 0.109608,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.109608,
+      "upstream_inference_prompt_cost": 0.077488,
+      "upstream_inference_completions_cost": 0.03212
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 502,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725240-TvcvzxPCezP1kZcQCgpq",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "This reading is tentative: the surface is badly worn and most signs are not clearly legible, so the lines below are a best guess at a loan-type text with witnesses and a date, not a secure transliteration.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) gin2 ku3-babbar\",\n    \"ki ur-{d}x-ta\",\n    \"lu2-x-x\",\n    \"szu ba-ti\",\n    \"iti x x-ta\",\n    \"x x gi4-gi4-dam\",\n    \"tukum-bi nu-la2\",\n    \"mu lugal-bi in-pa3\",\n    \"igi lu2-{d}x\",\n    \"igi ur-{d}x x\"\n  ],\n  \"reverse\": [\n    \"igi x x x\",\n    \"igi x [...] x\",\n    \"[...] x\",\n    \"iti x [...]\",\n    \"mu x [...] x\",\n    \"x x [...]\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 12.860467583872378
+}

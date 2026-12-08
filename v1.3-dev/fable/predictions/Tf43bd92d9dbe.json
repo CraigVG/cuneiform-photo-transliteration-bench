@@ -1,0 +1,63 @@
+{
+  "id": "Tf43bd92d9dbe",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "3bd5ee262f97e70ef057aca84685ef2995d9a5383dd1f863c042e801ce010b98",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:25:27.230048+00:00",
+  "reserved_usd": 0.137632,
+  "counted_input_tokens": null,
+  "cost_usd": 0.094768,
+  "lines": {
+    "obverse": [
+      "1(u) gin2 ku3-babbar",
+      "ki lu2-kal-la-ta",
+      "a-kal-la",
+      "szu ba-ti"
+    ],
+    "reverse": [
+      "kiszib3 x x",
+      "iti szu-numun",
+      "mu ha-ar-szi{ki}",
+      "ki-masz{ki} ba-hul"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725527-GRHisdsHj4NxAol0wrll\",\"object\":\"chat.completion\",\"created\":1796725527,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"This is a tentative reading: the surface is worn and encrusted, so the personal names, month and year name are best guesses rather than secure identifications.\\n\\n```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) gin2 ku3-babbar\\\",\\n    \\\"ki lu2-kal-la-ta\\\",\\n    \\\"a-kal-la\\\",\\n    \\\"szu ba-ti\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"kiszib3 x x\\\",\\n    \\\"iti szu-numun\\\",\\n    \\\"mu ha-ar-szi{ki}\\\",\\n    \\\"ki-masz{ki} ba-hul\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":\"I'm working through a small Ur III tablet, probably from Umma or Drehem, and trying to read the obverse and reverse lines. I'm guessing at the first line's quantities and the ku3-babbar notation, and I'm checking the year-name lines at the bottom of the reverse.\\n\\nI'm still weighing readings for the obverse's first line, which could be 1(u) gin2 ku3-babbar or a 1(disz) quantity, and the reverse's \\\"mu ... ba-hul\\\" year-name line, with a couple of place names as candidates.\\n\\nI'm now turning to the reverse, where line 2 seems to open with a broad horizontal sign that could be \\\"iti\\\" or \\\"kiszib3\\\", so I'm weighing those readings. I'm also considering whether the first reverse line continues into a kiszib3 phrase before the month name, and whether the final year-name line might end in \\\"ba-hul\\\" or a place determinative.\\n\\nI'm settling on a reading for the tablet's final lines, with a \\\"mu ... -sze3\\\" possibility in the reverse year-name line, and I'm going with a guess for the final answer.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm working through a small Ur III tablet, probably from Umma or Drehem, and trying to read the obverse and reverse lines. I'm guessing at the first line's quantities and the ku3-babbar notation, and I'm checking the year-name lines at the bottom of the reverse.\\n\\nI'm still weighing readings for the obverse's first line, which could be 1(u) gin2 ku3-babbar or a 1(disz) quantity, and the reverse's \\\"mu ... ba-hul\\\" year-name line, with a couple of place names as candidates.\\n\\nI'm now turning to the reverse, where line 2 seems to open with a broad horizontal sign that could be \\\"iti\\\" or \\\"kiszib3\\\", so I'm weighing those readings. I'm also considering whether the first reverse line continues into a kiszib3 phrase before the month name, and whether the final year-name line might end in \\\"ba-hul\\\" or a place determinative.\\n\\nI'm settling on a reading for the tablet's final lines, with a \\\"mu ... -sze3\\\" possibility in the reverse year-name line, and I'm going with a guess for the final answer.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":6166,\"completion_tokens\":1136,\"total_tokens\":7302,\"cost\":0.094768,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.094768,\"upstream_inference_prompt_cost\":0.049328,\"upstream_inference_completions_cost\":0.04544},\"completion_tokens_details\":{\"reasoning_tokens\":940,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 6166,
+    "completion_tokens": 1136,
+    "total_tokens": 7302,
+    "cost": 0.094768,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.094768,
+      "upstream_inference_prompt_cost": 0.049328,
+      "upstream_inference_completions_cost": 0.04544
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 940,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725527-GRHisdsHj4NxAol0wrll",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "This is a tentative reading: the surface is worn and encrusted, so the personal names, month and year name are best guesses rather than secure identifications.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) gin2 ku3-babbar\",\n    \"ki lu2-kal-la-ta\",\n    \"a-kal-la\",\n    \"szu ba-ti\"\n  ],\n  \"reverse\": [\n    \"kiszib3 x x\",\n    \"iti szu-numun\",\n    \"mu ha-ar-szi{ki}\",\n    \"ki-masz{ki} ba-hul\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 15.479493834078312
+}

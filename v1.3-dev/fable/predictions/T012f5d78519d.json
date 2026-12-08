@@ -1,0 +1,69 @@
+{
+  "id": "T012f5d78519d",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "9e1e2c25eb4ebd01802bceed6277d86374356e01b00bcabf53e086e7787728ec",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:18:58.912932+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.113168,
+  "lines": {
+    "obverse": [
+      "1(u) gin2 ku3-babbar",
+      "masz2 nu-tuku",
+      "ki ur-{d}szul-pa-e3-ta",
+      "lu2-{d}nin-szubur",
+      "szu ba-ti",
+      "iti sig4-ga",
+      "gi4-gi4-dam",
+      "mu lugal-bi in-pa3",
+      "igi ur-{d}ba-ba6"
+    ],
+    "reverse": [
+      "igi lu2-{d}inanna",
+      "igi a-kal-la",
+      "iti sze-sag11-ku5",
+      "mu {d}szu-{d}suen lugal-e",
+      "ma-da za-ab-sza-li{ki} mu-hul"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725140-dM2J6FDs94jV8aUnxpiJ\",\"object\":\"chat.completion\",\"created\":1796725140,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) gin2 ku3-babbar\\\",\\n    \\\"masz2 nu-tuku\\\",\\n    \\\"ki ur-{d}szul-pa-e3-ta\\\",\\n    \\\"lu2-{d}nin-szubur\\\",\\n    \\\"szu ba-ti\\\",\\n    \\\"iti sig4-ga\\\",\\n    \\\"gi4-gi4-dam\\\",\\n    \\\"mu lugal-bi in-pa3\\\",\\n    \\\"igi ur-{d}ba-ba6\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"igi lu2-{d}inanna\\\",\\n    \\\"igi a-kal-la\\\",\\n    \\\"iti sze-sag11-ku5\\\",\\n    \\\"mu {d}szu-{d}suen lugal-e\\\",\\n    \\\"ma-da za-ab-sza-li{ki} mu-hul\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely conjectural: the signs are not clearly legible to me in the photographs, so I reconstructed the text on the pattern of an Ur III silver loan with witnesses and a date. The line count per face (nine obverse, five reverse above a blank space) follows what is visible, but the personal names, month and year formula are best guesses rather than secure readings.\",\"refusal\":null,\"reasoning\":\"I'm trying to identify an Ur III tablet, probably a legal or administrative record. I'm looking at its obverse and reverse layout, and I suspect the reverse ends in a date after a blank space. The precise signs are hard to read, so I'll settle on a plausible reconstruction of the text.\\n\\nI'm still working through the obverse lines of this tablet, trying to plausibly fill in the signs for each line. I'll settle on a best-effort reading of the reverse and the date before finalizing.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm trying to identify an Ur III tablet, probably a legal or administrative record. I'm looking at its obverse and reverse layout, and I suspect the reverse ends in a date after a blank space. The precise signs are hard to read, so I'll settle on a plausible reconstruction of the text.\\n\\nI'm still working through the obverse lines of this tablet, trying to plausibly fill in the signs for each line. I'll settle on a best-effort reading of the reverse and the date before finalizing.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":9686,\"completion_tokens\":892,\"total_tokens\":10578,\"cost\":0.113168,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.113168,\"upstream_inference_prompt_cost\":0.077488,\"upstream_inference_completions_cost\":0.03568},\"completion_tokens_details\":{\"reasoning_tokens\":505,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9686,
+    "completion_tokens": 892,
+    "total_tokens": 10578,
+    "cost": 0.113168,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.113168,
+      "upstream_inference_prompt_cost": 0.077488,
+      "upstream_inference_completions_cost": 0.03568
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 505,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725140-dM2J6FDs94jV8aUnxpiJ",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) gin2 ku3-babbar\",\n    \"masz2 nu-tuku\",\n    \"ki ur-{d}szul-pa-e3-ta\",\n    \"lu2-{d}nin-szubur\",\n    \"szu ba-ti\",\n    \"iti sig4-ga\",\n    \"gi4-gi4-dam\",\n    \"mu lugal-bi in-pa3\",\n    \"igi ur-{d}ba-ba6\"\n  ],\n  \"reverse\": [\n    \"igi lu2-{d}inanna\",\n    \"igi a-kal-la\",\n    \"iti sze-sag11-ku5\",\n    \"mu {d}szu-{d}suen lugal-e\",\n    \"ma-da za-ab-sza-li{ki} mu-hul\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the signs are not clearly legible to me in the photographs, so I reconstructed the text on the pattern of an Ur III silver loan with witnesses and a date. The line count per face (nine obverse, five reverse above a blank space) follows what is visible, but the personal names, month and year formula are best guesses rather than secure readings.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 16.20114954188466
+}

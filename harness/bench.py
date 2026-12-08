@@ -153,6 +153,12 @@ def evaluate(a):
     report=dict(track=a.track,split=a.split,scorer=SCORER_VERSION,tablets=len(rows),status=dict(state),metrics=metrics(counts),per_tablet=detail,
                 cost_usd_per_tablet=sum(cost)/len(rows) if len(cost)==len(rows) else None,
                 latency_s_per_tablet=sum(lat)/len(rows) if len(lat)==len(rows) else None,retrieval={})
+    if getattr(a,"wrong_tablet",False):
+        if a.track!="main":raise ValueError("same-genre control currently defined for the main track")
+        from wrong_tablet import wrong_tablet
+        prov=load(DATA/"provenance/main.json")
+        report["wrong_tablet"]=wrong_tablet({i:key[i]["lines"] for i in pred},pred,
+                                            {i:prov[i]["genre"] for i in pred},df)
     tasks=load(DATA/("keys" if private else "dev")/"retrieval.json")
     if {k:digest(v) for k,v in tasks.items()}!=load(DATA/"hashes"/("retrieval.json" if private else "dev-retrieval.json")):raise ValueError("retrieval key checksum mismatch")
     for name,task in tasks.items():
@@ -175,7 +181,7 @@ def main():
             g=s.add_mutually_exclusive_group(required=True);g.add_argument("--command");g.add_argument("--model")
             s.add_argument("--budget",type=Decimal);s.add_argument("--out",type=Path,required=True)
             s.add_argument("--timeout",type=int,default=160);s.add_argument("--tokens",type=int,default=2048)
-        else:s.add_argument("--pred",type=Path,required=True);s.add_argument("--out",type=Path)
+        else:s.add_argument("--pred",type=Path,required=True);s.add_argument("--out",type=Path);s.add_argument("--wrong-tablet",action="store_true",help="add same-catalogue-genre wrong-tablet control (main track; >=2 per genre)")
     a=p.parse_args()
     if a.limit is not None and a.limit<1:p.error("limit must be positive")
     if a.action=="run":infer(a)

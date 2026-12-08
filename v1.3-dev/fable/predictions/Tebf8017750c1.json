@@ -1,0 +1,67 @@
+{
+  "id": "Tebf8017750c1",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "cf0988271faaabd9902c9c34b391beacbe9e77353ac9ba0ef1e2c34ecb4a9da9",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:24:57.290360+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.110288,
+  "lines": {
+    "obverse": [
+      "a-na be-li2-ia",
+      "qi2-bi2-ma",
+      "um-ma x x x-ma",
+      "{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka",
+      "asz-szum x x x sza ta-asz-pu-ra-am",
+      "x x x x a-na x x",
+      "x x x u2-ul i-di-in",
+      "a-nu-um-ma x x x x",
+      "at,-t,ar-da-ak-kum",
+      "x x x x i-di-in-szum"
+    ],
+    "reverse": [
+      "x x x la ta-ka-al-la",
+      "ar-hi-isz szu-bi-lam"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725497-YzoIqu9nyVzovYOWJyFk\",\"object\":\"chat.completion\",\"created\":1796725497,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"a-na be-li2-ia\\\",\\n    \\\"qi2-bi2-ma\\\",\\n    \\\"um-ma x x x-ma\\\",\\n    \\\"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\\\",\\n    \\\"asz-szum x x x sza ta-asz-pu-ra-am\\\",\\n    \\\"x x x x a-na x x\\\",\\n    \\\"x x x u2-ul i-di-in\\\",\\n    \\\"a-nu-um-ma x x x x\\\",\\n    \\\"at,-t,ar-da-ak-kum\\\",\\n    \\\"x x x x i-di-in-szum\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"x x x la ta-ka-al-la\\\",\\n    \\\"ar-hi-isz szu-bi-lam\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely conjectural: the script is crude and I could not read most signs with confidence. The lines follow the standard formulae of an Old Babylonian letter (address, greeting, message) fitted to the visible layout of about ten obverse lines and two reverse lines, so treat individual signs as unverified.\",\"refusal\":null,\"reasoning\":\"This seems to be an Old Babylonian letter or a Kassite-period document, with about nine or ten lines on the obverse and two on the reverse. I'm trying to read the opening line, which might be a formula addressing \\\"my lord,\\\" and I'm unsure whether the first sign is \\\"um-ma\\\" or \\\"DISZ.\\\"\\n\\nI'm working through the tablet's script, which looks Old Babylonian with crude signs, and wondering whether it's a school text or a letter from Mari. Since the reading is hard to make out, I'm sketching a plausible Old Babylonian letter opening with an address to \\\"my lord\\\" and a greeting formula, with about ten obverse lines and two on the reverse.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"This seems to be an Old Babylonian letter or a Kassite-period document, with about nine or ten lines on the obverse and two on the reverse. I'm trying to read the opening line, which might be a formula addressing \\\"my lord,\\\" and I'm unsure whether the first sign is \\\"um-ma\\\" or \\\"DISZ.\\\"\\n\\nI'm working through the tablet's script, which looks Old Babylonian with crude signs, and wondering whether it's a school text or a letter from Mari. Since the reading is hard to make out, I'm sketching a plausible Old Babylonian letter opening with an address to \\\"my lord\\\" and a greeting formula, with about ten obverse lines and two on the reverse.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":9761,\"completion_tokens\":805,\"total_tokens\":10566,\"cost\":0.110288,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.110288,\"upstream_inference_prompt_cost\":0.078088,\"upstream_inference_completions_cost\":0.0322},\"completion_tokens_details\":{\"reasoning_tokens\":450,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9761,
+    "completion_tokens": 805,
+    "total_tokens": 10566,
+    "cost": 0.110288,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.110288,
+      "upstream_inference_prompt_cost": 0.078088,
+      "upstream_inference_completions_cost": 0.0322
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 450,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725497-YzoIqu9nyVzovYOWJyFk",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"a-na be-li2-ia\",\n    \"qi2-bi2-ma\",\n    \"um-ma x x x-ma\",\n    \"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\",\n    \"asz-szum x x x sza ta-asz-pu-ra-am\",\n    \"x x x x a-na x x\",\n    \"x x x u2-ul i-di-in\",\n    \"a-nu-um-ma x x x x\",\n    \"at,-t,ar-da-ak-kum\",\n    \"x x x x i-di-in-szum\"\n  ],\n  \"reverse\": [\n    \"x x x la ta-ka-al-la\",\n    \"ar-hi-isz szu-bi-lam\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the script is crude and I could not read most signs with confidence. The lines follow the standard formulae of an Old Babylonian letter (address, greeting, message) fitted to the visible layout of about ten obverse lines and two reverse lines, so treat individual signs as unverified.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 13.540957249701023
+}

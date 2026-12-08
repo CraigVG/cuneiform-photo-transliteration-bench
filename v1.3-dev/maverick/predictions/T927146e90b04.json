@@ -1,0 +1,61 @@
+{
+  "id": "T927146e90b04",
+  "system": "meta-llama/llama-4-maverick",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "c4a62a145166fd136d99a68470d016afb69616640333364951544497c02c0efe",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:32:39.944929+00:00",
+  "reserved_usd": 0.18554879999999999,
+  "counted_input_tokens": null,
+  "cost_usd": 0.00187346,
+  "lines": {
+    "obverse": [
+      "x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x",
+      "x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x",
+      "x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x",
+      "x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x",
+      "x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x"
+    ],
+    "reverse": [
+      "[]"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796725961-8yPnEbvpt4SKx0hOlcYB\",\"object\":\"chat.completion\",\"created\":1796725961,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x\\\",\\n    \\\"x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x\\\",\\n    \\\"x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x\\\",\\n    \\\"x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x\\\",\\n    \\\"x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"[]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4790,\"completion_tokens\":220,\"total_tokens\":5010,\"cost\":0.00187346,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":128,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00187346,\"upstream_inference_prompt_cost\":0.00165346,\"upstream_inference_completions_cost\":0.00022},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 4790,
+    "completion_tokens": 220,
+    "total_tokens": 5010,
+    "cost": 0.00187346,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00187346,
+      "upstream_inference_prompt_cost": 0.00165346,
+      "upstream_inference_completions_cost": 0.00022
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725961-8yPnEbvpt4SKx0hOlcYB",
+  "served_model": "meta-llama/llama-4-maverick",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"[]\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 7.2924047922715545
+}

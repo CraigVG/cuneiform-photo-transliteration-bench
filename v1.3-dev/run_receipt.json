@@ -1,0 +1,14 @@
+{
+  "openrouter_start_credit": 8.43240916,
+  "openrouter_final_credit": 3.0052056299999776,
+  "openrouter_metered": 5.427203529999999,
+  "openai_generation_estimate": 2.1674179999999996,
+  "openai_count_tokens": 783615,
+  "openai_count_if_billed_at_input_rate": 1.56723,
+  "openai_plus_count_upper": 3.7346479999999995,
+  "gemini_generation_estimate": 0,
+  "gemini_preflight": {
+    "gemini_key_http": 403,
+    "alternate_key_http": 400
+  }
+}

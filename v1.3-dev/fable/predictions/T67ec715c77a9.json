@@ -1,0 +1,63 @@
+{
+  "id": "T67ec715c77a9",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "204f18a162a7a9da35b3b4229dd498ac33d7884213be280f4b23bafb542caa05",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:23.569230+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.124008,
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "gi ku5-ra2",
+      "a-sza3 la2-mah",
+      "ugula ur-{d}en-lil2-la2",
+      "kiszib3 lugal-ku3-zu"
+    ],
+    "reverse": [
+      "iti nesag",
+      "mu hu-uh2-nu-ri{ki}",
+      "ba-hul"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725224-AcvZkDr4SVPJfDfsNM8f\",\"object\":\"chat.completion\",\"created\":1796725224,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 2(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"gi ku5-ra2\\\",\\n    \\\"a-sza3 la2-mah\\\",\\n    \\\"ugula ur-{d}en-lil2-la2\\\",\\n    \\\"kiszib3 lugal-ku3-zu\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"iti nesag\\\",\\n    \\\"mu hu-uh2-nu-ri{ki}\\\",\\n    \\\"ba-hul\\\"\\n  ]\\n}\\n```\\n\\nThis reading is largely conjectural: the surface is worn and I could make out only the general layout with confidence. The obverse appears to be a five-line Ur III work-day receipt (workers for one day, a task, a field, a foreman, a sealing party). The reverse has a month line at the top, a blank space, and a two-line year name ending in \\\"ba-hul\\\". The specific numerals, personal names, field name, month name and the place name in the year formula are best guesses based on the usual formula for this text type, not secure sign readings.\",\"refusal\":null,\"reasoning\":\"I'm looking at what seems to be a small Ur III tablet, likely from Umma or Drehem, and starting to try reading the obverse. I'm tentatively reading the first line as a numeric phrase with \\\"gurusz\\\" and \\\"u4,\\\" though several of the wedges are still unclear to me.\\n\\nI'm working through the reverse of the tablet now, where the month name and the \\\"ba-hul\\\" line are, and trying a few readings for the place name after \\\"mu.\\\" I'm also checking the obverse lines for the \\\"ugula\\\" and \\\"kiszib3\\\" entries, though most of those wedges are still unclear.\\n\\nI'm settling on the obverse reading now: the first line as \\\"1(u) 2(disz) gurusz u4 1(disz)-sze3,\\\" then \\\"gi ku5-ra2,\\\" \\\"a-sza3 la2-mah,\\\" and the \\\"ugula\\\" and \\\"kiszib3\\\" entries. For the reverse I'm going with \\\"iti nesag\\\" and \\\"mu hu-uh2-nu-ri{ki}\\\" with \\\"ba-hul\\\" below it.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at what seems to be a small Ur III tablet, likely from Umma or Drehem, and starting to try reading the obverse. I'm tentatively reading the first line as a numeric phrase with \\\"gurusz\\\" and \\\"u4,\\\" though several of the wedges are still unclear to me.\\n\\nI'm working through the reverse of the tablet now, where the month name and the \\\"ba-hul\\\" line are, and trying a few readings for the place name after \\\"mu.\\\" I'm also checking the obverse lines for the \\\"ugula\\\" and \\\"kiszib3\\\" entries, though most of those wedges are still unclear.\\n\\nI'm settling on the obverse reading now: the first line as \\\"1(u) 2(disz) gurusz u4 1(disz)-sze3,\\\" then \\\"gi ku5-ra2,\\\" \\\"a-sza3 la2-mah,\\\" and the \\\"ugula\\\" and \\\"kiszib3\\\" entries. For the reverse I'm going with \\\"iti nesag\\\" and \\\"mu hu-uh2-nu-ri{ki}\\\" with \\\"ba-hul\\\" below it.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":9746,\"completion_tokens\":1151,\"total_tokens\":10897,\"cost\":0.124008,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.124008,\"upstream_inference_prompt_cost\":0.077968,\"upstream_inference_completions_cost\":0.04604},\"completion_tokens_details\":{\"reasoning_tokens\":815,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9746,
+    "completion_tokens": 1151,
+    "total_tokens": 10897,
+    "cost": 0.124008,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.124008,
+      "upstream_inference_prompt_cost": 0.077968,
+      "upstream_inference_completions_cost": 0.04604
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 815,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725224-AcvZkDr4SVPJfDfsNM8f",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"gi ku5-ra2\",\n    \"a-sza3 la2-mah\",\n    \"ugula ur-{d}en-lil2-la2\",\n    \"kiszib3 lugal-ku3-zu\"\n  ],\n  \"reverse\": [\n    \"iti nesag\",\n    \"mu hu-uh2-nu-ri{ki}\",\n    \"ba-hul\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the surface is worn and I could make out only the general layout with confidence. The obverse appears to be a five-line Ur III work-day receipt (workers for one day, a task, a field, a foreman, a sealing party). The reverse has a month line at the top, a blank space, and a two-line year name ending in \"ba-hul\". The specific numerals, personal names, field name, month name and the place name in the year formula are best guesses based on the usual formula for this text type, not secure sign readings.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 16.80624366691336
+}

@@ -1,0 +1,62 @@
+{
+  "id": "T28d2898ae181",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "0656387802fbcd133f174516ca80fbceffa155015cd4652f593d956c480e9823",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:19:34.042477+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.112672,
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "kun-zi-da i7 x x",
+      "gub-ba",
+      "ugula lugal-x-x",
+      "kiszib3 a-kal-la"
+    ],
+    "reverse": [
+      "iti x [...]",
+      "mu x x x [...]"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725174-jmp1eR06AxcQSe3YI5Rv\",\"object\":\"chat.completion\",\"created\":1796725174,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"This reading is tentative: the surface is worn and most signs are not securely legible from the photographs, so the lines below are a best guess based on the visible traces and the usual layout of a small sealed Ur III work-assignment tablet. The reverse is largely covered by a seal impression, with traces of one line above and one below.\\n\\n```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 2(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"kun-zi-da i7 x x\\\",\\n    \\\"gub-ba\\\",\\n    \\\"ugula lugal-x-x\\\",\\n    \\\"kiszib3 a-kal-la\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"iti x [...]\\\",\\n    \\\"mu x x x [...]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":\"I'm guessing this is a small Ur III tablet, maybe a messenger note or receipt, with a seal impression on the reverse. I'm trying to make out the first obverse line, with signs like \\\"gur\\\" and \\\"e2\\\" on the right, though it's hard to read.\\n\\nI'm working through possible readings of the obverse lines, weighing typical Umma worker-text formulas like \\\"gurusz u4 ... -sze3\\\" and \\\"ugula ... kiszib3\\\" against the hard-to-read signs. I'm settling on a tentative reading for the first few lines and guessing generic content for the rest, with the reverse likely carrying a seal and a \\\"mu\\\" formula at the bottom.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm guessing this is a small Ur III tablet, maybe a messenger note or receipt, with a seal impression on the reverse. I'm trying to make out the first obverse line, with signs like \\\"gur\\\" and \\\"e2\\\" on the right, though it's hard to read.\\n\\nI'm working through possible readings of the obverse lines, weighing typical Umma worker-text formulas like \\\"gurusz u4 ... -sze3\\\" and \\\"ugula ... kiszib3\\\" against the hard-to-read signs. I'm settling on a tentative reading for the first few lines and guessing generic content for the rest, with the reverse likely carrying a seal and a \\\"mu\\\" formula at the bottom.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"CAQSxQ8KEAgUGAI4AUIIdGhpbmtpbmcSDJyAoWy/MKEu+UngqRoMuKukQAkv08zGbIqRIjDexfhdbsrPfyEQFQHYjTtmpUyvczE0jY+894f/3W5l6oEgF2VJ0mkTM3eJpR7q10sq4g5wm3XIJ3IzKucpuWkDzB+10kXKaProbONwW0LA6lmwBFFyRizdbI5Mc+RGNtUCHmabws+M935+sGiiax3JxT157jrDAuhfxVlOwvmWSLLyWKnt2utjdc357QUQKZlEbS1d3mH+Cm231hbmHoiGSHJrF//SUeolGEtMYvqramOtlRFGxNxFZiCPu6xPLGGPZmicctsX+PZmwAtaBFcXTeMTffn2jzhVzy9mH3t1MTXyxKYJ3KuEHcTVGhl28RQ0lifRrEKyQgcqAtNJP40nYlwuqDtL4iL5nedaZGKHfjnRzKxTXAuMoxeSYmUhbArL5YkSl362q7EE0OaXziQL87hAlvIzjGOTsN+KjyhIOkPXvMJ/5XalH/SgHgcuoSCCZjZt/IcsVDRbl11X+QVc5XpTG8IIdpdXnU+vB21dS1OFse3qK0ja9DARBQL5uBBaF2gCYsBlzFaJvfkuadEIEjS0goMbY+1HPFyeCt8LsIlGwpvE3VrrW89FvASE9kpY3bPAem7dSB+zYLEMFoC9VQP9ZoOX4QiXYgzLXuat3yi7gwsI6vyKAC1VhHDVYbIrESGdIIOGo6lkJsUtYHa6TF8gnddyG/4jT8xFttsnrvrZXL6WcDXoN8iq4PZ5AY2bBZcNt0Hw4iFVCGV6vdFXdqSy3V/FAbmeORXh16xX1SFhVTR5tJ2sYeYq09hu77AvO5FWLGwtFHa8R1v4CJFrWrN7gMEVUQlZqBy8awuJoV3qeIqZhdI+ZBUpfmIDmv87VAXALJbWlSusCGLblcc0WLBQrdVJMds7fVRg2mWp2kRfLtu73bht8PVPJYGF2cF/eJcWI7vLae3lFONOckDl/ftUFBRXJRCKK6/MtDmko4qimdgc6TIoBAjc4jNK/UBLycPJtYKbjSzWweawRODw8vLaph0P+1MJY+z8F4CA3P8oF2tZoqEtsC15Dmgm+IvaOT5kRDhixmQql0JLhWSSnVqUWFA6Un9d/ZMwmNv/GcreGSYoVMH+G7z7mXhJqADTxWbUadQsSX0M4HefKgOwnpX433OqJ4BTUdUKb3BpLCXAQTdhHU8QBvsbiymbuESok4aPu1UtZMVSLPkr2BDC82qmd9GrKUKLWSa0wAayGiFTe44EGpW6igbpNS5cVn6eZqC9EHNtSX6k2t0R6JWNxSMmuNxgvZxwMBcnmrtTtsIZs5VQcoOY1tATSPANVoTOSOs8UM4DTWnYsWqjiYMwlCXuA6YScN+Z0sYLx71qBqU7xVAlTLPhHUhLaHbJVJh7t1QZrOjXGflfOMDE9wrNrR2Qj+Z/LO/8ICqKvk98HliF6a0T5GNzrx6Uph4efyEZty5tBee52F6OsciVrAazwbzlaCFyKP6O4OQzYNoXDtnSbv9oONaFs0Y1COsAOmYEkl62An+m3GbfgSFyllmJshZWg7D7hWVhgRj4FCLycDWPE1gSDoJkFWSVzrKa2eOnjobn3PJS9m5hqpaoz+lGcnaljeFfXCRMSUZesJ2qTp8J8Ku4MVMbfb11aux81xLnlxv+xva3Ghu637yUhhQUXBb7fEKunvaZLVGFUBm4lx6BRMeadv5fjvOk9clTGZQ7Da5aoncAS1dHwdL0Isrq2kYIjZnsZC2YNxuWJlFzzS8w0Sdr/QOqR6+R5TPi1OttfyetvIbO/+2HZaQobE3+2X3TjaqOnIdEZ9cS4WUUBCYJqiTJIPcaP1Iv7Uepg0lYF7CLHdcx+6BDUzAhJ2x53UtLF8yecBf/touAGLLUECuwDC46zZubUbHAznkoZWQWnBVbAyaYBnT5ONeoXkIxO5fs3kbgYB2tKGbYMCn2ruM6VqOhDez/K3izn6xP3uA7RjS4i20/vvqKCNbyvr2kvV+iHoXFzP8dd31g3hjCfNCyLSLyl4U7KSxLN5BaK4uZAhpYcj+C3sgHnHVWQF2hMlOW2SlQCqgiR0KUCB9f1Fkwpo/sSJDqEvZ1KWk3PraVTb5ZNn5Tcr2gbVBk6xzvCrrJVCOtkI11/zvAWhd9EcLmHz4o/cy5ivYvThFEl4jvQqeQv5D4gsIKqYWOz+SszgyJXyXMQg1dtCHkFXgTGQE5JqcJpt5f5DAEpJljdpPbVnL0VBsNcBk0+0JGjfpI/EQCTB2eJF3J3BSyQHemcM/lD7aC47NkLHCv44Zx4lksCBOnO4acJb0g+eM2BB8PYyW1gHxoR8K73eFOqkc2mRTjn3JXviXjmvFlUPyMaJbFayj8j6xrkZgXiQWEq3S0SLXeHB8bhPCLi4BWP6CCQy44xJzaBFKSW04DefxsHjyE8Z1vyAsOmCGs0FTAWVAIUiSuUH7aQ2dabKfDK6qxzDzBptKklNgRj0oIrddpUgMsUCwqwDRXEtI3fY7uKhoioL39723gpkzZd0I+Ag4ZLMoxWW61JUPZP0zrgBV3mH4tF5kQuvtvoo55f4Gy/AlrVMzQO+Q3NGHoMVpP72h2PstKEIWtqbAHuXT14V5XOZkDrjNw1nzj9K8szxjAKs09REtrsBQYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":9664,\"completion_tokens\":884,\"total_tokens\":10548,\"cost\":0.112672,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.112672,\"upstream_inference_prompt_cost\":0.077312,\"upstream_inference_completions_cost\":0.03536},\"completion_tokens_details\":{\"reasoning_tokens\":643,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9664,
+    "completion_tokens": 884,
+    "total_tokens": 10548,
+    "cost": 0.112672,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.112672,
+      "upstream_inference_prompt_cost": 0.077312,
+      "upstream_inference_completions_cost": 0.03536
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 643,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725174-jmp1eR06AxcQSe3YI5Rv",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "This reading is tentative: the surface is worn and most signs are not securely legible from the photographs, so the lines below are a best guess based on the visible traces and the usual layout of a small sealed Ur III work-assignment tablet. The reverse is largely covered by a seal impression, with traces of one line above and one below.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"kun-zi-da i7 x x\",\n    \"gub-ba\",\n    \"ugula lugal-x-x\",\n    \"kiszib3 a-kal-la\"\n  ],\n  \"reverse\": [\n    \"iti x [...]\",\n    \"mu x x x [...]\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 16.24500162480399
+}

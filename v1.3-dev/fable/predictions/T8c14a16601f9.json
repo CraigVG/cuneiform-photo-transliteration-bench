@@ -1,0 +1,82 @@
+{
+  "id": "T8c14a16601f9",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "837d940aecc912b765cc33942a330d3fee21fd29882e3a6b906c994f4622c4df",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:21:06.947556+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.12988,
+  "lines": {
+    "obverse": [
+      "1(disz) sar e2 du3-a",
+      "da e2 {d}suen-x-x",
+      "u3 da e2 x-x-x",
+      "sag-bi 1(disz)-kam sila",
+      "sag-bi 2(disz)-kam e2 x-x-x",
+      "e2 x-x-x",
+      "ki x-x-x",
+      "lugal e2-ke4",
+      "{disz}x-x-x dumu x-x-x",
+      "in-szi-in-sa10",
+      "sa10 til-la-bi-sze3",
+      "x gin2 ku3-babbar",
+      "in-na-an-la2",
+      "u4 kur2-sze3 lu2 lu2-ra"
+    ],
+    "reverse": [
+      "inim nu-um-ga2-ga2-a",
+      "mu {d}utu {d}marduk u3 x-x-x",
+      "in-pa3-de3-esz",
+      "igi x-x-x dumu x-x-x",
+      "igi x-x-x dumu x-x-x",
+      "igi x-x-x dumu x-x-x",
+      "igi x-x-x dumu x-x-x",
+      "igi x-x-x dumu x-x-x",
+      "igi x-x-x dumu x-x-x",
+      "igi x-x-x dub-sar",
+      "iti x u4 x-kam",
+      "mu x-x-x lugal-e",
+      "[...]"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725267-c6s7ZdmaenmRZdOZzP3O\",\"object\":\"chat.completion\",\"created\":1796725267,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"I could not read this tablet sign by sign with confidence from the photographs. The transcription below is a best-guess reconstruction, assuming the text follows the standard formulary of an Old Babylonian house sale; personal names and most numerals are left as x or [...].\\n\\n```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) sar e2 du3-a\\\",\\n    \\\"da e2 {d}suen-x-x\\\",\\n    \\\"u3 da e2 x-x-x\\\",\\n    \\\"sag-bi 1(disz)-kam sila\\\",\\n    \\\"sag-bi 2(disz)-kam e2 x-x-x\\\",\\n    \\\"e2 x-x-x\\\",\\n    \\\"ki x-x-x\\\",\\n    \\\"lugal e2-ke4\\\",\\n    \\\"{disz}x-x-x dumu x-x-x\\\",\\n    \\\"in-szi-in-sa10\\\",\\n    \\\"sa10 til-la-bi-sze3\\\",\\n    \\\"x gin2 ku3-babbar\\\",\\n    \\\"in-na-an-la2\\\",\\n    \\\"u4 kur2-sze3 lu2 lu2-ra\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"inim nu-um-ga2-ga2-a\\\",\\n    \\\"mu {d}utu {d}marduk u3 x-x-x\\\",\\n    \\\"in-pa3-de3-esz\\\",\\n    \\\"igi x-x-x dumu x-x-x\\\",\\n    \\\"igi x-x-x dumu x-x-x\\\",\\n    \\\"igi x-x-x dumu x-x-x\\\",\\n    \\\"igi x-x-x dumu x-x-x\\\",\\n    \\\"igi x-x-x dumu x-x-x\\\",\\n    \\\"igi x-x-x dumu x-x-x\\\",\\n    \\\"igi x-x-x dub-sar\\\",\\n    \\\"iti x u4 x-kam\\\",\\n    \\\"mu x-x-x lugal-e\\\",\\n    \\\"[...]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":\"I'm looking at what seems to be an Old Babylonian contract tablet, possibly a loan or a house sale. The reading is difficult, but I'll try to produce a plausible transliteration. The obverse appears to have about 13 or 14 lines, and I'm starting with the first line, which may open with numerical signs before a house-related phrase.\\n\\nI'm drafting a plausible Old Babylonian transliteration, working through the remaining obverse lines with the usual house-sale and loan formulas, then moving on to the reverse with its witnesses and date.\\n\\nI'm drafting a transliteration of the remaining lines, filling the gaps with placeholder x's where the reading is uncertain, and I'll use ATF conventions like \\\"sz\\\" for š.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at what seems to be an Old Babylonian contract tablet, possibly a loan or a house sale. The reading is difficult, but I'll try to produce a plausible transliteration. The obverse appears to have about 13 or 14 lines, and I'm starting with the first line, which may open with numerical signs before a house-related phrase.\\n\\nI'm drafting a plausible Old Babylonian transliteration, working through the remaining obverse lines with the usual house-sale and loan formulas, then moving on to the reverse with its witnesses and date.\\n\\nI'm drafting a transliteration of the remaining lines, filling the gaps with placeholder x's where the reading is uncertain, and I'll use ATF conventions like \\\"sz\\\" for š.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":9730,\"completion_tokens\":1301,\"total_tokens\":11031,\"cost\":0.12988,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.12988,\"upstream_inference_prompt_cost\":0.07784,\"upstream_inference_completions_cost\":0.05204},\"completion_tokens_details\":{\"reasoning_tokens\":718,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9730,
+    "completion_tokens": 1301,
+    "total_tokens": 11031,
+    "cost": 0.12988,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.12988,
+      "upstream_inference_prompt_cost": 0.07784,
+      "upstream_inference_completions_cost": 0.05204
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 718,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725267-c6s7ZdmaenmRZdOZzP3O",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "I could not read this tablet sign by sign with confidence from the photographs. The transcription below is a best-guess reconstruction, assuming the text follows the standard formulary of an Old Babylonian house sale; personal names and most numerals are left as x or [...].\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) sar e2 du3-a\",\n    \"da e2 {d}suen-x-x\",\n    \"u3 da e2 x-x-x\",\n    \"sag-bi 1(disz)-kam sila\",\n    \"sag-bi 2(disz)-kam e2 x-x-x\",\n    \"e2 x-x-x\",\n    \"ki x-x-x\",\n    \"lugal e2-ke4\",\n    \"{disz}x-x-x dumu x-x-x\",\n    \"in-szi-in-sa10\",\n    \"sa10 til-la-bi-sze3\",\n    \"x gin2 ku3-babbar\",\n    \"in-na-an-la2\",\n    \"u4 kur2-sze3 lu2 lu2-ra\"\n  ],\n  \"reverse\": [\n    \"inim nu-um-ga2-ga2-a\",\n    \"mu {d}utu {d}marduk u3 x-x-x\",\n    \"in-pa3-de3-esz\",\n    \"igi x-x-x dumu x-x-x\",\n    \"igi x-x-x dumu x-x-x\",\n    \"igi x-x-x dumu x-x-x\",\n    \"igi x-x-x dumu x-x-x\",\n    \"igi x-x-x dumu x-x-x\",\n    \"igi x-x-x dumu x-x-x\",\n    \"igi x-x-x dub-sar\",\n    \"iti x u4 x-kam\",\n    \"mu x-x-x lugal-e\",\n    \"[...]\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 18.258029041811824
+}

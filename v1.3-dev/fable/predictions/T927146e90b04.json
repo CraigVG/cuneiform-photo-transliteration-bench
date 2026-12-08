@@ -1,0 +1,63 @@
+{
+  "id": "T927146e90b04",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "c4a62a145166fd136d99a68470d016afb69616640333364951544497c02c0efe",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:23:17.824849+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.119104,
+  "lines": {
+    "obverse": [
+      "{d}suen-ka3-szi-id",
+      "nita kal-ga",
+      "lugal unu{ki}-ga",
+      "lugal am-na-nu-um",
+      "u2-a",
+      "e2-an-na",
+      "e2-gal",
+      "nam-lugal-la-ka-ni",
+      "mu-du3"
+    ],
+    "reverse": []
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725398-qDj86mMiYkekxCPwRsub\",\"object\":\"chat.completion\",\"created\":1796725398,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Google\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"{d}suen-ka3-szi-id\\\",\\n    \\\"nita kal-ga\\\",\\n    \\\"lugal unu{ki}-ga\\\",\\n    \\\"lugal am-na-nu-um\\\",\\n    \\\"u2-a\\\",\\n    \\\"e2-an-na\\\",\\n    \\\"e2-gal\\\",\\n    \\\"nam-lugal-la-ka-ni\\\",\\n    \\\"mu-du3\\\"\\n  ],\\n  \\\"reverse\\\": []\\n}\\n```\\n\\nThis reading is tentative. The obverse shows about nine lines, but the signs are hard to make out individually. I matched the line count and layout to the standard nine-line palace inscription of Sin-kashid of Uruk rather than reading each sign securely. The reverse appears uninscribed.\",\"refusal\":null,\"reasoning\":\"I'm guessing this is a stone foundation tablet with a royal inscription, with about nine lines on the obverse and a blank reverse. I'm considering which ruler it could be, such as Ur-Namma, Shulgi, Amar-Suen, or Sin-kashid, based on the name that seems to be coming up.\\n\\nI'm checking a few candidate Old Babylonian inscriptions against the line layout, since the signs look like that period. The Sin-kashid variants I'm weighing differ by a line or so, and the image seems to show about nine lines with the slanting spacing, which doesn't yet settle which version this is.\\n\\nI'm settling on the nine-line Sin-kashid version, with the last line being the short \\\"mu-du3\\\" that seems to sit at the bottom left, so I'll go with that reading.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm guessing this is a stone foundation tablet with a royal inscription, with about nine lines on the obverse and a blank reverse. I'm considering which ruler it could be, such as Ur-Namma, Shulgi, Amar-Suen, or Sin-kashid, based on the name that seems to be coming up.\\n\\nI'm checking a few candidate Old Babylonian inscriptions against the line layout, since the signs look like that period. The Sin-kashid variants I'm weighing differ by a line or so, and the image seems to show about nine lines with the slanting spacing, which doesn't yet settle which version this is.\\n\\nI'm settling on the nine-line Sin-kashid version, with the last line being the short \\\"mu-du3\\\" that seems to sit at the bottom left, so I'll go with that reading.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ\"}]}}],\"usage\":{\"prompt_tokens\":9688,\"completion_tokens\":1040,\"total_tokens\":10728,\"cost\":0.119104,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.119104,\"upstream_inference_prompt_cost\":0.077504,\"upstream_inference_completions_cost\":0.0416},\"completion_tokens_details\":{\"reasoning_tokens\":804,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9688,
+    "completion_tokens": 1040,
+    "total_tokens": 10728,
+    "cost": 0.119104,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.119104,
+      "upstream_inference_prompt_cost": 0.077504,
+      "upstream_inference_completions_cost": 0.0416
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 804,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725398-qDj86mMiYkekxCPwRsub",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"{d}suen-ka3-szi-id\",\n    \"nita kal-ga\",\n    \"lugal unu{ki}-ga\",\n    \"lugal am-na-nu-um\",\n    \"u2-a\",\n    \"e2-an-na\",\n    \"e2-gal\",\n    \"nam-lugal-la-ka-ni\",\n    \"mu-du3\"\n  ],\n  \"reverse\": []\n}\n```\n\nThis reading is tentative. The obverse shows about nine lines, but the signs are hard to make out individually. I matched the line count and layout to the standard nine-line palace inscription of Sin-kashid of Uruk rather than reading each sign securely. The reverse appears uninscribed.",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 14.024582166224718
+}

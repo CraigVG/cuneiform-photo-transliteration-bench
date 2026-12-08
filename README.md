@@ -95,6 +95,31 @@ The low scores are real: the photographs show the right tablets and the scorer g
 - **Scorer limits kept by design.** Lines are aligned one-to-one within a face, so a correct reading that breaks lines differently loses about half its credit: merging line pairs scores 45% and splitting each line scores 54%. A reading assigned to the wrong face scores near zero (6.7% with the faces swapped). Numeral units and sign-value choices count as the edition gives them. The BDTNS edition of 12 SAT 2 test tablets scores 67% against the CDLI gold (split at the CDLI face boundary, seal lines removed).
 - **Data issues in a 25-tablet photo sample.** All 25 photographs show the catalogued tablet. YBC 4530 (YOS 2, 91) has lost its inscribed surface since publication, so its 14 gold lines cannot be read from the photograph. The CDLI edition of SAT 2, 0550 puts its reverse lines under the obverse. MLC 315 (YOS 13, 116) probably has the edition's obverse on the lower face of the plate. In addition, 36 test tablets supply the same plate twice. The gold is unchanged until a specialist reviews these items.
 
+<!-- V13_DEV:START -->
+### v1.3-dev: native-resolution face crops (experimental)
+
+**Development only — not a held-out ranking.** Same 45 tablets and scorer 1.3, with native-pixel obverse and reverse crops from the licensed source plate, no repeated plate, and explicitly ordered faces. No test images, predictions, labels, or scores changed.
+
+The **reading gap** is signed percentage points of own-tablet aligned sign accuracy minus wrong-tablet accuracy. For each gold tablet we score every other reading of the same catalogue genre, average matched/column counts, and micro-average across target tablets. CIs use 5,000 stratified paired bootstrap draws over target tablets, conditional on the fixed wrong-reading pool. Unlike the v1.2 audit's tier shuffles, this uses exact catalogue genre. Partial cohorts are shown only on their paired subset and are not ranked.
+
+| Model (v1.3 route) | Paired n | v1.2 own | v1.2 wrong | v1.2 gap (95% CI) | v1.3 own | v1.3 wrong | v1.3 gap (95% CI) | Δ own (95% CI) | Δ gap (95% CI) | USD |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| anthropic/claude-fable-5.2 (OpenRouter) | 45/45 | 4.71% | 3.57% | +1.15 [-0.41, +2.85] | 5.90% | 4.29% | +1.61 [-0.12, +3.57] | +1.18 [-0.95, +3.43] | +0.46 [-1.81, +2.80] | $5.300 |
+| gpt-6.2-sol (OpenAI) | 45/45 | 2.15% | 1.08% | +1.07 [+0.22, +2.02] | 2.09% | 0.99% | +1.11 [+0.30, +2.04] | -0.05 [-0.77, +0.66] | +0.04 [-0.70, +0.78] | $2.167 |
+| meta-llama/llama-4-maverick (OpenRouter) | 45/45 | 0.89% | 0.96% | -0.07 [-0.41, +0.32] | 0.35% | 0.39% | -0.04 [-0.30, +0.30] | -0.55 [-0.90, -0.23] | +0.03 [-0.38, +0.41] | $0.127 |
+| gemini-4-carbon (Gemini) | 0/45 | 0.44% | 0.33% | +0.11 [-0.59, +0.87] | — | — | — | — | — | $0.00 |
+
+No completed model shows a clearly positive reading-gap change in this development comparison.
+
+Parse coverage (v1.2 → v1.3): anthropic/claude-fable-5.2: 44/45 → 42/45 parsed; 3 v1.3 length stops; gpt-6.2-sol: 43/45 → 45/45 parsed; 0 v1.3 length stops; meta-llama/llama-4-maverick: 40/45 → 23/45 parsed; 22 v1.3 length stops.
+
+Existing v1.2 no-reading genre-template control: own **8.19%**, wrong **17.54%** (not a comparable reading gap: a wrong target can be the exact gold template copied into another tablet's prediction).
+
+The direct Gemini API denied access (403 for the configured Gemini key; 400 for the alternate Google key), so no v1.3 Gemini score is reported. GPT-6.2 Sol used direct OpenAI, original image detail and 4,096 total output tokens instead of OpenRouter's 2,048-token limit; this is a protocol comparison, not an isolated resolution effect. Claude's provider may internally downscale native-pixel crops to its vision limits. OpenRouter charges are returned billing receipts; OpenAI charges are conservative standard-price estimates from returned usage.
+
+[Exact image manifest](data/v1.3-dev/inputs.json) · [Score receipts and intervals](v1.3-dev/scores.json) · [CSV](v1.3-dev/leaderboard.csv) · [Reproduce](v1.3-dev/REPRODUCE.md)
+<!-- V13_DEV:END -->
+
 ## Data and task
 
 | Main-track genre | Dev | Test | Total |

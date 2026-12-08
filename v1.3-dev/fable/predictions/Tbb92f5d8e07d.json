@@ -1,0 +1,76 @@
+{
+  "id": "Tbb92f5d8e07d",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "bcabcc938373604bd0c187f9f4637dba905d396695e27f96f6c5f081876632a2",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:23:52.965263+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.118448,
+  "lines": {
+    "obverse": [
+      "a-na a-wi-il-{d}iszkur",
+      "qi2-bi2-ma",
+      "um-ma {d}suen-i-din-nam-ma",
+      "{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka",
+      "asz-szum sze-e sza ta-asz-pu-ra-am",
+      "a-na a-hi-ia asz-ta-pa-ar",
+      "u2-ul i-di-na-am",
+      "um-ma szu-u2-ma",
+      "sze-um u2-ul i-ba-asz-szi",
+      "i-na-an-na t,up-pi2 usz-ta-bi-la-ak-kum",
+      "a-na s,e-ri-ia",
+      "al-ka-am-ma",
+      "it-ti-ia na-an-me-er",
+      "u3 ku3-babbar sza i-na qa2-ti-ka",
+      "i-ba-asz-szu-u2",
+      "szu-bi-lam",
+      "la tu-usz-ta-a",
+      "a-na sza asz-pu-ra-ak-kum"
+    ],
+    "reverse": [
+      "la te-gi",
+      "ar-hi-isz szu-up-ra-am",
+      "ap-pu-tum"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725433-f5wXN0sXrIdaF3ljqbal\",\"object\":\"chat.completion\",\"created\":1796725433,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Anthropic\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"I could not read this tablet sign by sign from the photographs, so the lines below are a plausible reconstruction, not a verified transcription. It appears to be an Old Babylonian letter with roughly 18 lines on the obverse and 3 on the reverse above a blank space. The opening address and greeting formula are assumed from the genre, and the body lines are largely conjectural.\\n\\n```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"a-na a-wi-il-{d}iszkur\\\",\\n    \\\"qi2-bi2-ma\\\",\\n    \\\"um-ma {d}suen-i-din-nam-ma\\\",\\n    \\\"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\\\",\\n    \\\"asz-szum sze-e sza ta-asz-pu-ra-am\\\",\\n    \\\"a-na a-hi-ia asz-ta-pa-ar\\\",\\n    \\\"u2-ul i-di-na-am\\\",\\n    \\\"um-ma szu-u2-ma\\\",\\n    \\\"sze-um u2-ul i-ba-asz-szi\\\",\\n    \\\"i-na-an-na t,up-pi2 usz-ta-bi-la-ak-kum\\\",\\n    \\\"a-na s,e-ri-ia\\\",\\n    \\\"al-ka-am-ma\\\",\\n    \\\"it-ti-ia na-an-me-er\\\",\\n    \\\"u3 ku3-babbar sza i-na qa2-ti-ka\\\",\\n    \\\"i-ba-asz-szu-u2\\\",\\n    \\\"szu-bi-lam\\\",\\n    \\\"la tu-usz-ta-a\\\",\\n    \\\"a-na sza asz-pu-ra-ak-kum\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"la te-gi\\\",\\n    \\\"ar-hi-isz szu-up-ra-am\\\",\\n    \\\"ap-pu-tum\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":\"I'm trying to work out what kind of Old Babylonian tablet this is, probably a letter or a contract, with about fourteen lines on the obverse and three on the reverse. I'm going to attempt a plausible reading of the opening line, which looks like it begins with \\\"a-na\\\" and may be a standard letter formula.\\n\\nI'm counting the obverse lines by their vertical positions, which comes to about eighteen rather than fourteen. The reverse has three lines. I'll draft a plausible greeting-formula letter, starting with \\\"a-na PN\\\" and following it with the usual address and blessing.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm trying to work out what kind of Old Babylonian tablet this is, probably a letter or a contract, with about fourteen lines on the obverse and three on the reverse. I'm going to attempt a plausible reading of the opening line, which looks like it begins with \\\"a-na\\\" and may be a standard letter formula.\\n\\nI'm counting the obverse lines by their vertical positions, which comes to about eighteen rather than fourteen. The reverse has three lines. I'll draft a plausible greeting-formula letter, starting with \\\"a-na PN\\\" and following it with the usual address and blessing.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0\"}]}}],\"usage\":{\"prompt_tokens\":9686,\"completion_tokens\":1024,\"total_tokens\":10710,\"cost\":0.118448,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.118448,\"upstream_inference_prompt_cost\":0.077488,\"upstream_inference_completions_cost\":0.04096},\"completion_tokens_details\":{\"reasoning_tokens\":451,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9686,
+    "completion_tokens": 1024,
+    "total_tokens": 10710,
+    "cost": 0.118448,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.118448,
+      "upstream_inference_prompt_cost": 0.077488,
+      "upstream_inference_completions_cost": 0.04096
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 451,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725433-f5wXN0sXrIdaF3ljqbal",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "I could not read this tablet sign by sign from the photographs, so the lines below are a plausible reconstruction, not a verified transcription. It appears to be an Old Babylonian letter with roughly 18 lines on the obverse and 3 on the reverse above a blank space. The opening address and greeting formula are assumed from the genre, and the body lines are largely conjectural.\n\n```json\n{\n  \"obverse\": [\n    \"a-na a-wi-il-{d}iszkur\",\n    \"qi2-bi2-ma\",\n    \"um-ma {d}suen-i-din-nam-ma\",\n    \"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\",\n    \"asz-szum sze-e sza ta-asz-pu-ra-am\",\n    \"a-na a-hi-ia asz-ta-pa-ar\",\n    \"u2-ul i-di-na-am\",\n    \"um-ma szu-u2-ma\",\n    \"sze-um u2-ul i-ba-asz-szi\",\n    \"i-na-an-na t,up-pi2 usz-ta-bi-la-ak-kum\",\n    \"a-na s,e-ri-ia\",\n    \"al-ka-am-ma\",\n    \"it-ti-ia na-an-me-er\",\n    \"u3 ku3-babbar sza i-na qa2-ti-ka\",\n    \"i-ba-asz-szu-u2\",\n    \"szu-bi-lam\",\n    \"la tu-usz-ta-a\",\n    \"a-na sza asz-pu-ra-ak-kum\"\n  ],\n  \"reverse\": [\n    \"la te-gi\",\n    \"ar-hi-isz szu-up-ra-am\",\n    \"ap-pu-tum\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 16.680552958976477
+}

@@ -1,0 +1,85 @@
+{
+  "id": "T45691de5df97",
+  "system": "anthropic/claude-fable-5.2",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "abd78e574787b6d2b8567bf67588796d358f56a5576ec4dd1754ced9f4a8ec19",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:20:08.039563+00:00",
+  "reserved_usd": 0.166656,
+  "counted_input_tokens": null,
+  "cost_usd": 0.114248,
+  "lines": {
+    "obverse": [
+      "a-na a-wi-il-{d}[...]",
+      "qi2-bi2-ma",
+      "um-ma {d}suen-i-din-nam-ma",
+      "{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka",
+      "asz-szum a-sza3-im sza x [...]",
+      "sza ta-asz-pu-ra-am x [...]",
+      "a-na x x x il-li-kam-ma",
+      "ki-a-am iq-bi-a-am um-ma szu-ma",
+      "a-sza3-am x x x [...]",
+      "x x x a-na x [...]",
+      "[...] x x i-na-ad-di-in",
+      "[...] x sza x x x",
+      "[...] x-am i-na x x",
+      "x x x x a-na x x x",
+      "x x x u2-ul i-di-in",
+      "x x x x x x x"
+    ],
+    "reverse": [
+      "[...] x x x x",
+      "x x x x x x [...]",
+      "x x x a-na x x x",
+      "[...] x x x x [...]",
+      "[...] x x x [...]",
+      "x x x [...]",
+      "x x x x [...]",
+      "a-na x x x [...]",
+      "x x x x x [...]",
+      "sza x x x x [...]",
+      "x x x x x x x",
+      "x x x a-na x x",
+      "x x x x x li-x",
+      "x x x x x x"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725208-UT7kPCEGuvgsHXVRxmT0\",\"object\":\"chat.completion\",\"created\":1796725208,\"model\":\"anthropic/claude-fable-5.2\",\"provider\":\"Azure\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"end_turn\",\"message\":{\"role\":\"assistant\",\"content\":\"I could not read this tablet with confidence from the photographs: the transliteration below is a tentative reconstruction, not a verified reading. The script looks Old Babylonian and the layout suggests a letter, so the opening lines follow the usual letter formula; much of the rest is marked as unreadable or lost.\\n\\n```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"a-na a-wi-il-{d}[...]\\\",\\n    \\\"qi2-bi2-ma\\\",\\n    \\\"um-ma {d}suen-i-din-nam-ma\\\",\\n    \\\"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\\\",\\n    \\\"asz-szum a-sza3-im sza x [...]\\\",\\n    \\\"sza ta-asz-pu-ra-am x [...]\\\",\\n    \\\"a-na x x x il-li-kam-ma\\\",\\n    \\\"ki-a-am iq-bi-a-am um-ma szu-ma\\\",\\n    \\\"a-sza3-am x x x [...]\\\",\\n    \\\"x x x a-na x [...]\\\",\\n    \\\"[...] x x i-na-ad-di-in\\\",\\n    \\\"[...] x sza x x x\\\",\\n    \\\"[...] x-am i-na x x\\\",\\n    \\\"x x x x a-na x x x\\\",\\n    \\\"x x x u2-ul i-di-in\\\",\\n    \\\"x x x x x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"[...] x x x x\\\",\\n    \\\"x x x x x x [...]\\\",\\n    \\\"x x x a-na x x x\\\",\\n    \\\"[...] x x x x [...]\\\",\\n    \\\"[...] x x x [...]\\\",\\n    \\\"x x x [...]\\\",\\n    \\\"x x x x [...]\\\",\\n    \\\"a-na x x x [...]\\\",\\n    \\\"x x x x x [...]\\\",\\n    \\\"sza x x x x [...]\\\",\\n    \\\"x x x x x x x\\\",\\n    \\\"x x x a-na x x\\\",\\n    \\\"x x x x x li-x\\\",\\n    \\\"x x x x x x\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":\"I'm looking at what seems to be a cuneiform tablet, probably an Old Babylonian letter or legal document, and I'll try to work out a plausible transliteration from the readable parts. On the obverse there are about fifteen lines in what looks like Old Babylonian script, and I'm picking out a possible letter opening with \\\"a-na ... qi2-bi2-ma um-ma ...\\\", though the first line is hard to make out.\\n\\nI'm weighing a plausible Old Babylonian letter transliteration, since the reverse and obverse line counts point to roughly 9 lines in the upper fragment, 6 or 7 in the lower, and about 14 on the reverse. I'm settling on a hedged letter with damage marks, since I can't read the signs with confidence.\\n\\n\",\"reasoning_details\":[{\"type\":\"reasoning.text\",\"text\":\"I'm looking at what seems to be a cuneiform tablet, probably an Old Babylonian letter or legal document, and I'll try to work out a plausible transliteration from the readable parts. On the obverse there are about fifteen lines in what looks like Old Babylonian script, and I'm picking out a possible letter opening with \\\"a-na ... qi2-bi2-ma um-ma ...\\\", though the first line is hard to make out.\\n\\nI'm weighing a plausible Old Babylonian letter transliteration, since the reverse and obverse line counts point to roughly 9 lines in the upper fragment, 6 or 7 in the lower, and about 14 on the reverse. I'm settling on a hedged letter with damage marks, since I can't read the signs with confidence.\\n\\n\",\"format\":\"anthropic-claude-v1\",\"index\":0,\"signature\":\"CAQSqQoKEAgUGAI4AUIIdGhpbmtpbmcSDDAdxlVJPYQj1b+Z3xoM4eR9aA2bss2Q2fTiIjAaU8dgxx9aZYrMbvtakN9MXDg1eKmSKlKrYaoc5ulP7x3RttI/M9nbJBbWf5vdunoqxgmu0tFN39NywPAakY06EM2agCaEbpNpfAX9ma0JYOmBUnjl31kZ6+uG1ZyCehAEPHYwNNMiVx0Lu8Ajaq+LvF8XVuATSso1YPMefzwgKGiM5NW/UZzM9+5eP5eHE5d8m11hSZhiv6wX6040yjdBxO6CcQUFxFvmFlHLYeNT9iYHjwE4x9/m54WjDYCu2k2m5DVoFs9hpeZdJnnnHRDNmXIOxDqV4g9NIctqmJOVSsmOjHYy9BAguim4eFd3WniiQvnq9LuckCtUQcoJ+9CorP6w7L64tyylMHgH0h88NZuzTbrqu8TmHULfbH4FrxMnDLAk3ipzTzyxhCOEXTrFAQUy0Wk139yteo8RX/ExSQsY1Cn0GC3U6b6oLPfCF/k9eoAVojlyAICq7k0DNHvNBJlmliK+efZZnalJkn7KRZViW0vQQrcAwdBAVTcqTDELcyJOWgj+mDox9pizGj/bpsmUrMc4R5jgU5iYo/BkY9hJrigmF89P7qH+n+ac7UBYb3KgSAHBnp7OIBo5M3Z4QOYXExFcTtmZLukdL6RqQz/PaIhy57u6FQIucmNErAFbIKhqPcDNKRqkzPbm7ps3Fj7D2fMYdMo0JGPxtmxM9C0Jr4zaugZggJt43i+HL7d3VWIMJXj0Zx1du280mVmCY8s0OJ9z/NkHjD7XPTN+3X9vHYrFsle9w+u0z6QYBda0MgpmHgEY/p3UUD/H/m/d/GcrUJx2SgBhOUVUEfuiI5j/2tGSpSBdQgP68ZxK+0YZKQ46gm2UqBKKbI4R8DStEq0R+ZMXX3kyL7bp0XZt8O05uigWaY70jbFhFUayBPEGA5UEbmTbT+AdBSaLDEaC3zuNJtRQMd1hRVo+pn8inFEToKpEgrb5MII8oKuzloHExiJIkalTPPcT3bhDH6BrEETzOlaYA90fItfsIk/dgTmouCsX/3EsX9d0kIpgMCEebHiNB+LpuZdQGlnVCCBiixNLXpCmjuaofAMNsLGotmW6zHZJfdWfP4u8HCXJvzx+pG7ayEyfUkwY0G7KEumYieVRnfGY+F/wnasbMVEIxuDj6ZvxqG5UIx1shzBhPvaO5kiZbPTCUMCdIddVlPTFhq5sJoIzbKKH31HqcTxahUdWVsyNduPPP1k8fBM6eU0bkVgKI2lJh+MSmMZxfNwmpF1LtZHqFQa7QYXmXU8LH68kJzRzJGMDmtYIEznHWZx2kf3f+6C7AYJXfjNldXvtHZF2n7N2I+h6XM3cPKerb4gINUxNNzUHOLg2J25wzcsXUGYTPAa8t4UffMP8t6yByAOqqkFkqibgk++WYcUUdpnfGcz0+vd16BhITBLReBnXXZa5BYCzt+kQcI5D6DJFxeFEF552d78oO4Wl95PjNl5UMNf4feAWEVnK4fgIXWHEAdovm89QikH85rZhsakcdzdvCbNjVCHEGxcIXxNfsvSA+QEQDVn8an9WsYd7PXug7p9mQTimkb7DWJm3qpJD+st+o4pNGK8i9MRNsod/8jqEJ5I0xNEBYkFuifHbLSgAFWTqEuHwRCoarqFQ8Jxllu0vL3R1CaktKIzMFYCYMz7SflWZjGO0i1WjKFDdgCcvbDmI9l7v3RpBz1svBgatZYPVJ/bbZQbcGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ\"}]}}],\"usage\":{\"prompt_tokens\":9716,\"completion_tokens\":913,\"total_tokens\":10629,\"cost\":0.114248,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.114248,\"upstream_inference_prompt_cost\":0.077728,\"upstream_inference_completions_cost\":0.03652},\"completion_tokens_details\":{\"reasoning_tokens\":310,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 9716,
+    "completion_tokens": 913,
+    "total_tokens": 10629,
+    "cost": 0.114248,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.114248,
+      "upstream_inference_prompt_cost": 0.077728,
+      "upstream_inference_completions_cost": 0.03652
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 310,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725208-UT7kPCEGuvgsHXVRxmT0",
+  "served_model": "anthropic/claude-fable-5.2",
+  "raw_output": "I could not read this tablet with confidence from the photographs: the transliteration below is a tentative reconstruction, not a verified reading. The script looks Old Babylonian and the layout suggests a letter, so the opening lines follow the usual letter formula; much of the rest is marked as unreadable or lost.\n\n```json\n{\n  \"obverse\": [\n    \"a-na a-wi-il-{d}[...]\",\n    \"qi2-bi2-ma\",\n    \"um-ma {d}suen-i-din-nam-ma\",\n    \"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\",\n    \"asz-szum a-sza3-im sza x [...]\",\n    \"sza ta-asz-pu-ra-am x [...]\",\n    \"a-na x x x il-li-kam-ma\",\n    \"ki-a-am iq-bi-a-am um-ma szu-ma\",\n    \"a-sza3-am x x x [...]\",\n    \"x x x a-na x [...]\",\n    \"[...] x x i-na-ad-di-in\",\n    \"[...] x sza x x x\",\n    \"[...] x-am i-na x x\",\n    \"x x x x a-na x x x\",\n    \"x x x u2-ul i-di-in\",\n    \"x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"[...] x x x x\",\n    \"x x x x x x [...]\",\n    \"x x x a-na x x x\",\n    \"[...] x x x x [...]\",\n    \"[...] x x x [...]\",\n    \"x x x [...]\",\n    \"x x x x [...]\",\n    \"a-na x x x [...]\",\n    \"x x x x x [...]\",\n    \"sza x x x x [...]\",\n    \"x x x x x x x\",\n    \"x x x a-na x x\",\n    \"x x x x x li-x\",\n    \"x x x x x x\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 14.960429084021598
+}

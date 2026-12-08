@@ -1,0 +1,89 @@
+{
+  "id": "T791d18d50a93",
+  "system": "meta-llama/llama-4-maverick",
+  "route": "OpenRouter",
+  "status": "parsed",
+  "input_hash": "19694881b00e6ee53204eb573b1c14562652ddcc1e3eadf9f69e03da4b75b902",
+  "prompt_hash": "19327b422547007c29a21109ac02176feee954b44baaf61979687522a190f0d8",
+  "max_output_tokens": 2048,
+  "started_utc": "2026-12-08T10:31:14.577096+00:00",
+  "reserved_usd": 0.18554879999999999,
+  "counted_input_tokens": null,
+  "cost_usd": 0.00256696,
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) sila gurusz u4 1(disz)-sze3",
+      "a2-bi u4 1(u) 1(disz)-kam",
+      "1(u) 2(disz) sila gurusz u4 1(disz)-sze3",
+      "a2-bi u4 1(u) 2(disz)-kam",
+      "1(u) 4(disz) sila gurusz u4 1(disz)-sze3",
+      "a2-bi u4 1(u) 4(disz)-kam",
+      "1(u) 6(disz) sila gurusz u4 1(disz)-sze3",
+      "a2-bi u4 1(u) 6(disz)-kam",
+      "1(u) 8(disz) sila gurusz u4 1(disz)-sze3",
+      "a2-bi u4 1(u) 8(disz)-kam",
+      "2(u) sila gurusz u4 1(disz)-sze3",
+      "a2-bi u4 2(u)-kam",
+      "2(u) 2(disz) sila gurusz u4 1(disz)-sze3",
+      "a2-bi u4 2(u) 2(disz)-kam",
+      "2(u) 4(disz) sila gurusz u4 1(disz)-sze3",
+      "a2-bi u4 2(u) 4(disz)-kam",
+      "1(gesz2) 1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "a2-bi u4 1(gesz2) 1(u) 2(disz)-kam"
+    ],
+    "reverse": [
+      "1(gesz2) 2(u) gurusz u4 1(disz)-sze3",
+      "a2-bi u4 1(gesz2) 2(u)-kam",
+      "1(gesz2) 2(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "a2-bi u4 1(gesz2) 2(u) 2(disz)-kam",
+      "1(gesz2) 2(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "a2-bi u4 1(gesz2) 2(u) 4(disz)-kam",
+      "1(gesz2) 2(u) 6(disz) gurusz u4 1(disz)-sze3",
+      "a2-bi u4 1(gesz2) 2(u) 6(disz)-kam",
+      "1(gesz2) 2(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "a2-bi u4 1(gesz2) 2(u) 8(disz)-kam",
+      "2(gesz2) gurusz u4 1(disz)-sze3",
+      "a2-bi u4 2(gesz2)-kam",
+      "2(gesz2) 2(disz) gurusz u4 1(disz)-sze3",
+      "a2-bi u4 2(gesz2) 2(disz)-kam",
+      "szunigin 4(gesz2) 4(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "a2-bi u4 4(gesz2) 4(u) 2(disz) sze gur"
+    ]
+  },
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796725875-cJGQBqpNJAJgL5msidEe\",\"object\":\"chat.completion\",\"created\":1796725875,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 1(disz) sila gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 1(u) 1(disz)-kam\\\",\\n    \\\"1(u) 2(disz) sila gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 1(u) 2(disz)-kam\\\",\\n    \\\"1(u) 4(disz) sila gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 1(u) 4(disz)-kam\\\",\\n    \\\"1(u) 6(disz) sila gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 1(u) 6(disz)-kam\\\",\\n    \\\"1(u) 8(disz) sila gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 1(u) 8(disz)-kam\\\",\\n    \\\"2(u) sila gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 2(u)-kam\\\",\\n    \\\"2(u) 2(disz) sila gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 2(u) 2(disz)-kam\\\",\\n    \\\"2(u) 4(disz) sila gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 2(u) 4(disz)-kam\\\",\\n    \\\"1(gesz2) 1(u) 2(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 1(gesz2) 1(u) 2(disz)-kam\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(gesz2) 2(u) gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 1(gesz2) 2(u)-kam\\\",\\n    \\\"1(gesz2) 2(u) 2(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 1(gesz2) 2(u) 2(disz)-kam\\\",\\n    \\\"1(gesz2) 2(u) 4(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 1(gesz2) 2(u) 4(disz)-kam\\\",\\n    \\\"1(gesz2) 2(u) 6(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 1(gesz2) 2(u) 6(disz)-kam\\\",\\n    \\\"1(gesz2) 2(u) 8(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 1(gesz2) 2(u) 8(disz)-kam\\\",\\n    \\\"2(gesz2) gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 2(gesz2)-kam\\\",\\n    \\\"2(gesz2) 2(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 2(gesz2) 2(disz)-kam\\\",\\n    \\\"szunigin 4(gesz2) 4(u) 2(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"a2-bi u4 4(gesz2) 4(u) 2(disz) sze gur\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":5080,\"completion_tokens\":812,\"total_tokens\":5892,\"cost\":0.00256696,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":128,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00256696,\"upstream_inference_prompt_cost\":0.00175496,\"upstream_inference_completions_cost\":0.000812},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "cost_kind": "OpenRouter usage.cost",
+  "image_detail": "provider default",
+  "http_status": 200,
+  "usage": {
+    "prompt_tokens": 5080,
+    "completion_tokens": 812,
+    "total_tokens": 5892,
+    "cost": 0.00256696,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00256696,
+      "upstream_inference_prompt_cost": 0.00175496,
+      "upstream_inference_completions_cost": 0.000812
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "generation": "gen-1796725875-cJGQBqpNJAJgL5msidEe",
+  "served_model": "meta-llama/llama-4-maverick",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 1(disz) sila gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 1(u) 1(disz)-kam\",\n    \"1(u) 2(disz) sila gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 1(u) 2(disz)-kam\",\n    \"1(u) 4(disz) sila gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 1(u) 4(disz)-kam\",\n    \"1(u) 6(disz) sila gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 1(u) 6(disz)-kam\",\n    \"1(u) 8(disz) sila gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 1(u) 8(disz)-kam\",\n    \"2(u) sila gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 2(u)-kam\",\n    \"2(u) 2(disz) sila gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 2(u) 2(disz)-kam\",\n    \"2(u) 4(disz) sila gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 2(u) 4(disz)-kam\",\n    \"1(gesz2) 1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 1(gesz2) 1(u) 2(disz)-kam\"\n  ],\n  \"reverse\": [\n    \"1(gesz2) 2(u) gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 1(gesz2) 2(u)-kam\",\n    \"1(gesz2) 2(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 1(gesz2) 2(u) 2(disz)-kam\",\n    \"1(gesz2) 2(u) 4(disz) gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 1(gesz2) 2(u) 4(disz)-kam\",\n    \"1(gesz2) 2(u) 6(disz) gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 1(gesz2) 2(u) 6(disz)-kam\",\n    \"1(gesz2) 2(u) 8(disz) gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 1(gesz2) 2(u) 8(disz)-kam\",\n    \"2(gesz2) gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 2(gesz2)-kam\",\n    \"2(gesz2) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 2(gesz2) 2(disz)-kam\",\n    \"szunigin 4(gesz2) 4(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"a2-bi u4 4(gesz2) 4(u) 2(disz) sze gur\"\n  ]\n}\n```",
+  "finish_reason": "stop",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "latency_s": 12.767129000276327
+}

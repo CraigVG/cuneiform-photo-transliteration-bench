@@ -1,0 +1,40 @@
+{
+  "id": "T2417300ab9fd",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "b30fd5a3975d4f0f383c50f396f46c54a28fc7e102394749d8a53f419398050e",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1. [...] x [...] x [...]",
+      "2. [...] x x x x x",
+      "3. [...] x x x x x x",
+      "4. [...] x x x x x x x",
+      "5. [...] x x x x x x x x",
+      "6. [...] x x x x x x x x x",
+      "7. [...] x x x x x x x x x x",
+      "8. [...] x x x x x x x x x x x"
+    ],
+    "reverse": [
+      "1. [...] x x x x x x",
+      "2. [...] x x x x x x x",
+      "3. [...] x x x x x x x x",
+      "4. [...] x x x x x x x x x",
+      "5. [...] x x x x x x x x x x",
+      "6. [...] x x x x x x x x x x x",
+      "7. [...] x x x x x x x x x x x x",
+      "8. [...] x x x x x x x x x x x x x"
+    ]
+  },
+  "cost_usd": 0.00191373,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:45:18.270332+00:00",
+  "generation": "gen-1796712318-z4xSjwOofQ1Pe3w9IoUv",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 254
+  },
+  "finish_reason": "stop",
+  "latency_s": 5.193103875033557
+}

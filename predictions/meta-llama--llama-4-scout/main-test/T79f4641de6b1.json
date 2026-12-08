@@ -1,0 +1,41 @@
+{
+  "id": "T79f4641de6b1",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "979fb2194cedf7d15fc981ba97874348def29560ee8287fc1eeab53832c1d13c",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "ur-{d}an [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[mu-kam]-{e} [...]"
+    ],
+    "reverse": [
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]"
+    ]
+  },
+  "cost_usd": 0.0002861,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:59:03.319599+00:00",
+  "generation": "gen-1796713143-eufnoGxoBZwu4nfre9ZO",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 136
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"ur-{d}an [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[mu-kam]-{e} [...]\"\n  ],\n  \"reverse\": [\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ]\n}",
+  "latency_s": 2.5014347080141306
+}

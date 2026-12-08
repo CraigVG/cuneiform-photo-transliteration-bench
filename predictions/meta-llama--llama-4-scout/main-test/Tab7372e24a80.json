@@ -1,0 +1,43 @@
+{
+  "id": "Tab7372e24a80",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "ad718dc8f8024da477d6dfb9ba49a849244d01bad962bc456f01a50ffeb963ac",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "mu-sagg-rig2 lu2 inim-ma lugal-bi",
+      "u4 3(u) sila3 niga udu 2(u) 2(barig)-bi",
+      "1(ikku) e2 1/2 ikku masz ? [...]",
+      "a-ra2 1(u) 2(barig) sze uru2-kigin-(na)",
+      "a-rza szu-ut2 lugal-bi uru2-[...]",
+      "szu-ut2 lugal-bi uru2-kigin-(na)",
+      "szu szag5-ku5 lugal-[...]",
+      "1(ikku) e2 masz ? [...]",
+      "a-rza szu-ut2 lugal-bi uru2-[...]"
+    ],
+    "reverse": [
+      "mu-kam2 [...]",
+      "[...] lu2-[...]",
+      "[...] lu2 inim-[...]",
+      "[...] szu-[...]",
+      "[...] lugal-[...]",
+      "[...] uru2-[...]",
+      "[...] szu-[...]",
+      "[...] lugal-[...]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.0003233,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:59:16.427021+00:00",
+  "generation": "gen-1796713156-vBxGDiQNx1MfUaXu1hT1",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 260
+  },
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"mu-sagg-rig2 lu2 inim-ma lugal-bi\",\n    \"u4 3(u) sila3 niga udu 2(u) 2(barig)-bi\",\n    \"1(ikku) e2 1/2 ikku masz ? [...]\",\n    \"a-ra2 1(u) 2(barig) sze uru2-kigin-(na)\",\n    \"a-rza szu-ut2 lugal-bi uru2-[...]\",\n    \"szu-ut2 lugal-bi uru2-kigin-(na)\",\n    \"szu szag5-ku5 lugal-[...]\",\n    \"1(ikku) e2 masz ? [...]\",\n    \"a-rza szu-ut2 lugal-bi uru2-[...]\"\n  ],\n  \"reverse\": [\n    \"mu-kam2 [...]\",\n    \"[...] lu2-[...]\",\n    \"[...] lu2 inim-[...]\",\n    \"[...] szu-[...]\",\n    \"[...] lugal-[...]\",\n    \"[...] uru2-[...]\",\n    \"[...] szu-[...]\",\n    \"[...] lugal-[...]\",\n    \"[...]\"\n  ]\n}\n```",
+  "latency_s": 5.338158708997071
+}

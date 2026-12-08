@@ -1,0 +1,19 @@
+{
+  "id": "Tefded1f894db",
+  "system": "nvidia/nemotron-3.5-super-vl",
+  "input_hash": "05d6bbcb480623acc14f902ccdecc1ed046de91adb354a80890d4027e296c325",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.0013467,
+  "reserved_usd": "0.15824896",
+  "started_utc": "2026-12-08T06:35:54.800212+00:00",
+  "generation": "gen-1796711754-OFU5elvT5LdKf3Mklif5",
+  "served_model": "nvidia/nemotron-3.5-super-vl",
+  "usage": {
+    "prompt_tokens": 2834,
+    "completion_tokens": 2048
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 11.381295041181147
+}

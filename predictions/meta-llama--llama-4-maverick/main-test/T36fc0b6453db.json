@@ -1,0 +1,36 @@
+{
+  "id": "T36fc0b6453db",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "0d9f3bc793e4fcd0e86b7545b7444b9528ab01cbfe4a02fdcb542640f6124779",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) sila3 kasz szesz",
+      "1(u) 1(disz) sila3 ninda x [...] x",
+      "1(u) 1(disz) sila3 kasz szesz",
+      "1(u) 1(disz) sila3 ninda x [...] x",
+      "1(u) 1(disz) sila3 kasz szesz",
+      "[...] x x x x"
+    ],
+    "reverse": [
+      "1(u) 1(disz) sila3 ninda x [...] x",
+      "1(u) 1(disz) sila3 kasz szesz",
+      "1(u) 1(disz) sila3 ninda x [...] x",
+      "1(u) 1(disz) sila3 kasz szesz",
+      "1(u) 1(disz) sila3 ninda x [...] x",
+      "1(u) 1(disz) sila3 kasz szesz"
+    ]
+  },
+  "cost_usd": 0.00269543,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:45:41.684671+00:00",
+  "generation": "gen-1796712342-DqN1cfHffEycKarkRPXX",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 223
+  },
+  "finish_reason": "stop",
+  "latency_s": 5.2563475840725005
+}

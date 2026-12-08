@@ -1,0 +1,19 @@
+{
+  "id": "T012f5d78519d",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "c69d9cc0939734c35af6d2495081b1b4e2b97540bb21448bf0cefbaad7d5ad87",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.06136,
+  "reserved_usd": "10.08192",
+  "started_utc": "2026-12-08T06:26:41.883507+00:00",
+  "generation": "gen-1796711202-xnkM9j6X80ua2Trci8Cs",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3235,
+    "completion_tokens": 887
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 14.33409041725099
+}

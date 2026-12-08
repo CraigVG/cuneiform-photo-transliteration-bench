@@ -1,0 +1,13 @@
+{
+  "id": "T478196de9248",
+  "system": "z-ai/glm-5.4",
+  "input_hash": "d675c0599c999afd6f6b3715881b4a82507da861f873f3afc2065d3024b65622",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "1.4770176",
+  "started_utc": "2026-12-08T06:33:05.864469+00:00",
+  "note": "HTTP 402",
+  "latency_s": 0.12264587497338653
+}

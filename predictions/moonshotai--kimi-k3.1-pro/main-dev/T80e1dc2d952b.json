@@ -1,0 +1,13 @@
+{
+  "id": "T80e1dc2d952b",
+  "system": "moonshotai/kimi-k3.1-pro",
+  "input_hash": "8328ea267a59c9710068b29544bdba754695c1514a7afff6c872ada7c2df4524",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "0.281878528",
+  "started_utc": "2026-12-08T06:34:41.648145+00:00",
+  "note": "HTTP 402",
+  "latency_s": 0.13862649956718087
+}

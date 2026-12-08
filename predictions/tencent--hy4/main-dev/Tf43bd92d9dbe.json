@@ -1,0 +1,19 @@
+{
+  "id": "Tf43bd92d9dbe",
+  "system": "tencent/hy4",
+  "input_hash": "617f101765120a76f0ebae2c1171a9cff08ec46bb41352833daa5dbf18b2e247",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.00807691,
+  "reserved_usd": "0.879634432",
+  "started_utc": "2026-12-08T06:36:22.315882+00:00",
+  "generation": "gen-1796711782-3jGy313kvjaL4dNyVOTV",
+  "served_model": "tencent/hy4",
+  "usage": {
+    "prompt_tokens": 3543,
+    "completion_tokens": 2048
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 40.831398624926805
+}

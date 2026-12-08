@@ -1,0 +1,70 @@
+{
+  "T064a81e0b98a": {
+    "pid": "P293336",
+    "bc": 18686,
+    "tier": "C",
+    "genre": "Literary",
+    "period": "Old Babylonian (ca. 1900-1600 BC)",
+    "museum": "YBC 04621",
+    "title": "CDLI Literary 000343, ex. 015",
+    "publication": [
+      "CDLI Literary 000343, ex. 015"
+    ],
+    "source": "https://cdli.earth/P293336",
+    "atf_url": "https://cdli.earth/search?collection=Yale+Babylonian+Collection&genre=Literary&limit=10000&format=atf&aspect=inscriptions",
+    "text_license": "CDLI academic reuse terms",
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "composite": "Q000343",
+    "condition": "   ",
+    "catalog_url": "https://cdli.earth/search?collection=Yale+Babylonian+Collection&genre=Literary&limit=10000",
+    "atf_sha256": "b30ea4313816e30de75103c8ec38ce0853363fa19e1bbf30d9d80f4437c764f3",
+    "ypm": "YPM BC 018686",
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1835250",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "label": "undetermined [Tablet. Inanna's Descent. Old Babylonian. Clay.]",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:79212854-46b7-4bb0-8fb4-21994cf9c842/full/!2048,2048/0/default.jpg",
+        "credit": "BC.018686: (photo by Wagensonner, K., 2018)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/79212854-46b7-4bb0-8fb4-21994cf9c842"
+      }
+    ],
+    "condition_evidence": "undetermined [Tablet. Inanna's Descent. Old Babylonian. Clay.]",
+    "split": "test"
+  },
+  "T7b16bbc3bea2": {
+    "pid": "P309728",
+    "bc": 22988,
+    "tier": "C",
+    "genre": "Literary",
+    "period": "Old Babylonian (ca. 1900-1600 BC)",
+    "museum": "YBC 08929",
+    "title": "CDLI Literary 000482, ex. 032",
+    "publication": [
+      "CDLI Literary 000482, ex. 032"
+    ],
+    "source": "https://cdli.earth/P309728",
+    "atf_url": "https://cdli.earth/search?collection=Yale+Babylonian+Collection&genre=Literary&limit=10000&format=atf&aspect=inscriptions",
+    "text_license": "CDLI academic reuse terms",
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "composite": "Q000482",
+    "condition": "  lentil ",
+    "catalog_url": "https://cdli.earth/search?collection=Yale+Babylonian+Collection&genre=Literary&limit=10000",
+    "atf_sha256": "11273538641bda425ad7573529c0bf69dabacea9bcadb832f4ca38d749b09213",
+    "ypm": "YPM BC 022988",
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1839552",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "label": "Round tablet. Exercise--unidentified proverb. Old Babylonian. Clay. Rev ruled but not inscribed.",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:baeea219-8730-455e-b6b3-ab8d6d36aaee/full/!2048,2048/0/default.jpg",
+        "credit": "BC.022988: (photo by Wagensonner, K., 2023)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/baeea219-8730-455e-b6b3-ab8d6d36aaee"
+      }
+    ],
+    "condition_evidence": "lentil  Round tablet. Exercise--unidentified proverb. Old Babylonian. Clay. Rev ruled but not inscribed.",
+    "split": "test"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "Te4196ef9150b",
+  "system": "qwen/qwen4-35b-a3b",
+  "input_hash": "c2255d281f6c973ee72e5b8944360995da716e975c0fe87d77e4066bd761a8a1",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x"
+    ]
+  },
+  "cost_usd": 0.00058286,
+  "reserved_usd": "0.08650752",
+  "started_utc": "2026-12-08T07:05:04.564735+00:00",
+  "generation": "gen-1796713504-jPpKNq00ipAvvGm1Hssy",
+  "served_model": "qwen/qwen4-35b-a3b",
+  "usage": {
+    "prompt_tokens": 4244,
+    "completion_tokens": 1377
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\"\n  ]\n}",
+  "latency_s": 5.529777208343148
+}

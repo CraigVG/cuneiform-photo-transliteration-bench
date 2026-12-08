@@ -1,0 +1,19 @@
+{
+  "id": "Tbdf13b00c74b",
+  "system": "mistralai/pixtral-large-2502",
+  "input_hash": "94212bef5396e2fb495e823689a78b4bd30b557c0909bf04910fe78462cf368e",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.006914,
+  "reserved_usd": "0.268288",
+  "started_utc": "2026-12-08T06:35:26.413890+00:00",
+  "generation": "gen-1796711726-x75FMWyP6UJa1zNTDCCA",
+  "served_model": "mistralai/pixtral-large-2502",
+  "usage": {
+    "prompt_tokens": 2761,
+    "completion_tokens": 232
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 4.34772141603753
+}

@@ -1,0 +1,13 @@
+{
+  "id": "Ta7f6b9398edf",
+  "system": "anthropic/claude-haiku-5.5",
+  "input_hash": "734fa64ab9b77baaca8ccb001147f0b39c532de609d541e9ca00a201a670a92d",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "0.126024000",
+  "started_utc": "2026-12-08T06:35:08.015412+00:00",
+  "note": "HTTP 402",
+  "latency_s": 1.3685615421272814
+}

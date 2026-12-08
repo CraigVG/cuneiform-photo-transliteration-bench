@@ -1,0 +1,21 @@
+{
+  "id": "T67930a239ad2",
+  "system": "qwen/qwen3-vl-235b-a22b-instruct",
+  "input_hash": "a617c4ed62f6ccb4f7ec64e5c80c3e6d577d006d01a16e8157ee34352af32f12",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "empty",
+  "lines": {},
+  "cost_usd": 0.00124182,
+  "reserved_usd": "0.11730944",
+  "started_utc": "2026-12-08T07:00:47.563193+00:00",
+  "generation": "gen-1796713247-ZZgy0mxaMLcCGBErPlsQ",
+  "served_model": "qwen/qwen3-vl-235b-a22b-instruct",
+  "usage": {
+    "prompt_tokens": 5766,
+    "completion_tokens": 20
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [],\n  \"reverse\": [],\n  \"unplaced\": []\n}",
+  "note": "No physical lines returned",
+  "latency_s": 3.255949624814093
+}

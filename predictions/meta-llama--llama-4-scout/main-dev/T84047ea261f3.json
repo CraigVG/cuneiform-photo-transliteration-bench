@@ -1,0 +1,27 @@
+{
+  "id": "T84047ea261f3",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "3ed57d5191c8d0e96432b5a8a4b9291b3c89af203e2e446acacb5697e3ed0838",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "mu en-me-barag-si ensik iri-nun-meš-[...]"
+    ],
+    "reverse": [
+      "[...] šà-ga-[...]",
+      "[...] iti [...] u [...]"
+    ]
+  },
+  "cost_usd": 0.0002775,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T06:39:58.125563+00:00",
+  "generation": "gen-1796711998-svfy36SjzlXGN6757XsX",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2598,
+    "completion_tokens": 59
+  },
+  "finish_reason": "stop",
+  "latency_s": 1.540978416800499
+}

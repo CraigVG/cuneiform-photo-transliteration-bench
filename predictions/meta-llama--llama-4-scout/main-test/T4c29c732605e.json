@@ -1,0 +1,45 @@
+{
+  "id": "T4c29c732605e",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "fe39df417c04f5943dbccd70fbed4973f078d923f9394b62913aa6d21c994e20",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "utu u3-nin-dingir-su",
+      "iti u5-ma u3-nin-dingir-su",
+      "1(bur3) e2-ta 1(iku) SAR",
+      "1(bur3) e2-ta 1(iku) SAR",
+      "1(bur3) e2-ta 1(iku) SAR",
+      "1(bur3) e2-ta 1(iku) SAR",
+      "1(bur3) e2-ta 1(iku) SAR",
+      "1(bur3) e2-ta 1(iku) SAR",
+      "u3-nin-dingir-su",
+      "1(bur3) e2-ta 1(iku) SAR"
+    ],
+    "reverse": [
+      "PN1 u3-nin-dingir-su",
+      "iti u5-ma u3-nin-dingir-su",
+      "1(bur3) e2-ta 1(iku) SAR",
+      "1(bur3) e2-ta 1(iku) SAR",
+      "1(bur3) e2-ta 1(iku) SAR",
+      "1(bur3) e2-ta 1(iku) SAR",
+      "1(bur3) e2-ta 1(iku) SAR",
+      "1(bur3) e2-ta 1(iku) SAR",
+      "u3-nin-dingir-su",
+      "1(bur3) e2-ta 1(iku) SAR"
+    ]
+  },
+  "cost_usd": 0.0008108,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:47.743135+00:00",
+  "generation": "gen-1796713127-KIQM5sV8h6t8jsZBE2t8",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 337
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"utu u3-nin-dingir-su\",\n    \"iti u5-ma u3-nin-dingir-su\",\n    \"1(bur3) e2-ta 1(iku) SAR\",\n    \"1(bur3) e2-ta 1(iku) SAR\",\n    \"1(bur3) e2-ta 1(iku) SAR\",\n    \"1(bur3) e2-ta 1(iku) SAR\",\n    \"1(bur3) e2-ta 1(iku) SAR\",\n    \"1(bur3) e2-ta 1(iku) SAR\",\n    \"u3-nin-dingir-su\",\n    \"1(bur3) e2-ta 1(iku) SAR\"\n  ],\n  \"reverse\": [\n    \"PN1 u3-nin-dingir-su\",\n    \"iti u5-ma u3-nin-dingir-su\",\n    \"1(bur3) e2-ta 1(iku) SAR\",\n    \"1(bur3) e2-ta 1(iku) SAR\",\n    \"1(bur3) e2-ta 1(iku) SAR\",\n    \"1(bur3) e2-ta 1(iku) SAR\",\n    \"1(bur3) e2-ta 1(iku) SAR\",\n    \"1(bur3) e2-ta 1(iku) SAR\",\n    \"u3-nin-dingir-su\",\n    \"1(bur3) e2-ta 1(iku) SAR\"\n  ]\n}\n```",
+  "latency_s": 6.3771639578044415
+}

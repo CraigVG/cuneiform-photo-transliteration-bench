@@ -1,0 +1,33 @@
+{
+  "id": "T189b4691374e",
+  "system": "meta/muse-spark-open",
+  "input_hash": "a3ae120d7d38e115b05e05c04aab3b7d549752e8701e67d8b4060279a18ff9c9",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(disz) gu4 niga",
+      "1(disz) gu4 niga",
+      "1(disz) ab2 mu 2(disz)",
+      "1(disz) sila4",
+      "u4 3(disz)-kam"
+    ],
+    "reverse": [
+      "zi-ga",
+      "ki puzur4-{d}en-lil2-ta",
+      "ur-{d}szul-pa-e3 szu ba-ti",
+      "iti ezem-{d}szul-gi",
+      "mu us2-sa bad3 ba-du3"
+    ]
+  },
+  "cost_usd": 0.0121304,
+  "reserved_usd": "1.31942400",
+  "started_utc": "2026-12-08T06:30:14.437516+00:00",
+  "generation": "gen-1796711414-VAHgFXREt2nPZnjSaf2F",
+  "served_model": "meta/muse-spark-open",
+  "usage": {
+    "prompt_tokens": 4136,
+    "completion_tokens": 1704
+  },
+  "latency_s": 5.7194656250067055
+}

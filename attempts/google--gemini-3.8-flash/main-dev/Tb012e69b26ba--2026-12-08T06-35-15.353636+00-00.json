@@ -1,0 +1,13 @@
+{
+  "id": "Tb012e69b26ba",
+  "system": "google/gemini-3.8-flash",
+  "input_hash": "3157534452f6ea1761708e0cbf33bd1517ad261e89624f590dedf70750c000bf",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "0.881972025",
+  "started_utc": "2026-12-08T06:35:15.353636+00:00",
+  "note": "HTTP 402",
+  "latency_s": 0.21016724966466427
+}

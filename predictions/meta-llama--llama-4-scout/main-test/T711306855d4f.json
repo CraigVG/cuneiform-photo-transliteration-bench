@@ -1,0 +1,21 @@
+{
+  "id": "T711306855d4f",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "8e0ae30df16f7fa95937fb3db47480c1755cbc53682bdf940d09ef0d245039c6",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.0007757,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:59:00.174166+00:00",
+  "generation": "gen-1796713140-2Aii52YIPAeFnXii4IKI",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 220
+  },
+  "finish_reason": "stop",
+  "raw_output": "Here is a JSON object with the requested information:\n\n```json\n{\n  \"obverse\": [\n    \"dingir szu-ili\",\n    \"iti sze-erin ud.20.kam\",\n    \"ensi kar-du-[mab]...\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"szu szu-ili\",\n    \"kar-du-[mab]\",\n    \"iti sze-erin\",\n    \"ud.20.kam\"\n  ]\n}\n```\n\nNote that I have only included the lines that are visible and readable from the images provided. The lines are transcribed in the order they appear from top to bottom. The signs that are not readable or are damaged are represented by 'x' or [...] as per the instructions. \n\nHowever, given the information available, I have made an educated guess at the transcription. For an accurate transcription, it would be best to consult with an expert in cuneiform script. \n\nAlso, note that there are no unplaced or blank faces in the images provided, so those fields are not included in the JSON object.",
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 3.9727265420369804
+}

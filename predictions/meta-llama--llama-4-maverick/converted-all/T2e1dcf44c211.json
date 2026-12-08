@@ -1,0 +1,33 @@
+{
+  "id": "T2e1dcf44c211",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "b3ecf35705f13e22e165c2d8335d16e7dbb2874932f97794b4a45b66ab1dfe98",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "&P1",
+      "1(disz) 1/2(disz) sila3 kasz saga",
+      "1(disz) 1/2(disz) sila3 kasz saga",
+      "1(disz) sila3 kasz saga"
+    ],
+    "reverse": [
+      "&P2",
+      "[...]",
+      "[...]"
+    ],
+    "unplaced": []
+  },
+  "cost_usd": 0.00185723,
+  "reserved_usd": "0.21626880",
+  "started_utc": "2026-12-08T07:05:59.609310+00:00",
+  "generation": "gen-1796713559-UMSdPOJI8luOzIcbHzu4",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 5065,
+    "completion_tokens": 96
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"&P1\",\n    \"1(disz) 1/2(disz) sila3 kasz saga\",\n    \"1(disz) 1/2(disz) sila3 kasz saga\",\n    \"1(disz) sila3 kasz saga\"\n  ],\n  \"reverse\": [\n    \"&P2\",\n    \"[...]\",\n    \"[...]\"\n  ],\n  \"unplaced\": []\n}\n```",
+  "latency_s": 3.2135183750651777
+}

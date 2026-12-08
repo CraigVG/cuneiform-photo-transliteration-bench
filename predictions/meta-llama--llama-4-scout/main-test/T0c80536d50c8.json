@@ -1,0 +1,28 @@
+{
+  "id": "T0c80536d50c8",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "31e25d819edb67257f31f2e49fce8870c4b08c4776d7086725905dcdd2b9df07",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "mu lugal-bi-im-ma-an-si"
+    ],
+    "reverse": [
+      "[...] x [...]",
+      "[...] [...]"
+    ]
+  },
+  "cost_usd": 0.0002585,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:12.846691+00:00",
+  "generation": "gen-1796713093-yxTow6o6wlVSl3kIfuu8",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 44
+  },
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"mu lugal-bi-im-ma-an-si\"\n  ],\n  \"reverse\": [\n    \"[...] x [...]\",\n    \"[...] [...]\"\n  ]\n}\n```",
+  "latency_s": 2.003361292183399
+}

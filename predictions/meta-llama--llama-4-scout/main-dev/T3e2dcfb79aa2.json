@@ -1,0 +1,43 @@
+{
+  "id": "T3e2dcfb79aa2",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "978efb8c220155e6e423ea799df2be8c83792511083dd9e3160aeb84364d0536",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "mu us-sa e2-nin-na ba-ud-du",
+      "iti sze DU8-URU.KI ba-ud-du",
+      "in-na-an-sze3 e2-nin-na ba-ud-du",
+      "3(u) gin ku3-babbar szu ba-ti",
+      "e2-nin-na ba-ud-du",
+      "1(u) 2(asz) szeg bar-szesz-sze3",
+      "1(u) 2(asz) szeg masz-da-sze3",
+      "1(u) szeg masz-sze3",
+      "1(u) szeg ur-mah-sze3",
+      "2(u) szeg szu ba-ti"
+    ],
+    "reverse": [
+      "mu us-sa e2-nin-na ba-ud-du",
+      "iti sze DU8-URU.KI ba-ud-du",
+      "in-na-an-sze3 e2-nin-na ba-ud-du",
+      "3(u) gin ku3-babbar szu ba-ti",
+      "e2-nin-na ba-ud-du",
+      "1(u) 2(asz) szeg bar-szesz-sze3",
+      "1(u) 2(asz) szeg masz-da-sze3",
+      "1(u) szeg masz-sze3",
+      "1(u) szeg ur-mah-sze3",
+      "2(u) szeg szu ba-ti"
+    ]
+  },
+  "cost_usd": 0.0008069,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T06:32:16.647009+00:00",
+  "generation": "gen-1796711536-L1OvBf7glE6KUqHqdbg3",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 324
+  },
+  "latency_s": 9.346493833232671
+}

@@ -1,0 +1,61 @@
+{
+  "id": "T7ccd39c1e592",
+  "system": "qwen/qwen4-max",
+  "input_hash": "1b69db3cf0bd0ae0b19c299aecf606287923c6203fde453b8f99bf7b55b43b24",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x"
+    ],
+    "reverse": [
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x x x",
+      "[...] x x x x x x x",
+      "[...] x x x x x x"
+    ]
+  },
+  "cost_usd": 0.0104538,
+  "reserved_usd": "1.79000520000",
+  "started_utc": "2026-12-08T06:34:28.835935+00:00",
+  "generation": "gen-1796711669-50Pw96eKr88ZzKeaDZ3f",
+  "served_model": "qwen/qwen4-max",
+  "usage": {
+    "prompt_tokens": 3988,
+    "completion_tokens": 1116
+  },
+  "latency_s": 13.535427458118647
+}

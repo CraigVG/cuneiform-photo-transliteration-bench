@@ -1,0 +1,31 @@
+{
+  "id": "T26e1c59e8dd2",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "df982d005f843f63ebaa9e4318f330ffe94b74f6284e13f028b3df9c29daac68",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "en-ki-du10 lu2-kur2-še3 nu-du11-g̃a",
+      "iti še-kin-ku7 u4 3-kam",
+      "mu en-me-barag-si4 ba-ur2"
+    ],
+    "reverse": [
+      "[x x x x x]",
+      "[x x x x x]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.0005048,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:26.380259+00:00",
+  "generation": "gen-1796713106-P5bgqs481RR1VXaDhEIk",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 91
+  },
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"en-ki-du10 lu2-kur2-še3 nu-du11-g̃a\",\n    \"iti še-kin-ku7 u4 3-kam\",\n    \"mu en-me-barag-si4 ba-ur2\"\n  ],\n  \"reverse\": [\n    \"[x x x x x]\",\n    \"[x x x x x]\",\n    \"[...]\"\n  ]\n}\n```",
+  "latency_s": 2.558362292125821
+}

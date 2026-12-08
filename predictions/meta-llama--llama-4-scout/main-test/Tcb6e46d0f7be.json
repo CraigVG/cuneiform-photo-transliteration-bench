@@ -1,0 +1,35 @@
+{
+  "id": "Tcb6e46d0f7be",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "a4eec72d08bdf64e4a63c0abceb8bfa4cd3c697156e3dcf6b83d2c127a1f367a",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "mu-sag nita šà uru-ukkin-na",
+      "ki-maš-da lugal-ušum-gal",
+      "iti sig4 u4 1-kam",
+      "1(bàn) še barag-silim",
+      "mu en-me-li-a šà uru-ninurta"
+    ],
+    "reverse": [
+      "šà uru-du10-ga lu2-kin-na",
+      "šu ha-la ba-qa2-ar",
+      "šu [...] lu2-[...]",
+      "[...]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.0002843,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:59:24.579695+00:00",
+  "generation": "gen-1796713164-hsOpt3TGFgfWnn8FRvAs",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 130
+  },
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"mu-sag nita šà uru-ukkin-na\",\n    \"ki-maš-da lugal-ušum-gal\",\n    \"iti sig4 u4 1-kam\",\n    \"1(bàn) še barag-silim\",\n    \"mu en-me-li-a šà uru-ninurta\"\n  ],\n  \"reverse\": [\n    \"šà uru-du10-ga lu2-kin-na\",\n    \"šu ha-la ba-qa2-ar\",\n    \"šu [...] lu2-[...]\",\n    \"[...]\",\n    \"[...]\"\n  ]\n}\n```",
+  "latency_s": 2.4440568750724196
+}

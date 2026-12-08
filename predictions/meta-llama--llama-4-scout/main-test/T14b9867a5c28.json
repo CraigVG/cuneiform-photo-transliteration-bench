@@ -1,0 +1,21 @@
+{
+  "id": "T14b9867a5c28",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "f132c780c81ac6bc3f384c6195dd486e280c224f97ace3eb79447396e8b41183",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.000752,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:15.617759+00:00",
+  "generation": "gen-1796713096-O7JJsBjZFHfzZkTboRQH",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 141
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"e2 3(bur3) iku 3(bur3) gan2 [...]\",\n    \"[...] 3(bur3) 2(asz) e2 [...]\",\n    \"mu en [...] u3 [...]\",\n    \"u4 1(u) 5(disz) sa [...]\n  ],\n  \"reverse\": [\n    \"1(asz) e2 1(bur3) 1/2(ik) [...]\",\n    \"2(disz) sila4 1/2(ik) [...]\",\n    \"1(u) 8(disz) [...]\",\n    \"[...] [...]\"\n  ]\n}",
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 2.6714034997858107
+}

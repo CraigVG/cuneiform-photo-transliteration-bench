@@ -1,0 +1,19 @@
+{
+  "id": "T17c733785d5c",
+  "system": "stepfun/step-5",
+  "input_hash": "979b4d14108dee5e18cd98b6378ec3c4aec92004bb670a923c2e82df98181426",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.0065166,
+  "reserved_usd": "1.0541056",
+  "started_utc": "2026-12-08T06:27:19.331057+00:00",
+  "generation": "gen-1796711239-ud3M2kryvQrvAlEQeU90",
+  "served_model": "stepfun/step-5",
+  "usage": {
+    "prompt_tokens": 987,
+    "completion_tokens": 2048
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 13.392961166333407
+}

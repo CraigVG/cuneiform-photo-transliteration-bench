@@ -1,0 +1,1862 @@
+{
+  "T01be3a8da42b": {
+    "pid": "P143463",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:cb52e6b2-5c28-4eeb-9079-c2b815fddac8/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015555: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/cb52e6b2-5c28-4eeb-9079-c2b815fddac8"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832119",
+    "ypm": "YPM BC 015555",
+    "source": "https://cdli.earth/P143463",
+    "edition": "SAT 2, 0263",
+    "credit": "BC.015555: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "514261e9a89fa62045565cfd73eb0970286e65ff01df313732e0d7b9f017d2b5",
+    "legacy_plate_sha256": "aade73d9beff353260d005452c3d026c14334affa84d538a533552151f63fca8",
+    "plate_rgb_rmse": 0.569545002977523,
+    "crop": [
+      604,
+      344,
+      1241,
+      869
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T06d1ed1412b6": {
+    "pid": "P143320",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:96e6b2fb-3c03-4a5d-b0b4-0e5dd88e78a6/full/!2048,2048/0/default.jpg",
+        "credit": "BC.014763: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/96e6b2fb-3c03-4a5d-b0b4-0e5dd88e78a6"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831327",
+    "ypm": "YPM BC 014763",
+    "source": "https://cdli.earth/P143320",
+    "edition": "SAT 2, 0120",
+    "credit": "BC.014763: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "2ee1a9f209f250320fe74ebe573ddad93b17695d28a9dbd60834fb4da88b371f",
+    "legacy_plate_sha256": "4e1c29e32b11e29a4e20b43273470fcba32541f1dfe9401f928744eaca699a8a",
+    "plate_rgb_rmse": 0.5585072412616211,
+    "crop": [
+      654,
+      366,
+      1110,
+      861
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T0a1e6d274b10": {
+    "pid": "P144296",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:89e0b63f-4869-434c-91ac-8856beb0d920/full/!2048,2048/0/default.jpg",
+        "credit": "BC.016308: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/89e0b63f-4869-434c-91ac-8856beb0d920"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832872",
+    "ypm": "YPM BC 016308",
+    "source": "https://cdli.earth/P144296",
+    "edition": "SAT 2, 1096",
+    "credit": "BC.016308: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "fde78f6bf1a32cca3dd4ad914fc40d3f07ca4b210a0e844f782d07e8d68b5c79",
+    "legacy_plate_sha256": "51ae7801bded741dd8b61903581fe475955ea0e4fc23c334b80b39c02255b50a",
+    "plate_rgb_rmse": 0.5426923382159853,
+    "crop": [
+      617,
+      349,
+      1114,
+      867
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T0a760c14b4ea": {
+    "pid": "P144256",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:6f45192d-4222-4686-87f2-901d3a2c87d8/full/!2048,2048/0/default.jpg",
+        "credit": "BC.016207: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/6f45192d-4222-4686-87f2-901d3a2c87d8"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832771",
+    "ypm": "YPM BC 016207",
+    "source": "https://cdli.earth/P144256",
+    "edition": "SAT 2, 1056",
+    "credit": "BC.016207: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "e7e6b1fdcba0fe1ec9be9720b8536581d05c8115d244d0482f0a41ef865caf0a",
+    "legacy_plate_sha256": "88cdce5e0e339005f5108be486d91741046cfde4efdc3f14e5fd6f17fbd38f29",
+    "plate_rgb_rmse": 0.5712570659665109,
+    "crop": [
+      593,
+      328,
+      1132,
+      869
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T0d782f355405": {
+    "pid": "P144282",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:eea4813e-4f47-4192-ae18-8ccbaf849b9b/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015445: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/eea4813e-4f47-4192-ae18-8ccbaf849b9b"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832009",
+    "ypm": "YPM BC 015445",
+    "source": "https://cdli.earth/P144282",
+    "edition": "SAT 2, 1082",
+    "credit": "BC.015445: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "f7b34f3fd38fb4b018825404f34bcd4e88df5006cffa916ebf86364c60affd25",
+    "legacy_plate_sha256": "3b18bc33b45eac10083dd381af02b7dc351fc7cdb325b50f8afe9ae6be3f5539",
+    "plate_rgb_rmse": 0.5412658773652742,
+    "crop": [
+      604,
+      350,
+      1118,
+      874
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T1571ac5d4bef": {
+    "pid": "P143455",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:577f44cd-ffc8-4202-9bfe-78d9a6e622dc/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015194: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/577f44cd-ffc8-4202-9bfe-78d9a6e622dc"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831758",
+    "ypm": "YPM BC 015194",
+    "source": "https://cdli.earth/P143455",
+    "edition": "SAT 2, 0255",
+    "credit": "BC.015194: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "41e2058b78e459a80bda7a600b571ad0e03536c7c340c209d873d0bdd4da7f0f",
+    "legacy_plate_sha256": "f3ff16226cdac5503672d47e7497d316217576a13f6e355b78e0543c1a8dbe00",
+    "plate_rgb_rmse": 0.5481384215384529,
+    "crop": [
+      614,
+      358,
+      1087,
+      876
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T1793e5cb1969": {
+    "pid": "P143965",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:991eefe0-ece8-4c95-b0eb-e8fceefb8cd1/full/!2048,2048/0/default.jpg",
+        "credit": "BC.023763: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/991eefe0-ece8-4c95-b0eb-e8fceefb8cd1"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1840327",
+    "ypm": "YPM BC 023763",
+    "source": "https://cdli.earth/P143965",
+    "edition": "SAT 2, 0765",
+    "credit": "BC.023763: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "f5d1c9318c026a54a6890a82d49a28761430dcf84f88600983e7f63b41a0047e",
+    "legacy_plate_sha256": "7f9e1370c5718f56dc0b79575e26cd48de7ad8a52fc72fbe9a46acbe95162ba9",
+    "plate_rgb_rmse": 0.6034028936650315,
+    "crop": [
+      593,
+      345,
+      1107,
+      877
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "T1afa62cc4438": {
+    "pid": "P144339",
+    "tier": "A",
+    "split": "dev",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:b0872200-ab0c-47f8-a993-c89a43d696a4/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015195: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/b0872200-ab0c-47f8-a993-c89a43d696a4"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831759",
+    "ypm": "YPM BC 015195",
+    "source": "https://cdli.earth/P144339",
+    "edition": "SAT 2, 1139",
+    "credit": "BC.015195: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "53bbc21450f244ad0e8f10bc66df88d8dfac890a4fe4685c589ca661340523a7",
+    "legacy_plate_sha256": "6149b9481d5c8ba72c5ecc2b2cd02b5b75203029fc45ad04320a56dc6faef3bd",
+    "plate_rgb_rmse": 0.5504348423065167,
+    "crop": [
+      573,
+      319,
+      1017,
+      889
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T1d6119da295a": {
+    "pid": "P143216",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:a1dca7df-6946-4903-9dfa-abd5187c5252/full/!2048,2048/0/default.jpg",
+        "credit": "BC.014870: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/a1dca7df-6946-4903-9dfa-abd5187c5252"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831434",
+    "ypm": "YPM BC 014870",
+    "source": "https://cdli.earth/P143216",
+    "edition": "SAT 2, 0017",
+    "credit": "BC.014870: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "4ffe476269c54c87fb7d25b71d625459ec1b880548746e185b26af527d6eb3da",
+    "legacy_plate_sha256": "27b24e66b582cbac2e8b2b720d4373b029a4e072fa730c779bbe5f6ebe595cd2",
+    "plate_rgb_rmse": 0.5632229150907598,
+    "crop": [
+      580,
+      334,
+      1079,
+      879
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T255b13751712": {
+    "pid": "P143747",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:2b80d0ba-176e-41da-a69f-7627c4ec7297/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015661: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/2b80d0ba-176e-41da-a69f-7627c4ec7297"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832225",
+    "ypm": "YPM BC 015661",
+    "source": "https://cdli.earth/P143747",
+    "edition": "SAT 2, 0547",
+    "credit": "BC.015661: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "5ce1d2827f8c39de6a583a7687fd900cc9ce306a544522be0b68d0b540fddcd5",
+    "legacy_plate_sha256": "15cc932dba3ddcfd0097e383a8c494c0cd8d1332f8feab68f3cb7989a775feb4",
+    "plate_rgb_rmse": 0.5423173175518801,
+    "crop": [
+      542,
+      322,
+      1121,
+      897
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T255ba6d14e67": {
+    "pid": "P144171",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:fe7c6e2f-47a5-4bfb-841d-79008535df21/full/!2048,2048/0/default.jpg",
+        "credit": "BC.014811: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/fe7c6e2f-47a5-4bfb-841d-79008535df21"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831375",
+    "ypm": "YPM BC 014811",
+    "source": "https://cdli.earth/P144171",
+    "edition": "SAT 2, 0971",
+    "credit": "BC.014811: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "726b8d873eb29af60c3629dc978cea180ab4454375b48ded1d8f7aebf261279b",
+    "legacy_plate_sha256": "9501ae0754744025b38ef46d8dcacd41f39bee6455c123fc9f2635b595be38e7",
+    "plate_rgb_rmse": 0.5708295316175107,
+    "crop": [
+      570,
+      335,
+      1133,
+      882
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T2af4c1e6d808": {
+    "pid": "P144025",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:1aa589b5-4e81-4f9d-8f45-be6b9655baed/full/!2048,2048/0/default.jpg",
+        "credit": "BC.022107: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/1aa589b5-4e81-4f9d-8f45-be6b9655baed"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1838671",
+    "ypm": "YPM BC 022107",
+    "source": "https://cdli.earth/P144025",
+    "edition": "SAT 2, 0825",
+    "credit": "BC.022107: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "d4ebeca8526039c784c0452ea449bbe64dc6e87a12d870ff29093714282fc3fe",
+    "legacy_plate_sha256": "2cc0ba82542ace145a1720c17c874eacc556e82007cb53810cf7004a74e1d57a",
+    "plate_rgb_rmse": 0.5563172946185178,
+    "crop": [
+      586,
+      329,
+      1051,
+      876
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "T2bf27ea53356": {
+    "pid": "P143864",
+    "tier": "A",
+    "split": "dev",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:5ebed236-53ad-47c6-8cf9-1601741ed61b/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015607: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/5ebed236-53ad-47c6-8cf9-1601741ed61b"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832171",
+    "ypm": "YPM BC 015607",
+    "source": "https://cdli.earth/P143864",
+    "edition": "SAT 2, 0664",
+    "credit": "BC.015607: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "cc93cfa3c591f3211f8bbebe0ecbab15822d5f0da7f3f944f2c691342cfd2ea9",
+    "legacy_plate_sha256": "0a967133654068f43addfc718c9bbdb19db48320337defe7dd6212464db098fb",
+    "plate_rgb_rmse": 0.5356739816187952,
+    "crop": [
+      575,
+      352,
+      1086,
+      894
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T2e2a0bf890b1": {
+    "pid": "P143671",
+    "tier": "A",
+    "split": "dev",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:2d0502e5-64dc-4b45-a6dc-d7d7f65e0621/full/!2048,2048/0/default.jpg",
+        "credit": "BC.014821: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/2d0502e5-64dc-4b45-a6dc-d7d7f65e0621"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831385",
+    "ypm": "YPM BC 014821",
+    "source": "https://cdli.earth/P143671",
+    "edition": "SAT 2, 0471",
+    "credit": "BC.014821: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "dde7f84dd41774b452b5619e82597d2179403bcfe31666a6c08f4e42bb79ea71",
+    "legacy_plate_sha256": "f0aaaa8b709f86126c8fc688bc0f3895a7c35fe202b37807810eda428afb7335",
+    "plate_rgb_rmse": 0.5502869753213621,
+    "crop": [
+      560,
+      304,
+      1121,
+      876
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T326b5bf863dc": {
+    "pid": "P143361",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:abeb8cd8-b0a7-45c7-a3c5-4216490df6b0/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015138: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/abeb8cd8-b0a7-45c7-a3c5-4216490df6b0"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831702",
+    "ypm": "YPM BC 015138",
+    "source": "https://cdli.earth/P143361",
+    "edition": "SAT 2, 0160",
+    "credit": "BC.015138: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "f7e2c2c612b246fce39ddbf4f60de0b4efc6ef33526c405c762ee57b0ad86caa",
+    "legacy_plate_sha256": "cb8c6c0f63ba63b8b183f0d06de65c2812572af0756fbeac2644c12787e691c1",
+    "plate_rgb_rmse": 0.546949399701045,
+    "crop": [
+      590,
+      358,
+      1068,
+      887
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T351bbcf86c90": {
+    "pid": "P143640",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:54374828-6784-4608-bed6-8af7f4ecfbd4/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015056: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/54374828-6784-4608-bed6-8af7f4ecfbd4"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831620",
+    "ypm": "YPM BC 015056",
+    "source": "https://cdli.earth/P143640",
+    "edition": "SAT 2, 0440",
+    "credit": "BC.015056: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "5089f63eac2b590608b239714c202b1fa9a865be08c26eb3a438e6bb317582b0",
+    "legacy_plate_sha256": "498f1a950b4c9b1e826a415171091790df5167d0086a6c94957c115359fd8849",
+    "plate_rgb_rmse": 0.5696164416736932,
+    "crop": [
+      584,
+      310,
+      1148,
+      866
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T3f069cbb9237": {
+    "pid": "P143442",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:58b5b76f-6dd9-4204-81c3-0d87e2a88d3c/full/!2048,2048/0/default.jpg",
+        "credit": "BC.016338: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/58b5b76f-6dd9-4204-81c3-0d87e2a88d3c"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832902",
+    "ypm": "YPM BC 016338",
+    "source": "https://cdli.earth/P143442",
+    "edition": "SAT 2, 0242",
+    "credit": "BC.016338: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "ce2e3ae4aee9b53be315e51fbdb47eb47126a3982a8a3a71ed5eed49e72db6db",
+    "legacy_plate_sha256": "4854dd5eabe01af8a35ba8fd60145810ada948690c8bed8cad71f22574a5ea50",
+    "plate_rgb_rmse": 0.5818433351570392,
+    "crop": [
+      564,
+      327,
+      1114,
+      887
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "T3fef46ed1872": {
+    "pid": "P143743",
+    "tier": "A",
+    "split": "dev",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:4ddeeeff-1fa0-41ba-97ae-ea330054d755/full/!2048,2048/0/default.jpg",
+        "credit": "BC.016423: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/4ddeeeff-1fa0-41ba-97ae-ea330054d755"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832987",
+    "ypm": "YPM BC 016423",
+    "source": "https://cdli.earth/P143743",
+    "edition": "SAT 2, 0543",
+    "credit": "BC.016423: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "f7eec861e87151342fbf6c468f60eed19796fb0080405e49e673456edc1f215e",
+    "legacy_plate_sha256": "a80909a397efbc006324dbea1a0f38ddafefd0905480ce90ad8168bfe1657df1",
+    "plate_rgb_rmse": 0.5426173548182918,
+    "crop": [
+      511,
+      304,
+      1091,
+      902
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T43003f060fc7": {
+    "pid": "P144099",
+    "tier": "A",
+    "split": "dev",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:29e1ab8c-0fc9-4a7d-8364-2634452bb6e3/full/!2048,2048/0/default.jpg",
+        "credit": "BC.026557: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/29e1ab8c-0fc9-4a7d-8364-2634452bb6e3"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1843121",
+    "ypm": "YPM BC 026557",
+    "source": "https://cdli.earth/P144099",
+    "edition": "SAT 2, 0899",
+    "credit": "BC.026557: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "2d1fc0f955e170866f654795cc2ac81945e6ade625838a5edcf047cf1fb1f6f1",
+    "legacy_plate_sha256": "98b109ee9fe16483c88e8974aa6ffd1ca4734c5c697a84a47d1dfffd1cdb739a",
+    "plate_rgb_rmse": 0.585051413339033,
+    "crop": [
+      527,
+      304,
+      1097,
+      894
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "T4a031d650b68": {
+    "pid": "P143376",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:8e5734d5-7fad-4bb4-8a88-4b2f4d86a2ff/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015788: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/8e5734d5-7fad-4bb4-8a88-4b2f4d86a2ff"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832352",
+    "ypm": "YPM BC 015788",
+    "source": "https://cdli.earth/P143376",
+    "edition": "SAT 2, 0175",
+    "credit": "BC.015788: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "8dbc43774aed38545c5b37115572513445c6c8b2faaf1c0d7cfd5fc6976c6f77",
+    "legacy_plate_sha256": "fb8a4dfaee02ddbae339c0ac7483fb04e286531848eb9d53aa742e3fff807c6c",
+    "plate_rgb_rmse": 0.5214319476611178,
+    "crop": [
+      555,
+      311,
+      1135,
+      884
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T4b5da5f6d358": {
+    "pid": "P143568",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:a5c46fb4-4763-4519-af16-03cdaa0d1803/full/!2048,2048/0/default.jpg",
+        "credit": "BC.014855: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/a5c46fb4-4763-4519-af16-03cdaa0d1803"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831419",
+    "ypm": "YPM BC 014855",
+    "source": "https://cdli.earth/P143568",
+    "edition": "SAT 2, 0368",
+    "credit": "BC.014855: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "dd719adc22a458be5ba0be1471640689d3bb4dd5a5a93c9b5c6afc3d59b6186f",
+    "legacy_plate_sha256": "b7c908ceadd0626ec8dd5cb6877f036c54f30e598e2ab390c82fbe464e90d44c",
+    "plate_rgb_rmse": 0.5536779251439113,
+    "crop": [
+      562,
+      324,
+      1016,
+      889
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T4d031a9f6a5c": {
+    "pid": "P143453",
+    "tier": "A",
+    "split": "dev",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:602d0dbf-f0f4-4d97-b8f1-924918893980/full/!2048,2048/0/default.jpg",
+        "credit": "BC.026488: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/602d0dbf-f0f4-4d97-b8f1-924918893980"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1843052",
+    "ypm": "YPM BC 026488",
+    "source": "https://cdli.earth/P143453",
+    "edition": "SAT 2, 0253",
+    "credit": "BC.026488: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "39fa9cedc9a5a30d6f5655602eb105212d4d7dde781126539efc17e195a54873",
+    "legacy_plate_sha256": "98681c725ad49701a233ed51e699b126323b563505988d7f402f6ffdd25292bc",
+    "plate_rgb_rmse": 0.537266785645952,
+    "crop": [
+      551,
+      322,
+      1136,
+      892
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "T505b3cec055c": {
+    "pid": "P143735",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:8e5f6180-8a63-4681-a895-a53a55338f48/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015183: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/8e5f6180-8a63-4681-a895-a53a55338f48"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831747",
+    "ypm": "YPM BC 015183",
+    "source": "https://cdli.earth/P143735",
+    "edition": "SAT 2, 0535",
+    "credit": "BC.015183: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "6b317e5bfcad1ffdade6fd127b2a637caba67f3e8fbda2b489d51e42a2c39ed2",
+    "legacy_plate_sha256": "05df9044c6c29ed63d4eaf6aec740aecaebe3ece08c7f291dd97b978681a41f6",
+    "plate_rgb_rmse": 0.5545591107282133,
+    "crop": [
+      621,
+      343,
+      1154,
+      863
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T52ab9fbfa077": {
+    "pid": "P144150",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:fae8917b-aa2f-4812-a24d-f7c65c58371e/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015759: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/fae8917b-aa2f-4812-a24d-f7c65c58371e"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832323",
+    "ypm": "YPM BC 015759",
+    "source": "https://cdli.earth/P144150",
+    "edition": "SAT 2, 0950",
+    "credit": "BC.015759: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "26005e39fdf7867bdef93351037f67fc5265f8f3c02090c16ca3bb8a1d76d1f1",
+    "legacy_plate_sha256": "b45dd402606867010d2502005a79dc63b69614466d501b7e5d8d0b69bf6b0dd2",
+    "plate_rgb_rmse": 0.5226011664421222,
+    "crop": [
+      547,
+      304,
+      1109,
+      887
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T5c0769abdb46": {
+    "pid": "P143350",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:0277fc83-0d5b-44d3-baf6-f333068e1c89/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015238: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/0277fc83-0d5b-44d3-baf6-f333068e1c89"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831802",
+    "ypm": "YPM BC 015238",
+    "source": "https://cdli.earth/P143350",
+    "edition": "SAT 2, 0149",
+    "credit": "BC.015238: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "804d1ccad2b7c89f938e2eeb8ad647580aa2028871f576742d289a7f5182475f",
+    "legacy_plate_sha256": "37f124648d9439a49271d2cf3731652771ddd52f7e8bea05e63635905feefdeb",
+    "plate_rgb_rmse": 0.538401617831274,
+    "crop": [
+      601,
+      339,
+      1160,
+      867
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T5d44802acfd4": {
+    "pid": "P143647",
+    "tier": "A",
+    "split": "dev",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:a3599ca5-12a8-4331-a3ff-2b9a28a75863/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015321: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/a3599ca5-12a8-4331-a3ff-2b9a28a75863"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831885",
+    "ypm": "YPM BC 015321",
+    "source": "https://cdli.earth/P143647",
+    "edition": "SAT 2, 0447",
+    "credit": "BC.015321: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "1a6cd0d04a6a18d54caaa348aa5300012f8eda64388f89a0bdbbab3f9460519b",
+    "legacy_plate_sha256": "2ccb437f453d8b32b2d0eaa6d676de0ac09e2917e3472fccbe2865b45f1c18b4",
+    "plate_rgb_rmse": 0.548212649776526,
+    "crop": [
+      558,
+      322,
+      1126,
+      884
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T5e862f29fb07": {
+    "pid": "P143730",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:f930c358-422a-4509-bdbd-7a8a32641fa1/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015623: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/f930c358-422a-4509-bdbd-7a8a32641fa1"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832187",
+    "ypm": "YPM BC 015623",
+    "source": "https://cdli.earth/P143730",
+    "edition": "SAT 2, 0530",
+    "credit": "BC.015623: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "7005bb2f26fe84f775c08185e9a70f093485358002fd6d5b8ee4082e78e9cc27",
+    "legacy_plate_sha256": "65385b2c7a2d0f672d3ffc38975fe9ebc14ec997e3c310e36b7bf7f4b633c645",
+    "plate_rgb_rmse": 0.5412658773652742,
+    "crop": [
+      532,
+      306,
+      1104,
+      892
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T5fab946e6801": {
+    "pid": "P143381",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:cae6a2e9-afde-47fa-9763-a33367363e58/full/!2048,2048/0/default.jpg",
+        "credit": "BC.016502: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/cae6a2e9-afde-47fa-9763-a33367363e58"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1833066",
+    "ypm": "YPM BC 016502",
+    "source": "https://cdli.earth/P143381",
+    "edition": "SAT 2, 0180",
+    "credit": "BC.016502: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "8b9930bef998fa5d758629fc3665ae8bb022c57107e8e216ef6231823f5c9154",
+    "legacy_plate_sha256": "d516b4eb9f985d01a7900c1682376f1a8e0fdfed05401c72f395820411d7b689",
+    "plate_rgb_rmse": 0.52562896352053,
+    "crop": [
+      547,
+      335,
+      1127,
+      899
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T62ba38945f3f": {
+    "pid": "P143961",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:cfffd12d-4d11-45a5-8166-283902e2f665/full/!2048,2048/0/default.jpg",
+        "credit": "BC.016068: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/cfffd12d-4d11-45a5-8166-283902e2f665"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832632",
+    "ypm": "YPM BC 016068",
+    "source": "https://cdli.earth/P143961",
+    "edition": "SAT 2, 0761",
+    "credit": "BC.016068: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "80c81765e857ac27aa7fdd42188a7a7b474f03484a96e0feedcf867df48a4446",
+    "legacy_plate_sha256": "e8da01d59fd0ad37b2dbd37363c5fd979869ddf0290a919028366d0560279c8d",
+    "plate_rgb_rmse": 0.5157039081036068,
+    "crop": [
+      422,
+      255,
+      868,
+      930
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T632675fa8894": {
+    "pid": "P143227",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:d3e58bd3-7a06-4846-a3a5-b2ae199b124e/full/!2048,2048/0/default.jpg",
+        "credit": "BC.016210: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/d3e58bd3-7a06-4846-a3a5-b2ae199b124e"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832774",
+    "ypm": "YPM BC 016210",
+    "source": "https://cdli.earth/P143227",
+    "edition": "SAT 2, 0028",
+    "credit": "BC.016210: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "4ff0f2b0845a0ccbd1d7f8b268f85bb0aa33b53d04339a24867f56231035c042",
+    "legacy_plate_sha256": "36f8fb7e61b09d9c6ba6484b94591ce81b7258a2ba9841e161536383f96e2811",
+    "plate_rgb_rmse": 0.5227568646926918,
+    "crop": [
+      593,
+      325,
+      1075,
+      869
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T67d8051ed29a": {
+    "pid": "P143862",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:645df51d-1c45-40fb-935a-6a5fcbce9395/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015456: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/645df51d-1c45-40fb-935a-6a5fcbce9395"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832020",
+    "ypm": "YPM BC 015456",
+    "source": "https://cdli.earth/P143862",
+    "edition": "SAT 2, 0662",
+    "credit": "BC.015456: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "c63ef701ba843e6cf833b7bd45e5126d75575ba98a3265b275b7fe62cb0108ec",
+    "legacy_plate_sha256": "7019095002efce20feb66388e1f2b335b77f1f4efddde378be66365ebf200641",
+    "plate_rgb_rmse": 0.5408146343711493,
+    "crop": [
+      611,
+      350,
+      1063,
+      876
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T7341ecca1e7f": {
+    "pid": "P143393",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:d200c66d-20d3-46d4-a04b-8f396d36a3f7/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015440: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/d200c66d-20d3-46d4-a04b-8f396d36a3f7"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832004",
+    "ypm": "YPM BC 015440",
+    "source": "https://cdli.earth/P143393",
+    "edition": "SAT 2, 0192",
+    "credit": "BC.015440: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "ed25f18b7c88851916526e17979a1441509126d39a4081caa900f710a4f9a292",
+    "legacy_plate_sha256": "58e7843dc75c4e0f316d21c78961fb30141a345085362e8d13e0b4a6eaaf9667",
+    "plate_rgb_rmse": 0.5618485811364126,
+    "crop": [
+      625,
+      359,
+      1115,
+      872
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T73a9dfca134c": {
+    "pid": "P143401",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:17bfaa02-f615-437b-b263-60b53bfc62d1/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015123: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/17bfaa02-f615-437b-b263-60b53bfc62d1"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831687",
+    "ypm": "YPM BC 015123",
+    "source": "https://cdli.earth/P143401",
+    "edition": "SAT 2, 0200",
+    "credit": "BC.015123: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "21cd5bfa136a44fe14a4a4c5924a5b2c45e5142d7329c04df8b9ae41e4ab1d12",
+    "legacy_plate_sha256": "6125e6f5d110f9291926f69ffb2136e1cac76c048e9a50feacce69bc79907378",
+    "plate_rgb_rmse": 0.5395340630658395,
+    "crop": [
+      649,
+      360,
+      1193,
+      855
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T7f71fdeaaced": {
+    "pid": "P144351",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:27092882-9a22-4e67-9af4-b52343c965d1/full/!2048,2048/0/default.jpg",
+        "credit": "BC.016265: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/27092882-9a22-4e67-9af4-b52343c965d1"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832829",
+    "ypm": "YPM BC 016265",
+    "source": "https://cdli.earth/P144351",
+    "edition": "SAT 2, 1151",
+    "credit": "BC.016265: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "64fda7f8ca0e9fa9bfac6003c310d59e69f253fec420c9501fbcda90e00d58b7",
+    "legacy_plate_sha256": "589f22d0bfb3c36cabdc1063b682f32057d3448088f6e21793abcaefc2e72c41",
+    "plate_rgb_rmse": 0.5477671294674408,
+    "crop": [
+      529,
+      296,
+      1035,
+      889
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T816ca6fe7be8": {
+    "pid": "P143783",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:8675718a-22a7-4f14-94f3-2be11713371b/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015124: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/8675718a-22a7-4f14-94f3-2be11713371b"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831688",
+    "ypm": "YPM BC 015124",
+    "source": "https://cdli.earth/P143783",
+    "edition": "SAT 2, 0583",
+    "credit": "BC.015124: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "c5aaeb710f297a8829f6a179fe8d9dbee45efef51d00b80b105c3bb5db3f163d",
+    "legacy_plate_sha256": "7356609651edef80f79aafdf063280a0dfe3f20182cde0bcb41cedd792637242",
+    "plate_rgb_rmse": 0.5448623679425842,
+    "crop": [
+      583,
+      337,
+      1146,
+      879
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T82f08ff289c5": {
+    "pid": "P143994",
+    "tier": "A",
+    "split": "dev",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:dcd25acc-9c6c-4d6c-8af6-bae27d2edcda/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015409: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/dcd25acc-9c6c-4d6c-8af6-bae27d2edcda"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831973",
+    "ypm": "YPM BC 015409",
+    "source": "https://cdli.earth/P143994",
+    "edition": "SAT 2, 0794",
+    "credit": "BC.015409: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "9c597c0db67a261086d458d459a6236c29c1f4bd20bcc78509361f23c4cfce17",
+    "legacy_plate_sha256": "a7ed96475036499b65f3b7ff21fe05066d8d413b35af8755bed737a85722b58d",
+    "plate_rgb_rmse": 0.5631506653418781,
+    "crop": [
+      583,
+      332,
+      1059,
+      876
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "T8d5a763f722e": {
+    "pid": "P143892",
+    "tier": "A",
+    "split": "dev",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:afaae3fa-48b0-4999-994c-bdf808c9046a/full/!2048,2048/0/default.jpg",
+        "credit": "BC.026434: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/afaae3fa-48b0-4999-994c-bdf808c9046a"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1842998",
+    "ypm": "YPM BC 026434",
+    "source": "https://cdli.earth/P143892",
+    "edition": "SAT 2, 0692",
+    "credit": "BC.026434: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "cf17a79e09eddfb83306ce6102309bd237a6c1bafaad25feee5cfbb35adf8c59",
+    "legacy_plate_sha256": "dfe087a74f545059b255c2dd26250ccd61b593d9b22442e44bbdba8ca9a003a4",
+    "plate_rgb_rmse": 0.5824025311872651,
+    "crop": [
+      536,
+      309,
+      1116,
+      892
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "T91ccb96dcd72": {
+    "pid": "P143387",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:d5f83e3e-4a72-491e-81f7-6d14d902d16b/full/!2048,2048/0/default.jpg",
+        "credit": "BC.024348: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/d5f83e3e-4a72-491e-81f7-6d14d902d16b"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1840912",
+    "ypm": "YPM BC 024348",
+    "source": "https://cdli.earth/P143387",
+    "edition": "SAT 2, 0186",
+    "credit": "BC.024348: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "1877d9d1e41e06ae826e13c5c5539757c0aef1056f3f694b78b98c5c929ee092",
+    "legacy_plate_sha256": "533c106038986f97ebd792580276a5a99de3c9bc3f1bbb62ef195e89cd734b3e",
+    "plate_rgb_rmse": 0.5674693686667149,
+    "crop": [
+      636,
+      378,
+      1091,
+      874
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "T96cfbdf0ec25": {
+    "pid": "P144180",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:60e3cd40-ec79-483f-8d32-946bed20e684/full/!2048,2048/0/default.jpg",
+        "credit": "BC.022192: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/60e3cd40-ec79-483f-8d32-946bed20e684"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1838756",
+    "ypm": "YPM BC 022192",
+    "source": "https://cdli.earth/P144180",
+    "edition": "SAT 2, 0980",
+    "credit": "BC.022192: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "f7310712c553d9442f2f706906779e45efc7bfea3e8caf060634966113538af3",
+    "legacy_plate_sha256": "b0074d6bdbbcd3aa4d734bf79005fca6c2c984c5fc2e54e17649cf1d4c92ab4f",
+    "plate_rgb_rmse": 0.5587257638293286,
+    "crop": [
+      617,
+      345,
+      1107,
+      861
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "T9de03e7bfa8b": {
+    "pid": "P143742",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:cf6d4505-f4db-4b99-899e-6c0f2514d1c4/full/!2048,2048/0/default.jpg",
+        "credit": "BC.014973: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/cf6d4505-f4db-4b99-899e-6c0f2514d1c4"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831537",
+    "ypm": "YPM BC 014973",
+    "source": "https://cdli.earth/P143742",
+    "edition": "SAT 2, 0542",
+    "credit": "BC.014973: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "67839b22c3f47b01725ec46b8a35ddaa64e16c7e68ccb4f20d12aac370114369",
+    "legacy_plate_sha256": "3b232b55f25f82c39ab5e8a1da379ebf16494f7f1620f29bd5c8ae10578bd53d",
+    "plate_rgb_rmse": 0.5154671475548498,
+    "crop": [
+      447,
+      276,
+      898,
+      925
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Tac9065762d82": {
+    "pid": "P144220",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:ff8854a0-3c68-4141-8a29-699210ce879b/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015425: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/ff8854a0-3c68-4141-8a29-699210ce879b"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831989",
+    "ypm": "YPM BC 015425",
+    "source": "https://cdli.earth/P144220",
+    "edition": "SAT 2, 1020",
+    "credit": "BC.015425: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "d0e48a6a79a22957b8dc81a58967746632d45ea0e1846ed40b1addf496216f3e",
+    "legacy_plate_sha256": "ad0ce724ab93a9968d71199e7c23b57a669290d2dd24de43c5aaa141b8067dcd",
+    "plate_rgb_rmse": 0.5449370424263094,
+    "crop": [
+      641,
+      357,
+      1080,
+      861
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Taf634473b460": {
+    "pid": "P144176",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:a3970f62-d7be-4190-b2a4-6c57b5d8e86c/full/!2048,2048/0/default.jpg",
+        "credit": "BC.023797: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/a3970f62-d7be-4190-b2a4-6c57b5d8e86c"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1840361",
+    "ypm": "YPM BC 023797",
+    "source": "https://cdli.earth/P144176",
+    "edition": "SAT 2, 0976",
+    "credit": "BC.023797: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "b6bab1526ab07405a07b4b97241f93015b68e45986137a97c5ffaff6f1af84b9",
+    "legacy_plate_sha256": "aa21fd5abcd3c900f8be1f917953e286317107239e259e0a620711e9e0dd64f0",
+    "plate_rgb_rmse": 0.623370271020095,
+    "crop": [
+      557,
+      301,
+      1117,
+      871
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Tb12aea18dafe": {
+    "pid": "P143850",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:38912e78-f7ec-42cb-8514-b3e427f3ce88/full/!2048,2048/0/default.jpg",
+        "credit": "BC.016456: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/38912e78-f7ec-42cb-8514-b3e427f3ce88"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1833020",
+    "ypm": "YPM BC 016456",
+    "source": "https://cdli.earth/P143850",
+    "edition": "SAT 2, 0650",
+    "credit": "BC.016456: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "326e23fafde5f5b25411a6e362d026a7716a314bb1a864496b77e9c70f0b0dec",
+    "legacy_plate_sha256": "c11b1e5e1bb6df9349a1a7da043c7c9a1183ac7a038378775283d99e18ba2cee",
+    "plate_rgb_rmse": 0.5683291712335379,
+    "crop": [
+      536,
+      304,
+      1114,
+      887
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "Tb6a1bb04d596": {
+    "pid": "P143457",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:e3f8ba4c-69ad-4586-8fe0-fbb8dd51c4ff/full/!2048,2048/0/default.jpg",
+        "credit": "BC.025663: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/e3f8ba4c-69ad-4586-8fe0-fbb8dd51c4ff"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1842227",
+    "ypm": "YPM BC 025663",
+    "source": "https://cdli.earth/P143457",
+    "edition": "SAT 2, 0257",
+    "credit": "BC.025663: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "83c669d114195d345ff36895243422e80d24376a8ed02e25ab1b9fdd382f320e",
+    "legacy_plate_sha256": "b7774102c1202734847f32e3d7eda73d57d4c20642e46a56c9dbe5ddf31734c8",
+    "plate_rgb_rmse": 0.5736737422089319,
+    "crop": [
+      606,
+      344,
+      1171,
+      869
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "Tbcced6ac3854": {
+    "pid": "P143913",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:3721d7f1-22d6-4583-b185-2c2cce46e79d/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015511: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/3721d7f1-22d6-4583-b185-2c2cce46e79d"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832075",
+    "ypm": "YPM BC 015511",
+    "source": "https://cdli.earth/P143913",
+    "edition": "SAT 2, 0713",
+    "credit": "BC.015511: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "d1226a2bd6c7912f2001f41a46418b90368f43091754b236b4fc978b4910a0c6",
+    "legacy_plate_sha256": "99a89d0a6e1d21a3c08fc8bffa8d0b660e9cb5f7157eb183ef24591962f97f26",
+    "plate_rgb_rmse": 0.5640891902734295,
+    "crop": [
+      570,
+      324,
+      1151,
+      884
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Tc0afd3d05ab7": {
+    "pid": "P143460",
+    "tier": "A",
+    "split": "dev",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:86ed7294-ab65-4cbb-a07c-fe87fb6c7997/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015649: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/86ed7294-ab65-4cbb-a07c-fe87fb6c7997"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832213",
+    "ypm": "YPM BC 015649",
+    "source": "https://cdli.earth/P143460",
+    "edition": "SAT 2, 0260",
+    "credit": "BC.015649: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "b600d0b280012494cb2a70fbb494959dd28c687e1f09297e07792eb5316986ef",
+    "legacy_plate_sha256": "3c5ba83e91d1454ae850a9884c0735544170c62e57d3eda50ae78f6cc5c51db9",
+    "plate_rgb_rmse": 0.5275607192541917,
+    "crop": [
+      580,
+      342,
+      1171,
+      887
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Tc67f3f16b6e8": {
+    "pid": "P143944",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:a5545f9b-13aa-4e2f-ba85-6bb50ca78ace/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015427: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/a5545f9b-13aa-4e2f-ba85-6bb50ca78ace"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831991",
+    "ypm": "YPM BC 015427",
+    "source": "https://cdli.earth/P143944",
+    "edition": "SAT 2, 0744",
+    "credit": "BC.015427: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "c733ea725843851150e4b9422978b2b8e3fc437864bec9c487e74f8928f7ef04",
+    "legacy_plate_sha256": "4e2e00ab7e811c381a1f3d2db9977fe24a8984515231bb04f3f0dd6beb0a79aa",
+    "plate_rgb_rmse": 0.5358258812338202,
+    "crop": [
+      604,
+      350,
+      1049,
+      877
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Tc6a6b102a955": {
+    "pid": "P143789",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:8fe1507b-5ee6-4859-89e0-5842c2d1864c/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015203: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/8fe1507b-5ee6-4859-89e0-5842c2d1864c"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831767",
+    "ypm": "YPM BC 015203",
+    "source": "https://cdli.earth/P143789",
+    "edition": "SAT 2, 0589",
+    "credit": "BC.015203: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "f9381522767a147e9d541cb64de9d1aabc9798a0cd21346dd624da5829c3eccc",
+    "legacy_plate_sha256": "6ac44e3dc2542663fcd2039c4ede98fe3c61457ac00e10032b8c1dbbfe4d1144",
+    "plate_rgb_rmse": 0.5563172946185178,
+    "crop": [
+      609,
+      336,
+      1145,
+      867
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Tc8b023b5c0e4": {
+    "pid": "P143302",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:92f62918-3b96-40da-a740-46200bde6afb/full/!2048,2048/0/default.jpg",
+        "credit": "BC.014746: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/92f62918-3b96-40da-a740-46200bde6afb"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831310",
+    "ypm": "YPM BC 014746",
+    "source": "https://cdli.earth/P143302",
+    "edition": "SAT 2, 0103",
+    "credit": "BC.014746: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "aec22fb1686b7ffc3b12e48bdad2b2649b965958682a3fac38e48f457677fbed",
+    "legacy_plate_sha256": "3bd327f3a25087c38509a35dc7402c5acedf21104f6ed31b0a68e4c50c93e13b",
+    "plate_rgb_rmse": 0.537418235059995,
+    "crop": [
+      658,
+      375,
+      1117,
+      856
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Tc997454d8301": {
+    "pid": "P143413",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:46674cc7-6611-4d16-8f18-bd732382106c/full/!2048,2048/0/default.jpg",
+        "credit": "BC.022227: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/46674cc7-6611-4d16-8f18-bd732382106c"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1838791",
+    "ypm": "YPM BC 022227",
+    "source": "https://cdli.earth/P143413",
+    "edition": "SAT 2, 0212",
+    "credit": "BC.022227: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "4236aa70cda13e34e4e20504133d0a82aa23cdfffd91c4a97c76d49aa4138f2f",
+    "legacy_plate_sha256": "155eeddd259339d402727a5cd1edac17059550163a0afa407ff3aeeb47d48aaf",
+    "plate_rgb_rmse": 0.534685582258396,
+    "crop": [
+      683,
+      393,
+      1134,
+      855
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "Tcacd6ed5505a": {
+    "pid": "P143382",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:7211883c-093e-4c43-9aff-1f488d1e3049/full/!2048,2048/0/default.jpg",
+        "credit": "BC.025674: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/7211883c-093e-4c43-9aff-1f488d1e3049"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1842238",
+    "ypm": "YPM BC 025674",
+    "source": "https://cdli.earth/P143382",
+    "edition": "SAT 2, 0181",
+    "credit": "BC.025674: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "1a5efc4a2b2ee8268c1ed12074c406d5935d6ee61c9fa49139104eda6c7158e0",
+    "legacy_plate_sha256": "f0453872090bd71475329df9e84b4629c02d247945b66c3405b8b9f7f181b5be",
+    "plate_rgb_rmse": 0.5088730911697598,
+    "crop": [
+      575,
+      332,
+      1106,
+      882
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Tce6f3ac58fde": {
+    "pid": "P143651",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:0feffaa2-8b4c-42ef-b55d-8aea37bd122f/full/!2048,2048/0/default.jpg",
+        "credit": "BC.023034: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/0feffaa2-8b4c-42ef-b55d-8aea37bd122f"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1839598",
+    "ypm": "YPM BC 023034",
+    "source": "https://cdli.earth/P143651",
+    "edition": "SAT 2, 0451",
+    "credit": "BC.023034: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "51f2820f2e35084be480af93b49679e8e535cd25680d5c75aba5f7ebb144196a",
+    "legacy_plate_sha256": "d6666147f4628a7cbaed1eff443e859a4108f80a326eaa1f4b7a809b5fc5c6fb",
+    "plate_rgb_rmse": 0.5538983529643925,
+    "crop": [
+      614,
+      355,
+      1130,
+      879
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "Tceedba96a64b": {
+    "pid": "P143446",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:0b8ec795-cd8e-4695-bf53-dfbe88adb5a9/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015101: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/0b8ec795-cd8e-4695-bf53-dfbe88adb5a9"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831665",
+    "ypm": "YPM BC 015101",
+    "source": "https://cdli.earth/P143446",
+    "edition": "SAT 2, 0246",
+    "credit": "BC.015101: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "21d293b79b2cf54fee686ecccfbd73a9bc7d367104345126dccc4a2f1e6d1319",
+    "legacy_plate_sha256": "edc8fe8b8253d95ab7fe2ea5864dbed23fe08156419390039fed212f848dae1c",
+    "plate_rgb_rmse": 0.5587985856952395,
+    "crop": [
+      565,
+      306,
+      1176,
+      876
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Td350e2d467b7": {
+    "pid": "P144313",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:7251585d-8323-4d34-83f6-8293e88a6196/full/!2048,2048/0/default.jpg",
+        "credit": "BC.025022: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/7251585d-8323-4d34-83f6-8293e88a6196"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1841586",
+    "ypm": "YPM BC 025022",
+    "source": "https://cdli.earth/P144313",
+    "edition": "SAT 2, 1113",
+    "credit": "BC.025022: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "160185ac0fb4cbeb7f8894a24384e852b2fe823af16610774756c652fcdf7532",
+    "legacy_plate_sha256": "a05c91120e5a458f61d5a741552eda5cc5b76f716a3351f70d746b10260fac5d",
+    "plate_rgb_rmse": 0.5344572305152209,
+    "crop": [
+      637,
+      351,
+      1121,
+      860
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "Te0afcf28c143": {
+    "pid": "P143223",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:4779935c-20ad-4e7b-be71-380603ab9d9a/full/!2048,2048/0/default.jpg",
+        "credit": "BC.016355: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/4779935c-20ad-4e7b-be71-380603ab9d9a"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832919",
+    "ypm": "YPM BC 016355",
+    "source": "https://cdli.earth/P143223",
+    "edition": "SAT 2, 0024",
+    "credit": "BC.016355: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "f4243f65cb237023f13c4fc47219f7e52bc58c024758f45bb519a00afafb0706",
+    "legacy_plate_sha256": "42bc98a1de5038c217e57b3c8121f31dbde9e84e08eb1bd449aff528de06dc56",
+    "plate_rgb_rmse": 0.546875,
+    "crop": [
+      621,
+      348,
+      1088,
+      871
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Te1559900e870": {
+    "pid": "P143336",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:2f295af8-f5fc-47d9-ad69-aaf7208cd2b1/full/!2048,2048/0/default.jpg",
+        "credit": "BC.016156: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/2f295af8-f5fc-47d9-ad69-aaf7208cd2b1"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832720",
+    "ypm": "YPM BC 016156",
+    "source": "https://cdli.earth/P143336",
+    "edition": "SAT 2, 0135",
+    "credit": "BC.016156: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "c006dd3ff5cd9ddc601b08224f0a20bb7ceece7e4ad9438891a625ca4daf47b2",
+    "legacy_plate_sha256": "5321858d1492a33f6b0a54daea1e464772c3881f31c617ddb0c1467be8dce3d5",
+    "plate_rgb_rmse": 0.5571943061371559,
+    "crop": [
+      580,
+      323,
+      1127,
+      872
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Tf153f19f3c2a": {
+    "pid": "P144307",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:56cd399c-cde2-4612-ada0-13de767d7363/full/!2048,2048/0/default.jpg",
+        "credit": "BC.023033: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/56cd399c-cde2-4612-ada0-13de767d7363"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1839597",
+    "ypm": "YPM BC 023033",
+    "source": "https://cdli.earth/P144307",
+    "edition": "SAT 2, 1107",
+    "credit": "BC.023033: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "e58cb54abf19ac9d478546f256739caa845329ee334c11080123f80ff1b5f3f2",
+    "legacy_plate_sha256": "101c759448576a83e58e93920be6bc70c8b47382c653cfda4f37f2a5b5742eb5",
+    "plate_rgb_rmse": 0.5563172946185178,
+    "crop": [
+      600,
+      340,
+      1091,
+      871
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "Tf2ba2c6a0e32": {
+    "pid": "P144188",
+    "tier": "A",
+    "split": "dev",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:2d02dc05-2700-4e52-8b51-d8ec7b480853/full/!2048,2048/0/default.jpg",
+        "credit": "BC.026537: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/2d02dc05-2700-4e52-8b51-d8ec7b480853"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1843101",
+    "ypm": "YPM BC 026537",
+    "source": "https://cdli.earth/P144188",
+    "edition": "SAT 2, 0988",
+    "credit": "BC.026537: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "07838f21e084cc989f999086b086252409275a0f0753a57d7975dd3aef44d427",
+    "legacy_plate_sha256": "464cb8f52017a754048a70edc7ca2815616fa689dc71662d07ca4ea7f1d4c691",
+    "plate_rgb_rmse": 0.6018499042881594,
+    "crop": [
+      570,
+      334,
+      1123,
+      884
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "cdlistaff"
+  },
+  "Tf71568b9be18": {
+    "pid": "P143399",
+    "tier": "A",
+    "split": "dev",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:7774858d-4b13-4c28-a4a6-de2c7b750de5/full/!2048,2048/0/default.jpg",
+        "credit": "BC.015837: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/7774858d-4b13-4c28-a4a6-de2c7b750de5"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832401",
+    "ypm": "YPM BC 015837",
+    "source": "https://cdli.earth/P143399",
+    "edition": "SAT 2, 0198",
+    "credit": "BC.015837: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "c1dcf1f928565b1fbded8fd1962ed4b09d625c01e2605caf45f561b925d61e9c",
+    "legacy_plate_sha256": "6d07b9bda779c611cc0b7dd7dd994d41eb4e0a31e3f443ce88f4f752ec452a97",
+    "plate_rgb_rmse": 0.579039254570304,
+    "crop": [
+      591,
+      350,
+      1207,
+      879
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  },
+  "Tfbfead8b54d0": {
+    "pid": "P143808",
+    "tier": "A",
+    "split": "test",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:42cc80dc-366a-4a8b-b88a-206ffef26d21/full/!2048,2048/0/default.jpg",
+        "credit": "BC.016114: (photo by Wagensonner, K., 2021)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/42cc80dc-366a-4a8b-b88a-206ffef26d21"
+      }
+    ],
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1832678",
+    "ypm": "YPM BC 016114",
+    "source": "https://cdli.earth/P143808",
+    "edition": "SAT 2, 0608",
+    "credit": "BC.016114: (photo by Wagensonner, K., 2021)",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_photo_sha256": "7f773907fc9adccb74544639a1ef9b86e4b78962bddf7d031d8b2ef42e28c3a5",
+    "legacy_plate_sha256": "9ad8144b870ccf6e52664af256a42fae9d41c033173ecdd6a5a50f06b482488e",
+    "plate_rgb_rmse": 0.5099115272525225,
+    "crop": [
+      455,
+      268,
+      917,
+      917
+    ],
+    "text_terms": "https://cdli.earth/terms-of-use",
+    "atf_url": "https://media.githubusercontent.com/media/cdli-gh/data/d66b12b065af39a57d640576b4c7e098db5dac7f/cdliatf_unblocked.atf",
+    "editor": "Sigrist, Marcel"
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "T1c9beeefc9bc": {
+    "pid": "P286174",
+    "bc": 14673,
+    "tier": "C",
+    "genre": "Literary",
+    "period": "Middle Hittite (ca. 1500-1100 BC)",
+    "museum": "NBC 11827",
+    "title": "HFAC 023",
+    "publication": [
+      "Gerfrid Müller",
+      "Doris Prechel",
+      "Elisabeth Rieken",
+      "Daniel Schwemer"
+    ],
+    "source": "https://cdli.earth/P286174",
+    "atf_url": "https://doi.org/10.5281/zenodo.24373727#TLHbasisONLINE25_1_ZENODO_Beta_04/CTH 409_XML_BESRIT/HFAC 23.xml",
+    "text_license": "CC-BY-4.0",
+    "text_terms": "https://creativecommons.org/licenses/by/4.0/",
+    "condition": " ",
+    "catalog_url": "https://cdli.earth/P286174",
+    "atf_sha256": "7999614e4cb40864b91296521ce80ec04707bf3eb78d8e7e04a363686fa2b645",
+    "ypm": "YPM BC 014673",
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831237",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "label": "Tablet fragment. SAL.$U.GI ritual; CTH 760.I. Hittite. Clay.",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:d938143d-0f7a-4021-8f97-3c0a15489afe/full/!2048,2048/0/default.jpg",
+        "credit": "BC.014673: (photo by Wagensonner, K., 2023)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/d938143d-0f7a-4021-8f97-3c0a15489afe"
+      }
+    ],
+    "condition_evidence": "Tablet fragment. SAL.$U.GI ritual; CTH 760.I. Hittite. Clay.",
+    "reference_format": "TLHdig AO XML rendered as ATF-style lines",
+    "split": "dev",
+    "role": "control"
+  },
+  "T226999a8fb91": {
+    "pid": "P289950",
+    "bc": 29439,
+    "tier": "C",
+    "genre": "Literary",
+    "period": "Middle Hittite (ca. 1500-1100 BC)",
+    "museum": "YBC 16169 + YBC 16177 ",
+    "title": "VBoT 134",
+    "publication": [
+      "Gerfrid Müller",
+      "Doris Prechel",
+      "Elisabeth Rieken",
+      "Daniel Schwemer"
+    ],
+    "source": "https://cdli.earth/P289950",
+    "atf_url": "https://doi.org/10.5281/zenodo.24373727#TLHbasisONLINE25_1_ZENODO_Beta_04/CTH 744_XML_HFR/VBoT 126+.xml",
+    "text_license": "CC-BY-4.0",
+    "text_terms": "https://creativecommons.org/licenses/by/4.0/",
+    "condition": " ",
+    "catalog_url": "https://cdli.earth/P289950",
+    "atf_sha256": "38963c299bb50d96a2d815dfe6a9b214da77406593472c922b097c6bfd30b8a4",
+    "ypm": "YPM BC 029439",
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1846003",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "label": "Tablet fragment. Ritual and incantation; CTH 734.1.B. Hittite. Clay.",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:8f93306a-90ea-496b-930b-c8d7caf9adfb/full/!2048,2048/0/default.jpg",
+        "credit": "BC.029439: (photo by Wagensonner, K., 2023)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/8f93306a-90ea-496b-930b-c8d7caf9adfb"
+      }
+    ],
+    "condition_evidence": "Tablet fragment. Ritual and incantation; CTH 734.1.B. Hittite. Clay.",
+    "split": "dev"
+  },
+  "T9b307bd9c93f": {
+    "pid": "P286173",
+    "bc": 14672,
+    "tier": "C",
+    "genre": "Literary (CTH 341; epic, ritual or festival composition)",
+    "period": "Middle Hittite (ca. 1500-1100 BC)",
+    "museum": "NBC 11826",
+    "title": "HFAC 104",
+    "publication": [
+      "Gerfrid Müller",
+      "Doris Prechel",
+      "Elisabeth Rieken",
+      "Daniel Schwemer"
+    ],
+    "source": "https://cdli.earth/P286173",
+    "atf_url": "https://doi.org/10.5281/zenodo.24373727#TLHbasisONLINE25_1_ZENODO_Beta_04/CTH 341_XML_TLH/HFAC 104.xml",
+    "text_license": "CC-BY-4.0",
+    "text_terms": "https://creativecommons.org/licenses/by/4.0/",
+    "condition": " ",
+    "catalog_url": "https://cdli.earth/P286173",
+    "atf_sha256": "b0995134e2178c1c3f2cb2562cdf0245d77bf0d5b94df6cd8b4bb10c752fa18c",
+    "ypm": "YPM BC 014672",
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1831236",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "label": "Tablet fragment. Unknown; CTH 832. Hittite. Clay.",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:b8edf90e-fd4f-4d2e-9692-572002023e25/full/!2048,2048/0/default.jpg",
+        "credit": "BC.014672: (photo by Wagensonner, K., 2023)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/b8edf90e-fd4f-4d2e-9692-572002023e25"
+      }
+    ],
+    "condition_evidence": "Tablet fragment. Unknown; CTH 832. Hittite. Clay.",
+    "reference_format": "TLHdig AO XML rendered as ATF-style lines",
+    "split": "dev",
+    "role": "control"
+  },
+  "Tdb97b104a4e2": {
+    "pid": "P290024",
+    "bc": 29460,
+    "tier": "C",
+    "genre": "Literary",
+    "period": "Middle Hittite (ca. 1500-1100 BC)",
+    "museum": "YBC 16201",
+    "title": "HFAC 052",
+    "publication": [
+      "Gerfrid Müller",
+      "Doris Prechel",
+      "Elisabeth Rieken",
+      "Daniel Schwemer"
+    ],
+    "source": "https://cdli.earth/P290024",
+    "atf_url": "https://doi.org/10.5281/zenodo.24373727#TLHbasisONLINE25_1_ZENODO_Beta_04/CTH 675_XML_HFR/HFAC 52.xml",
+    "text_license": "CC-BY-4.0",
+    "text_terms": "https://creativecommons.org/licenses/by/4.0/",
+    "condition": " ",
+    "catalog_url": "https://cdli.earth/P290024",
+    "atf_sha256": "a54376552f7685f2aaf67658c20db864cd627ef0604e936a3ec0237d4652771a",
+    "ypm": "YPM BC 029460",
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1846024",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "label": "Tablet fragment. Festival; CTH 670. Hittite. Clay.",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:ef991cc7-69b2-4a87-8b9a-f7a272f090c4/full/!2048,2048/0/default.jpg",
+        "credit": "BC.029460: (photo by Wagensonner, K., 2023)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/ef991cc7-69b2-4a87-8b9a-f7a272f090c4"
+      }
+    ],
+    "condition_evidence": "Tablet fragment. Festival; CTH 670. Hittite. Clay.",
+    "reference_format": "TLHdig AO XML rendered as ATF-style lines",
+    "split": "dev",
+    "role": "control"
+  },
+  "Tf1723038be71": {
+    "pid": "P297232",
+    "bc": 4852,
+    "tier": "C",
+    "genre": "Literary",
+    "period": "Middle Hittite (ca. 1500-1100 BC)",
+    "museum": "NBC 01879",
+    "title": "HFAC 018",
+    "publication": [
+      "Gerfrid Müller",
+      "Doris Prechel",
+      "Elisabeth Rieken",
+      "Daniel Schwemer"
+    ],
+    "source": "https://cdli.earth/P297232",
+    "atf_url": "https://doi.org/10.5281/zenodo.24373727#TLHbasisONLINE25_1_ZENODO_Beta_04/CTH 761_XML_luw/HFAC 18.xml",
+    "text_license": "CC-BY-4.0",
+    "text_terms": "https://creativecommons.org/licenses/by/4.0/",
+    "condition": " ",
+    "catalog_url": "https://cdli.earth/P297232",
+    "atf_sha256": "8202eaf7d790ec8dbc4beb2288d9d4fa0f15b7138457d85cfa8d8f1e71c3cb78",
+    "ypm": "YPM BC 004852",
+    "manifest": "https://manifests.collections.yale.edu/ypm/nat/1821416",
+    "photo_license": "CC0-1.0",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "label": "Tablet fragment. Ritual; cf. CTH 760. Hittite. Clay.",
+    "photos": [
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:04d3a044-3edc-4b18-adc8-f9171fc23959/full/!2048,2048/0/default.jpg",
+        "credit": "BC.004852: (photo by Wagensonner, K., 2022)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/04d3a044-3edc-4b18-adc8-f9171fc23959"
+      },
+      {
+        "url": "https://images.collections.yale.edu/iiif/2/ypm:5213e9d5-2fd5-47c5-9569-1e1e8617e808/full/!2048,2048/0/default.jpg",
+        "credit": "BC.004852: (photo by Wagensonner, K., 2022)",
+        "canvas": "https://manifests.collections.yale.edu/canvas/ypm/5213e9d5-2fd5-47c5-9569-1e1e8617e808"
+      }
+    ],
+    "condition_evidence": "Tablet fragment. Ritual; cf. CTH 760. Hittite. Clay.",
+    "reference_format": "TLHdig AO XML rendered as ATF-style lines",
+    "split": "dev",
+    "role": "control"
+  }
+}

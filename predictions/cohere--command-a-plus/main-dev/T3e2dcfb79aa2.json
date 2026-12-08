@@ -1,0 +1,45 @@
+{
+  "id": "T3e2dcfb79aa2",
+  "system": "cohere/command-a-plus",
+  "input_hash": "978efb8c220155e6e423ea799df2be8c83792511083dd9e3160aeb84364d0536",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x",
+      "x x x",
+      "x x",
+      "x"
+    ],
+    "reverse": [
+      "x x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x",
+      "x x x",
+      "x x",
+      "x"
+    ],
+    "unplaced": [
+      "[]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.0047154,
+  "reserved_usd": "0.0606720",
+  "started_utc": "2026-12-08T06:32:31.448605+00:00",
+  "generation": "gen-1796711551-XtnSCxIZB6kaTq6nfiOt",
+  "served_model": "cohere/command-a-plus",
+  "usage": {
+    "prompt_tokens": 10148,
+    "completion_tokens": 1114
+  },
+  "latency_s": 6.936034958343953
+}

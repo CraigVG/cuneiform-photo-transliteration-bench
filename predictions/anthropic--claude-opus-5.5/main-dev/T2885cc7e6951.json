@@ -1,0 +1,19 @@
+{
+  "id": "T2885cc7e6951",
+  "system": "anthropic/claude-opus-5.5",
+  "input_hash": "c1f1c5fee855b579bf69df2ceb0927eef328fed8a19d41d66f2517ffc867d3a4",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.024784,
+  "reserved_usd": "5.040960",
+  "started_utc": "2026-12-08T06:30:54.816897+00:00",
+  "generation": "gen-1796711455-6LwqvoA6Ie3UIhFH1vFE",
+  "served_model": "anthropic/claude-opus-5.5",
+  "usage": {
+    "prompt_tokens": 3161,
+    "completion_tokens": 607
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 7.622558666858822
+}

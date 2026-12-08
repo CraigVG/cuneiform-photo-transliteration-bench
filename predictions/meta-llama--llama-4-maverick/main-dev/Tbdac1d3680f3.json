@@ -1,0 +1,44 @@
+{
+  "id": "Tbdac1d3680f3",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "764df987287640bc617ca4cd816f49495a08d0e1263916c48e1e22abe91cebed",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) sila3 kasz",
+      "1(u) 1(disz) sila3 ninda",
+      "1(u) 1(disz) sila3 zu2-lum",
+      "1(barig) 3(ban2) 5(disz) sila3 zagin3",
+      "2(barig) 2(ban2) 8(disz) sila3 sze",
+      "1(barig) 4(ban2) 6(disz) sila3 gig",
+      "1(barig) 3(ban2) 7(disz) sila3 gu2-gal",
+      "1(barig) 3(ban2) 7(disz) sila3 gu2-tur",
+      "4(ban2) 8(disz) sila3 kasz saga",
+      "1(ban2) 5(disz) sila3 ninda saga"
+    ],
+    "reverse": [
+      "szunigin 4(asz) 2(barig) 4(ban2) 8(disz) sila3 sze gur",
+      "szunigin 2(barig) 4(ban2) 1(disz) sila3 gig gur",
+      "szunigin 2(barig) 1(ban2) 4(disz) sila3 zagin3 gur",
+      "szunigin 2(barig) 1(ban2) 4(disz) sila3 gu2 gur",
+      "szunigin 2(u) 2(disz) sila3 kasz",
+      "szunigin 2(u) 2(disz) sila3 ninda",
+      "szunigin 1(u) 1(disz) sila3 zu2-lum",
+      "szunigin 1(u) 4(disz) sila3 kasz saga",
+      "1(ban2) 5(disz) sila3 ninda saga",
+      "iti sze-sag11-ku5 u4 2(u) 6(disz)-kam"
+    ]
+  },
+  "cost_usd": 0.00129403,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:42:08.690811+00:00",
+  "generation": "gen-1796712128-PpY3GSfyacfldZ13pIcG",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 447
+  },
+  "finish_reason": "stop",
+  "latency_s": 6.9402225418016315
+}

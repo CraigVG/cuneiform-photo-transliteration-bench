@@ -1,0 +1,41 @@
+{
+  "id": "Tebf8017750c1",
+  "system": "moonshotai/kimi-k3.1-pro",
+  "input_hash": "ef45d0378ec62b146d45b262fe75b3e700eb7976a29018fb7566f0b018dd07af",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x x",
+      "x x x x x x",
+      "x x x x x"
+    ]
+  },
+  "cost_usd": 0.015238957,
+  "reserved_usd": "0.281878528",
+  "started_utc": "2026-12-08T06:35:49.515744+00:00",
+  "generation": "gen-1796711749-bKQcu8qubZbBL5nATfXN",
+  "served_model": "moonshotai/kimi-k3.1-pro",
+  "usage": {
+    "prompt_tokens": 6593,
+    "completion_tokens": 1676
+  },
+  "latency_s": 60.537830291781574
+}

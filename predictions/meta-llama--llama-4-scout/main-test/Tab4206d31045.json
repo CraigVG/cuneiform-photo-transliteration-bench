@@ -1,0 +1,30 @@
+{
+  "id": "Tab4206d31045",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "3ea73997b461167507e1c44a91ec0717e83ca98e082d61c37b133ded853a819c",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "dingir-en-unu6-bi-im",
+      "sze UD 3(u) 1(u) 4(asz) 1/2(asz)",
+      "[sag] nita 1(u) 2(asz) 1(u) 2(asz)-bi"
+    ],
+    "reverse": [
+      "ki ba-al-la sag nita",
+      "1(u) 5(asz) 1(u) 5(asz)-bi"
+    ]
+  },
+  "cost_usd": 0.0007445,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:59:16.102226+00:00",
+  "generation": "gen-1796713156-vm4XZQxaFpzlnNMZ77Ds",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 116
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"dingir-en-unu6-bi-im\",\n    \"sze UD 3(u) 1(u) 4(asz) 1/2(asz)\",\n    \"[sag] nita 1(u) 2(asz) 1(u) 2(asz)-bi\"\n  ],\n  \"reverse\": [\n    \"ki ba-al-la sag nita\",\n    \"1(u) 5(asz) 1(u) 5(asz)-bi\"\n  ]\n}\n```",
+  "latency_s": 2.942794042173773
+}

@@ -1,0 +1,37 @@
+{
+  "id": "T464b652f165a",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "e8fc39556e5e61bf89817fede9ada5f1811e52149494469bb679317dc2048d52",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "sag nita u4 1(u) 3(bar) gur [...]",
+      "1(gesz'u) 1(u) 3(bar) gur [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[mu] us2 ma2-la2 [...]"
+    ],
+    "reverse": [
+      "1(u) 5(bar) gur [...]",
+      "1(u) 5(bar) gur [...]",
+      "1(u) 5(bar) gur [...]",
+      "1(u) 5(bar) gur [...]",
+      "1(u) 5(bar) gur [...]",
+      "[...] x [...]"
+    ]
+  },
+  "cost_usd": 0.0002927,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:42.651978+00:00",
+  "generation": "gen-1796713122-bpw5HlFWIauaNTDLKOV3",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 158
+  },
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"sag nita u4 1(u) 3(bar) gur [...]\",\n    \"1(gesz'u) 1(u) 3(bar) gur [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[mu] us2 ma2-la2 [...]\"\n  ],\n  \"reverse\": [\n    \"1(u) 5(bar) gur [...]\",\n    \"1(u) 5(bar) gur [...]\",\n    \"1(u) 5(bar) gur [...]\",\n    \"1(u) 5(bar) gur [...]\",\n    \"1(u) 5(bar) gur [...]\",\n    \"[...] x [...]\"\n  ]\n}\n```",
+  "latency_s": 2.3675862923264503
+}

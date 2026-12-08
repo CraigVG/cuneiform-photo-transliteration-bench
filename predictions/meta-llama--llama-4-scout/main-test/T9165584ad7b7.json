@@ -1,0 +1,37 @@
+{
+  "id": "T9165584ad7b7",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "74f8b7a64e718a255c1e626426795de32574c4d40d20079b87f339ad48d08c24",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "mu-sag-kal u4 3(u) nita2 u4 1(u) 1(asz) nita2 u4 2(u) 5(u) sila3 [...]",
+      "1(asz) sila3 szeg8 1(u) 1(asz) nita2 [...]",
+      "[...] 1(u) 5(asz) nita2 [...]",
+      "[...] 5(u) nita2 [...]",
+      "[...] 5(u) nita2 [...]",
+      "[...]"
+    ],
+    "reverse": [
+      "mu-sag-kal u4 3(u) nita2 u4 1(u) 1(asz) nita2 u4 2(u) 5(u) sila3 [...]",
+      "1(asz) sila3 szeg8 1(u) 1(asz) nita2 [...]",
+      "[...] 1(u) 5(asz) nita2 [...]",
+      "[...] 5(u) nita2 [...]",
+      "[...] 5(u) nita2 [...]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.0005543,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:59:09.840674+00:00",
+  "generation": "gen-1796713149-dVIPLJ63EPSgh1oQwCAn",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 256
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"mu-sag-kal u4 3(u) nita2 u4 1(u) 1(asz) nita2 u4 2(u) 5(u) sila3 [...]\",\n    \"1(asz) sila3 szeg8 1(u) 1(asz) nita2 [...]\",\n    \"[...] 1(u) 5(asz) nita2 [...]\",\n    \"[...] 5(u) nita2 [...]\",\n    \"[...] 5(u) nita2 [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"mu-sag-kal u4 3(u) nita2 u4 1(u) 1(asz) nita2 u4 2(u) 5(u) sila3 [...]\",\n    \"1(asz) sila3 szeg8 1(u) 1(asz) nita2 [...]\",\n    \"[...] 1(u) 5(asz) nita2 [...]\",\n    \"[...] 5(u) nita2 [...]\",\n    \"[...] 5(u) nita2 [...]\",\n    \"[...]\"\n  ]\n}\n```",
+  "latency_s": 6.097546374890953
+}

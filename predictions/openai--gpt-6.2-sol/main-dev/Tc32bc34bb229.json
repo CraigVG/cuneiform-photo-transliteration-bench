@@ -1,0 +1,13 @@
+{
+  "id": "Tc32bc34bb229",
+  "system": "openai/gpt-6.2-sol",
+  "input_hash": "4bcf28e9133618d5809a6da1d82d37e74e92516a76ef4c1a77dcc748896c6987",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "2.6454800",
+  "started_utc": "2026-12-08T06:35:27.818767+00:00",
+  "note": "HTTP 402",
+  "latency_s": 0.14902499970048666
+}

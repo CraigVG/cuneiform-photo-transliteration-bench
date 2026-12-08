@@ -1,0 +1,56 @@
+{
+  "id": "T31b29a87c41d",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "fa2161984a69d955f3cfe9222d30e9b3af7a02a7d51f476df37afb5c0d029238",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(disz) 1/2(disz) sila3 sze gur",
+      "sag nig2-gur11-ra-kam",
+      "2(disz) sila3 sze gur",
+      "sze-ba lu2-x-[...]",
+      "1(disz) sila3 sze gur",
+      "sze-ba lu2-{d}iszkur",
+      "1(disz) sila3 sze gur",
+      "sze-ba ur-{d}nin-subur",
+      "1(disz) sila3 sze gur",
+      "sze-ba lu2-{d}nanna",
+      "1(disz) sila3 sze gur",
+      "sze-ba lu2-{d}utu",
+      "szesz-kal-la",
+      "szu ba-ti",
+      "iti sze-sag11-ku5",
+      "mu us2-sa {d}szul-gi lugal-e bad3 mar-tu mu-du3-a mu us2-sa-bi"
+    ],
+    "reverse": [
+      "1(disz) sila3 sze gur",
+      "sze-ba lu2-{d}en-lil2",
+      "1(disz) sila3 sze gur",
+      "sze-ba lu2-{d}nin-urta",
+      "1(disz) sila3 sze gur",
+      "sze-ba ur-{d}suen",
+      "1(disz) sila3 sze gur",
+      "sze-ba a-kal-la",
+      "1(disz) sila3 sze gur",
+      "sze-ba lu2-{d}nin-subur",
+      "1(disz) sila3 sze gur",
+      "sze-ba lu2-{d}szara2",
+      "szesz-kal-la",
+      "szu ba-ti",
+      "iti sze-sag11-ku5",
+      "mu us2-sa {d}szul-gi lugal-e bad3 mar-tu mu-du3-a mu us2-sa-bi"
+    ]
+  },
+  "cost_usd": 0.00131978,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:45:41.160912+00:00",
+  "generation": "gen-1796712341-Prpgt9VZKzArIpPGSxxB",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2598,
+    "completion_tokens": 422
+  },
+  "finish_reason": "stop",
+  "latency_s": 6.282173458021134
+}

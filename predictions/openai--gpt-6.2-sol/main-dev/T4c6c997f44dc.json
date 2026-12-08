@@ -1,0 +1,31 @@
+{
+  "id": "T4c6c997f44dc",
+  "system": "openai/gpt-6.2-sol",
+  "input_hash": "b4c6979c881be3a8f0fada6255ecd99532d4db4ef32598fae27bd393ad82c550",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x [...] x",
+      "x x x x",
+      "x x x ta",
+      "[...] x x ki"
+    ],
+    "reverse": [
+      "ud x x x",
+      "x x x",
+      "x [...] x",
+      "ud x x x"
+    ]
+  },
+  "cost_usd": 0.024376,
+  "reserved_usd": "2.6454800",
+  "started_utc": "2026-12-08T06:33:10.973374+00:00",
+  "generation": "gen-1796711591-dCLcU31j1TtleCYUm9W2",
+  "served_model": "openai/gpt-6.2-sol",
+  "usage": {
+    "prompt_tokens": 3739,
+    "completion_tokens": 1503
+  },
+  "latency_s": 31.116682624910027
+}

@@ -1,0 +1,50 @@
+{
+  "id": "T17c733785d5c",
+  "system": "openai/gpt-6.2-astra",
+  "input_hash": "979b4d14108dee5e18cd98b6378ec3c4aec92004bb670a923c2e82df98181426",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x x x x x",
+      "2(disz) dumu-ni x x x",
+      "2(u) 1(disz)",
+      "x x x",
+      "2(disz) x x x x",
+      "dumu-ni x x",
+      "1(disz) dumu-ni x x x",
+      "1(disz) dumu-ni x x x",
+      "2(disz) dumu-ni x x x",
+      "1(disz) dumu-ni x x x x",
+      "x x x x",
+      "2(disz) dumu-ni x x",
+      "2(disz) dumu-ni x x x"
+    ],
+    "reverse": [
+      "x x x x x x",
+      "1(disz) dumu-ni x x",
+      "1(disz) dumu-ni x x x",
+      "1(disz) dumu-ni x x x",
+      "1(disz) dumu-ni x x x",
+      "x x x",
+      "2(disz)",
+      "x x x x",
+      "1(disz) dumu-ni x x x",
+      "x x x x x",
+      "2(disz) dumu x x x",
+      "1(disz)",
+      "x x x x x",
+      "3(disz) x x x x"
+    ]
+  },
+  "cost_usd": 0.096224,
+  "reserved_usd": "10.58192",
+  "started_utc": "2026-12-08T06:26:41.882190+00:00",
+  "generation": "gen-1796711202-H6SBskN98zD6jca4Svgx",
+  "served_model": "openai/gpt-6.2-astra",
+  "usage": {
+    "prompt_tokens": 2587,
+    "completion_tokens": 1759
+  },
+  "latency_s": 81.89334020763636
+}

@@ -1,0 +1,44 @@
+{
+  "id": "T109b9b0e2e24",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "27267e14d69142fa468b2eff13208660de2bd2b620a6071f6ffbe2769b9d9190",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(disz) masz-szu-szu 1(disz) sila4 x [...]",
+      "1(disz) sila4 1(disz) masz-szu-szu x [...]",
+      "1(disz) masz-szu-szu 1(disz) sila4 x [...]",
+      "1(disz) sila4 1(disz) masz-szu-szu x [...]",
+      "1(disz) masz-szu-szu 1(disz) sila4 x [...]",
+      "1(disz) sila4 1(disz) masz-szu-szu x [...]",
+      "1(disz) masz-szu-szu 1(disz) sila4 x [...]",
+      "1(disz) sila4 1(disz) masz-szu-szu x [...]",
+      "1(disz) masz-szu-szu 1(disz) sila4 x [...]",
+      "[...] x x x"
+    ],
+    "reverse": [
+      "[...] x x x",
+      "[...] 1(disz) sila4 masz-szu-szu",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x"
+    ]
+  },
+  "cost_usd": 0.00196673,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:44:41.771269+00:00",
+  "generation": "gen-1796712281-MmV5dj55cl6VICSzirrO",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 307
+  },
+  "finish_reason": "stop",
+  "latency_s": 6.6666988749057055
+}

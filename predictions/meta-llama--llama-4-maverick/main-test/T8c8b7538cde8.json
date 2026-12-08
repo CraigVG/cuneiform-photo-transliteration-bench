@@ -1,0 +1,40 @@
+{
+  "id": "T8c8b7538cde8",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "9811c87b5ab78ee01c43496703b81817f1581e9effe1919cb65556ae8017fe69",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(disz) 1/2(disz) ninda 5(disz) kusz3 gid2",
+      "2(disz) 1/2(disz) ninda 7(disz) 1/2(disz) kusz3 gid2",
+      "2(disz) 1/2(disz) ninda 7(disz) 1/2(disz) kusz3 gid2",
+      "1(disz) ninda 5(disz) kusz3 gid2",
+      "1(disz) ninda 4(disz) kusz3 gid2",
+      "1(disz) ninda 4(disz) kusz3 gid2",
+      "1(disz) ninda 4(disz) kusz3 gid2",
+      "1(disz) ninda 4(disz) kusz3 gid2"
+    ],
+    "reverse": [
+      "1(disz) ninda 4(disz) kusz3 gid2",
+      "1(disz) ninda 4(disz) kusz3 gid2",
+      "1(disz) ninda 4(disz) kusz3 gid2",
+      "1(disz) ninda 4(disz) kusz3 gid2",
+      "1(disz) ninda 4(disz) kusz3 gid2",
+      "1(disz) ninda 4(disz) kusz3 gid2",
+      "szunigin 1(gesz2) 1(u) 4(disz) 1/2(disz) ninda 1(disz) kusz3 gid2",
+      "1(iku) 1/2(iku) GAN2"
+    ]
+  },
+  "cost_usd": 0.00285243,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:47:09.457451+00:00",
+  "generation": "gen-1796712429-eWFaAx5CHaIjDy1cyHLn",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 380
+  },
+  "finish_reason": "stop",
+  "latency_s": 7.115523541346192
+}

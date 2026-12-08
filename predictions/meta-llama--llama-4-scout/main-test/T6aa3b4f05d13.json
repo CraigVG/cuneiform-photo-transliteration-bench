@@ -1,0 +1,33 @@
+{
+  "id": "T6aa3b4f05d13",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "a0e9320663cc6d40b8a39bfaaf8ad1c4b321aa0b09afd50e3693e61bcc44ae17",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "e2 u4 1(asz) 2(barig) 3(ban2) 4(sic)",
+      "1(asz) x x x [...]",
+      "[...] x [...]",
+      "[...] [...]"
+    ],
+    "reverse": [
+      "e2 u4 1(asz) 2(barig) 3(ban2) 4(sic)",
+      "1(asz) x x x [...]",
+      "[...] x [...]",
+      "[...] [...]"
+    ]
+  },
+  "cost_usd": 0.0007469,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:59.020830+00:00",
+  "generation": "gen-1796713139-4pVbK6GYtRXE2ngK36h2",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 124
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"e2 u4 1(asz) 2(barig) 3(ban2) 4(sic)\",\n    \"1(asz) x x x [...]\",\n    \"[...] x [...]\",\n    \"[...] [...]\"\n  ],\n  \"reverse\": [\n    \"e2 u4 1(asz) 2(barig) 3(ban2) 4(sic)\",\n    \"1(asz) x x x [...]\",\n    \"[...] x [...]\",\n    \"[...] [...]\"\n  ]\n}\n```",
+  "latency_s": 2.432982000056654
+}

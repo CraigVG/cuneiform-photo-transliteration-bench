@@ -1,0 +1,19 @@
+{
+  "id": "T3e2dcfb79aa2",
+  "system": "meta/muse-spark-open",
+  "input_hash": "978efb8c220155e6e423ea799df2be8c83792511083dd9e3160aeb84364d0536",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.0214832,
+  "reserved_usd": "1.31942400",
+  "started_utc": "2026-12-08T06:32:23.186540+00:00",
+  "generation": "gen-1796711543-eRVvy5IWu6GUug4Vka1f",
+  "served_model": "meta/muse-spark-open",
+  "usage": {
+    "prompt_tokens": 10336,
+    "completion_tokens": 2048
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 6.862944791093469
+}

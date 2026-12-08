@@ -1,0 +1,38 @@
+{
+  "id": "T67930a239ad2",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "a617c4ed62f6ccb4f7ec64e5c80c3e6d577d006d01a16e8157ee34352af32f12",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "ud.ibil.sag.meš.šeš.meš",
+      "ki ba-šarr-ri-šu-qi-ša-am",
+      "[...] x [...]",
+      "x [...] x [...]",
+      "x [...] x [...]",
+      "šu-ut-ma-an-ni-im [...]",
+      "še-en-še-en [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "mu-sar [...]",
+      "i-ši-im [...]",
+      "en [...]",
+      "[...]"
+    ],
+    "reverse": []
+  },
+  "cost_usd": 0.0005171,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:58.375772+00:00",
+  "generation": "gen-1796713138-16Uso3Hdz5TaERP7nsHw",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 132
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"ud.ibil.sag.meš.šeš.meš\",\n    \"ki ba-šarr-ri-šu-qi-ša-am\",\n    \"[...] x [...]\",\n    \"x [...] x [...]\",\n    \"x [...] x [...]\",\n    \"šu-ut-ma-an-ni-im [...]\",\n    \"še-en-še-en [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"mu-sar [...]\",\n    \"i-ši-im [...]\",\n    \"en [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": []\n}",
+  "latency_s": 2.3774371668696404
+}

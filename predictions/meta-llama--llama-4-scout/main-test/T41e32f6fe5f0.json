@@ -1,0 +1,35 @@
+{
+  "id": "T41e32f6fe5f0",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "03e8a12912dc9e3abaeb629a3d0e05809e90fcc731de2f14e3106ed03874a440",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "urudu2 u4 3(disz)-a u4 1(disz)-a",
+      "en-nin-ka-in dingir-sze3-ga",
+      "1(disz) sila3 szu [...]",
+      "[...] x [...]",
+      "[...] x [...]"
+    ],
+    "reverse": [
+      "szag-sze4 [...]",
+      "1(disz) sila3 i3-gesz [...]",
+      "1(disz) sila3 szu [...]",
+      "en-nin-ka-in [...]",
+      "u4 1(disz)-a [...]"
+    ]
+  },
+  "cost_usd": 0.0002867,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:36.735582+00:00",
+  "generation": "gen-1796713116-py8Wv5Ld6vbqeB0Z0VYm",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 138
+  },
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"urudu2 u4 3(disz)-a u4 1(disz)-a\",\n    \"en-nin-ka-in dingir-sze3-ga\",\n    \"1(disz) sila3 szu [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ],\n  \"reverse\": [\n    \"szag-sze4 [...]\",\n    \"1(disz) sila3 i3-gesz [...]\",\n    \"1(disz) sila3 szu [...]\",\n    \"en-nin-ka-in [...]\",\n    \"u4 1(disz)-a [...]\"\n  ]\n}\n```",
+  "latency_s": 3.3069355417974293
+}

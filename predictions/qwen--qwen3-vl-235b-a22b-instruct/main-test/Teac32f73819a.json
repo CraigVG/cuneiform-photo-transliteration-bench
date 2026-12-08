@@ -1,0 +1,15 @@
+{
+  "id": "Teac32f73819a",
+  "system": "qwen/qwen3-vl-235b-a22b-instruct",
+  "input_hash": "7bb802aacdcf35f4db6ac6d0bf90c4c835ddf8a41aad22eee7f6e2dbe3338af3",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "input_rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "0.11730944",
+  "started_utc": "2026-12-08T07:09:46.694075+00:00",
+  "note": "HTTP 400: explicit model/provider input limit",
+  "api_error_message": "Provider returned error | At most 32 image(s) may be provided in one prompt. (parameter=image)",
+  "latency_s": 9.795978208072484,
+  "original_status": "rejected"
+}

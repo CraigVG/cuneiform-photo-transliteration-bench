@@ -1,0 +1,43 @@
+{
+  "id": "T245b0e731b79",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "48cf8330a743dd81e97014aaf105c4ffb4cea63ab6c54527fe73f24b1e709036",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) sila3 kasz szesz",
+      "1(u) 1(disz) sila3 kasz saga",
+      "1(u) 1(disz) sila3 kasz",
+      "1(u) 1(disz) sila3 ninda",
+      "1(u) 4(disz) sila3 zitu2",
+      "1(u) 4(disz) sila3 zitu2 gu2-gal",
+      "1(u) 4(disz) sila3 zitu2 ba-ba",
+      "1(u) 4(disz) sila3 zitu2 gig",
+      "1(u) 4(disz) sila3 zitu2 gu2",
+      "1(u) 4(disz) sila3 zitu2 ar-za-na",
+      "1(u) 4(disz) sila3 zitu2 sze",
+      "1(u) 4(disz) sila3 zitu2 kasz",
+      "1(u) 4(disz) sila3 zitu2 kasz saga"
+    ],
+    "reverse": [
+      "szu-nigin2 2(barig) 4(ban2) 4(disz) sila3 kasz",
+      "szu-nigin2 1(barig) 4(ban2) 4(disz) sila3 kasz saga",
+      "szu-nigin2 2(barig) 3(ban2) 4(disz) sila3 ninda",
+      "szu-nigin2 1(asz) 1(barig) 4(ban2) zitu2 gur",
+      "iti sze-sag11-ku5",
+      "mu en {d}inanna masz-e i3-pad3"
+    ]
+  },
+  "cost_usd": 0.00321338,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:45:21.649004+00:00",
+  "generation": "gen-1796712321-g0eCShTmAJgi7YAbZ9g9",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 8114,
+    "completion_tokens": 385
+  },
+  "finish_reason": "stop",
+  "latency_s": 9.283503707963973
+}

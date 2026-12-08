@@ -1,0 +1,47 @@
+{
+  "id": "T012f5d78519d",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "c69d9cc0939734c35af6d2495081b1b4e2b97540bb21448bf0cefbaad7d5ad87",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) sila gur",
+      "szesz-{d}szul-gi",
+      "1(u) 1(disz) sila gur",
+      "ur-{d}szara2 szu-i-li2-szu",
+      "1(u) 1(disz) sila gur",
+      "ur-{d}li9-si4",
+      "1(u) 1(disz) sila gur",
+      "lu2-{d}nanna sagi",
+      "1(u) 1(disz) sila gur",
+      "ur-{d}isztaran dub-sar",
+      "1(u) 1(disz) sila gur",
+      "a-kal-la dumu lugal-nig2-lagar-e"
+    ],
+    "reverse": [
+      "1(u) 1(disz) sila gur",
+      "ur-{d}en-lil2-la2",
+      "1(u) 1(disz) sila gur",
+      "szesz-da-da",
+      "1(u) 1(disz) sila gur",
+      "ur-{d}ba-ba6 dumu ur-{d}szul-pa-e3",
+      "1(u) 1(disz) sila gur",
+      "lugal-ezem dumu ur-{d}szul-pa-e3",
+      "1(u) 1(disz) sila gur",
+      "ur-mes dumu lugal-nesag-e",
+      "1(u) 1(disz) sila gur",
+      "ab-ba-gi-na dumu lugal-nesag-e"
+    ]
+  },
+  "cost_usd": 0.00119203,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:27:03.052016+00:00",
+  "generation": "gen-1796711223-0HUicpwlNR7fcU4DgMfs",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 345
+  },
+  "latency_s": 6.227799749933183
+}

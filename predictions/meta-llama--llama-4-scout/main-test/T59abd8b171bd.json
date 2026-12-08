@@ -1,0 +1,33 @@
+{
+  "id": "T59abd8b171bd",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "7b72437cd8fa3e361013a4d974a8ec93c2b0d4b8a9bf7551b666cff7ef220542",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x x x x",
+      "x [...]",
+      "[...] x x [...]",
+      "[...] x [...]",
+      "x x x x x"
+    ],
+    "reverse": [
+      "[...]",
+      "[...]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.0002802,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:51.490991+00:00",
+  "generation": "gen-1796713131-yBpUlb9FFeipMdWEjLYh",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2598,
+    "completion_tokens": 68
+  },
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"x x x x x\",\n    \"x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x [...]\",\n    \"x x x x x\"\n  ],\n  \"reverse\": [\n    \"[...]\",\n    \"[...]\",\n    \"[...]\"\n  ]\n}\n```",
+  "latency_s": 1.4450659998692572
+}

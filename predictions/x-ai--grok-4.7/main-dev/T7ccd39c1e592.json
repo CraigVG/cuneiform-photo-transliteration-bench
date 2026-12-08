@@ -1,0 +1,13 @@
+{
+  "id": "T7ccd39c1e592",
+  "system": "x-ai/grok-4.7",
+  "input_hash": "1b69db3cf0bd0ae0b19c299aecf606287923c6203fde453b8f99bf7b55b43b24",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "1.012288",
+  "started_utc": "2026-12-08T06:34:28.662531+00:00",
+  "note": "HTTP 402",
+  "latency_s": 0.17112320801243186
+}

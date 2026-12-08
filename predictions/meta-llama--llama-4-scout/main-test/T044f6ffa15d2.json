@@ -1,0 +1,30 @@
+{
+  "id": "T044f6ffa15d2",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "30e0cc9670b74120ac16aaf6e150afbd01b13d1e11746232521737c14107a869",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "e2 [...]",
+      "[...] 3(0) [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]"
+    ],
+    "reverse": []
+  },
+  "cost_usd": 0.0007292,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:10.459118+00:00",
+  "generation": "gen-1796713090-ajAh3kUvsakyGJEI4YmM",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 65
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"e2 [...]\",\n    \"[...] 3(0) [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ],\n  \"reverse\": []\n}\n```",
+  "latency_s": 1.4995955000631511
+}

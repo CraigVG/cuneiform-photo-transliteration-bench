@@ -1,0 +1,31 @@
+{
+  "id": "T4c6c997f44dc",
+  "system": "moonshotai/kimi-k3.1-pro",
+  "input_hash": "b4c6979c881be3a8f0fada6255ecd99532d4db4ef32598fae27bd393ad82c550",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "3(disz) udu niga",
+      "x x x x x",
+      "ki x x x x",
+      "x x x x x"
+    ],
+    "reverse": [
+      "x x x x x",
+      "x x x x x",
+      "x x x x",
+      "x x x x x"
+    ]
+  },
+  "cost_usd": 0.014046023,
+  "reserved_usd": "0.281878528",
+  "started_utc": "2026-12-08T06:33:30.043123+00:00",
+  "generation": "gen-1796711610-8Qgw6OZ1jmqlGTEZXcBf",
+  "served_model": "moonshotai/kimi-k3.1-pro",
+  "usage": {
+    "prompt_tokens": 4215,
+    "completion_tokens": 1603
+  },
+  "latency_s": 28.803718416020274
+}

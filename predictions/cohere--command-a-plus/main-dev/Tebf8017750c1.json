@@ -1,0 +1,13 @@
+{
+  "id": "Tebf8017750c1",
+  "system": "cohere/command-a-plus",
+  "input_hash": "ef45d0378ec62b146d45b262fe75b3e700eb7976a29018fb7566f0b018dd07af",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "0.0606720",
+  "started_utc": "2026-12-08T06:35:50.470448+00:00",
+  "note": "HTTP 402",
+  "latency_s": 0.16741287475451827
+}

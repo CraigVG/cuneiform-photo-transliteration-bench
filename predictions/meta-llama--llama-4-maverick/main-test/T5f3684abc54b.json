@@ -1,0 +1,35 @@
+{
+  "id": "T5f3684abc54b",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "ecbd451dac3f3e8f9870c97022b9cf46d08c63bb4856ec470571e88b6b8df99d",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3"
+    ],
+    "reverse": [
+      "[]"
+    ]
+  },
+  "cost_usd": 0.00202573,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:46:18.253671+00:00",
+  "generation": "gen-1796712378-sGeO5q5poEg7rD3pCVEB",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 366
+  },
+  "finish_reason": "stop",
+  "latency_s": 6.48308320902288
+}

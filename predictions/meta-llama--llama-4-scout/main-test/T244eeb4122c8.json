@@ -1,0 +1,29 @@
+{
+  "id": "T244eeb4122c8",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "d2db163185f06c0bf66809f4ef89786f44bf884436164cb09c97216faa8bf32a",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "dingir-szaszka ur-szaszka nin-szaszka",
+      "en-me-li A-ur-sze-szesz IGI-szesz"
+    ],
+    "reverse": [
+      "u4 szu-nigin 1(ban2) 2(asz) sze bar szu-nigin 1(ban2) 2(asz) sze",
+      "szu-nigin 2(ban2) 3(asz) sze szu-nigin 3(ban2) 3(asz) sze"
+    ]
+  },
+  "cost_usd": 0.0007469,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:22.249220+00:00",
+  "generation": "gen-1796713102-NnDXRcsrmdI6voLMEcfv",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 124
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"dingir-szaszka ur-szaszka nin-szaszka\",\n    \"en-me-li A-ur-sze-szesz IGI-szesz\"\n  ],\n  \"reverse\": [\n    \"u4 szu-nigin 1(ban2) 2(asz) sze bar szu-nigin 1(ban2) 2(asz) sze\",\n    \"szu-nigin 2(ban2) 3(asz) sze szu-nigin 3(ban2) 3(asz) sze\"\n  ]\n}",
+  "latency_s": 2.4915762916207314
+}

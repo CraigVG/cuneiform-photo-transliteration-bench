@@ -1,0 +1,32 @@
+[
+  {
+    "id": "T064a81e0b98a",
+    "tier": "C",
+    "split": "test",
+    "images": [
+      {
+        "file": "T064a81e0b98a-1.jpg",
+        "sha256": "9a805b13e0f3c50054c0e31e432695b4a044b86a897fc4a3f5db0e4a357fcb8c",
+        "size": [
+          2048,
+          1710
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T7b16bbc3bea2",
+    "tier": "C",
+    "split": "test",
+    "images": [
+      {
+        "file": "T7b16bbc3bea2-1.jpg",
+        "sha256": "17a511e9fcfd9e67f5d3671c48752879db72be6b23d043061e67bc45a023d8fc",
+        "size": [
+          1395,
+          2048
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "id": "T49666bf026ca",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "884d19e91fe4b058c135af7b6cefa0f9b55f0801d51001e968d0a1d28baf0cf2",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(disz) sila3 kasz szesz2",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 kasz szesz2",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 kasz szesz2",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 kasz szesz2",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 kasz szesz2",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 kasz szesz2",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 kasz szesz2",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 kasz szesz2",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 kasz szesz2",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 kasz szesz2",
+      "1(disz) sila3 kasz"
+    ],
+    "reverse": [
+      "szu-nigin2 1(u) 2(disz) sila3 kasz szesz2",
+      "szu-nigin2 1(u) 2(disz) sila3 kasz",
+      "1(disz) sila3 ninda x [...] x",
+      "1(disz) sila3 ninda x [...] x",
+      "1(disz) sila3 ninda x [...] x",
+      "1(disz) sila3 ninda x [...] x",
+      "1(disz) sila3 ninda x [...] x",
+      "1(disz) sila3 ninda x [...] x",
+      "1(disz) sila3 ninda x [...] x",
+      "1(disz) sila3 ninda x [...] x",
+      "1(disz) sila3 ninda x [...] x",
+      "1(disz) sila3 ninda x [...] x",
+      "szu-nigin2 1(u) 2(disz) sila3 ninda",
+      "iti sze-sag11-ku5",
+      "mu en {d}inanna masz-e i3-pad3"
+    ]
+  },
+  "cost_usd": 0.00135103,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:46:04.117562+00:00",
+  "generation": "gen-1796712364-V2hil9IAO8leQygPNFAB",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 504
+  },
+  "finish_reason": "stop",
+  "latency_s": 7.5040000840090215
+}

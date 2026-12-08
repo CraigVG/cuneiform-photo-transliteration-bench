@@ -1,0 +1,32 @@
+{
+  "id": "Tbd0bc660bcc7",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "6f94dc7f975d24decdcb535c4bc5bfd8de319a4f831022ad94ee68f4df2d84ed",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(disz) masz-sze lu2 x [...] x x",
+      "1(disz) masz-sze lu2 x x x x x x x",
+      "1(disz) masz-sze lu2 x x x x x x x",
+      "1(disz) masz-sze lu2 x x x x x x x",
+      "1(disz) masz-sze lu2 x x x x x x x"
+    ],
+    "reverse": [
+      "[]"
+    ],
+    "unplaced": []
+  },
+  "cost_usd": 0.00102178,
+  "reserved_usd": "0.21626880",
+  "started_utc": "2026-12-08T07:08:18.392666+00:00",
+  "generation": "gen-1796713698-lK9XMO4P4GgK5XTNwDrJ",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2598,
+    "completion_tokens": 124
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) masz-sze lu2 x [...] x x\",\n    \"1(disz) masz-sze lu2 x x x x x x x\",\n    \"1(disz) masz-sze lu2 x x x x x x x\",\n    \"1(disz) masz-sze lu2 x x x x x x x\",\n    \"1(disz) masz-sze lu2 x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"[]\"\n  ],\n  \"unplaced\": []\n}\n```",
+  "latency_s": 3.3146345419809222
+}

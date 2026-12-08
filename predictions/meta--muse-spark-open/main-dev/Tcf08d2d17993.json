@@ -1,0 +1,43 @@
+{
+  "id": "Tcf08d2d17993",
+  "system": "meta/muse-spark-open",
+  "input_hash": "8c5aa37561c5cd34f514d9eb943a9149c19701a03dffeceba2fe087b058b2d9e",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]"
+    ],
+    "reverse": [
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x [...]"
+    ]
+  },
+  "cost_usd": 0.0100572,
+  "reserved_usd": "1.31942400",
+  "started_utc": "2026-12-08T06:35:34.395676+00:00",
+  "generation": "gen-1796711734-nIXqTrZ2qPurjKSO8ooj",
+  "served_model": "meta/muse-spark-open",
+  "usage": {
+    "prompt_tokens": 2783,
+    "completion_tokens": 1581
+  },
+  "latency_s": 6.498473708052188
+}

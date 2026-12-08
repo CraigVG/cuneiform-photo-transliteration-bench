@@ -1,0 +1,37 @@
+{
+  "id": "T9cb065bc35f5",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "f93bc637308832d11224cdf4ad88b9b89ff921ef2550f0f01469c73b3421b908",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "[...] x x x x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "[...] x x x x x x x x"
+    ]
+  },
+  "cost_usd": 0.0003126,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:59:12.235101+00:00",
+  "generation": "gen-1796713152-ugVbnhLK8FL8N69IgL9u",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2598,
+    "completion_tokens": 176
+  },
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"[...] x x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"[...] x x x x x x x x\"\n  ]\n}\n```",
+  "latency_s": 4.189872375223786
+}

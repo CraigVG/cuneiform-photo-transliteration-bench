@@ -1,0 +1,40 @@
+{
+  "id": "T2037b246128a",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "b2a00a9566ba3241786f523a96ddf1e9a50ee887b3342203e7a6c7fa46b51c20",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) masz2 [...]",
+      "2(u) 8(disz) udu nita2",
+      "1(u) 4(disz) udu [...]",
+      "1(u) 2(disz) masz2 1(disz) sila4",
+      "2(disz) udu bar-gal2 1(disz) masz2 bar-gal2",
+      "1(disz) sila4 bar-gal2 1(u) 5(disz) udu bar-gal2",
+      "[...] 1(disz) masz2 bar-gal2",
+      "[...] x x x"
+    ],
+    "reverse": [
+      "szu+nin sze3",
+      "1(disz) masz2 1(disz) sila4",
+      "2(disz) udu nita2",
+      "1(disz) sila4 munus",
+      "1(disz) masz2 munus",
+      "szunigin 1(szar2) 1(u) 5(disz) udu nita2",
+      "szunigin 1(u) 8(disz) udu",
+      "szunigin 2(u) 2(disz) masz2 2(disz) sila4"
+    ]
+  },
+  "cost_usd": 0.00194273,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:45:12.617322+00:00",
+  "generation": "gen-1796712312-JdvyNlWjs7JxJU4CWpwY",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 283
+  },
+  "finish_reason": "stop",
+  "latency_s": 5.643403874710202
+}

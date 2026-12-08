@@ -1,0 +1,39 @@
+{
+  "id": "T012f5d78519d",
+  "system": "openai/gpt-6.2-astra",
+  "input_hash": "c69d9cc0939734c35af6d2495081b1b4e2b97540bb21448bf0cefbaad7d5ad87",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x x x",
+      "x x x",
+      "x x x x",
+      "x x x x",
+      "x x x x",
+      "x x x x",
+      "x x x x x",
+      "x x x",
+      "x x x x x",
+      "[...] x"
+    ],
+    "reverse": [
+      "x x [...]",
+      "x x x [...]",
+      "x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x"
+    ]
+  },
+  "cost_usd": 0.053174,
+  "reserved_usd": "10.58192",
+  "started_utc": "2026-12-08T06:27:29.054988+00:00",
+  "generation": "gen-1796711249-jHKBhuXqKypAETy0G4jH",
+  "served_model": "openai/gpt-6.2-astra",
+  "usage": {
+    "prompt_tokens": 2894,
+    "completion_tokens": 606
+  },
+  "latency_s": 24.801090790890157
+}

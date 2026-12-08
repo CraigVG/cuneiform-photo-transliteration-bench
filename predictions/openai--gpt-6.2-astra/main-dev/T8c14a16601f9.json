@@ -1,0 +1,13 @@
+{
+  "id": "T8c14a16601f9",
+  "system": "openai/gpt-6.2-astra",
+  "input_hash": "2046469122c99bc2cda5f27ae78e1d3e08a249f08c988d3a48e68c2b8c224d54",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "10.58192",
+  "started_utc": "2026-12-08T06:35:00.540862+00:00",
+  "note": "HTTP 402",
+  "latency_s": 0.6978975827805698
+}

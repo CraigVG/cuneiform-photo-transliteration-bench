@@ -1,0 +1,19 @@
+{
+  "id": "T189b4691374e",
+  "system": "anthropic/claude-sonnet-5.5",
+  "input_hash": "a3ae120d7d38e115b05e05c04aab3b7d549752e8701e67d8b4060279a18ff9c9",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.013084,
+  "reserved_usd": "2.5204800",
+  "started_utc": "2026-12-08T06:30:00.318966+00:00",
+  "generation": "gen-1796711401-9VaaruB62jzqGXzCEgaE",
+  "served_model": "anthropic/claude-sonnet-5.5",
+  "usage": {
+    "prompt_tokens": 4197,
+    "completion_tokens": 469
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 5.79288591677323
+}

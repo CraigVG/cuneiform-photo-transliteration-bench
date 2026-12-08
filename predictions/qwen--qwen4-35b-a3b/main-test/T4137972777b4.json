@@ -1,0 +1,30 @@
+{
+  "id": "T4137972777b4",
+  "system": "qwen/qwen4-35b-a3b",
+  "input_hash": "826385a1ce2837882878d84d52ffe8a58627f55cce97dcf3b9bfe01fd245e06f",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "[...]-x",
+      "x-x",
+      "x-x"
+    ],
+    "reverse": [
+      "x-x",
+      "x-x"
+    ]
+  },
+  "cost_usd": 0.00055944,
+  "reserved_usd": "0.08650752",
+  "started_utc": "2026-12-08T07:03:03.735675+00:00",
+  "generation": "gen-1796713383-7cRtji39cWFyEsJenqZh",
+  "served_model": "qwen/qwen4-35b-a3b",
+  "usage": {
+    "prompt_tokens": 3282,
+    "completion_tokens": 1007
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"[...]-x\",\n    \"x-x\",\n    \"x-x\"\n  ],\n  \"reverse\": [\n    \"x-x\",\n    \"x-x\"\n  ]\n}",
+  "latency_s": 14.024563500192016
+}

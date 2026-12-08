@@ -1,0 +1,31 @@
+{
+  "id": "T99a1cc38c746",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "6b7753457338137eff94d4d05a1c21cbeff824490bce48688c851ac6c656cc06",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "uruk lugal [...]",
+      "[...] nita [...]",
+      "[...] 1(u) 2(asz) [...]"
+    ],
+    "reverse": [
+      "1(u) 2(asz) [...]",
+      "[...] x [...]",
+      "[...] [...]"
+    ]
+  },
+  "cost_usd": 0.0002681,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:59:11.942381+00:00",
+  "generation": "gen-1796713152-aT48KT8koVM57tPDMsoS",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 76
+  },
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"uruk lugal [...]\",\n    \"[...] nita [...]\",\n    \"[...] 1(u) 2(asz) [...]\"\n  ],\n  \"reverse\": [\n    \"1(u) 2(asz) [...]\",\n    \"[...] x [...]\",\n    \"[...] [...]\"\n  ]\n}\n```",
+  "latency_s": 2.006661416962743
+}

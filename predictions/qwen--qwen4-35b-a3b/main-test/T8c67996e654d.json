@@ -1,0 +1,37 @@
+{
+  "id": "T8c67996e654d",
+  "system": "qwen/qwen4-35b-a3b",
+  "input_hash": "e768c087d4c2eaaadf34c603acbaeb855a265df83e4022ba2cdde83944a8bb99",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x"
+    ]
+  },
+  "cost_usd": 0.00053088,
+  "reserved_usd": "0.08650752",
+  "started_utc": "2026-12-08T07:04:02.434062+00:00",
+  "generation": "gen-1796713442-j4V16Iq3whK7nh3RBBLU",
+  "served_model": "qwen/qwen4-35b-a3b",
+  "usage": {
+    "prompt_tokens": 3154,
+    "completion_tokens": 949
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x\"\n  ]\n}",
+  "latency_s": 4.0838251248933375
+}

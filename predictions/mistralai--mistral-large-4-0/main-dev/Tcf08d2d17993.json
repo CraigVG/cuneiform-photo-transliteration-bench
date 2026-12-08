@@ -1,0 +1,20 @@
+{
+  "id": "Tcf08d2d17993",
+  "system": "mistralai/mistral-large-4-0",
+  "input_hash": "8c5aa37561c5cd34f514d9eb943a9149c19701a03dffeceba2fe087b058b2d9e",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.0054404,
+  "reserved_usd": "0.7383040",
+  "started_utc": "2026-12-08T06:42:52.034863+00:00",
+  "generation": "gen-1796712172-S9wtcpqpWw7QcFnRMmmH",
+  "served_model": "mistralai/mistral-large-4-0",
+  "usage": {
+    "prompt_tokens": 1628,
+    "completion_tokens": 2048
+  },
+  "finish_reason": "length",
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 21.616389458067715
+}

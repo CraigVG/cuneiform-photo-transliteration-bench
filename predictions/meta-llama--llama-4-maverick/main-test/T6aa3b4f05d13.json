@@ -1,0 +1,48 @@
+{
+  "id": "T6aa3b4f05d13",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "a0e9320663cc6d40b8a39bfaaf8ad1c4b321aa0b09afd50e3693e61bcc44ae17",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) sila3 kasz szesz",
+      "1(u) 1(disz) sila3 kasz saga",
+      "1(u) 1(disz) sila3 ninda",
+      "1(u) 1(disz) sila3 ziz2 gur",
+      "1(u) 1(disz) gin2 szudun",
+      "1(u) 1(disz) gin2 esir2 had2",
+      "1(u) 1(disz) gin2 i3-nun",
+      "1(u) 1(disz) gin2 i3-sza-ah",
+      "1(u) 1(disz) ma-na szun2",
+      "1(u) 1(disz) gin2 naga si3-ga",
+      "1(u) 1(disz) gin2 ku3-babbar",
+      "1(u) 1(disz) ma-na uruda"
+    ],
+    "reverse": [
+      "szu-nigin2 1(disz) sila3 kasz",
+      "szu-nigin2 1(disz) sila3 ninda",
+      "szu-nigin2 1(disz) sila3 ziz2 gur",
+      "szu-nigin2 1(u) 4(disz) 1/2 gin2 szudun",
+      "szu-nigin2 1(u) 4(disz) 1/2 gin2 esir2 had2",
+      "szu-nigin2 1(u) 4(disz) 1/2 gin2 i3-nun",
+      "szu-nigin2 1(u) 4(disz) 1/2 gin2 i3-sza-ah",
+      "szu-nigin2 2(u) 1(disz) ma-na szun2",
+      "szu-nigin2 1(u) 4(disz) 1/2 gin2 naga si3-ga",
+      "szu-nigin2 1(u) 4(disz) 1/2 gin2 ku3-babbar",
+      "szu-nigin2 1(u) 4(disz) 1/2 ma-na uruda",
+      "mu-kux(DU)-ra2"
+    ]
+  },
+  "cost_usd": 0.00297143,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:46:36.542559+00:00",
+  "generation": "gen-1796712397-i0Ktzcga7ygR3pWjGBFe",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 499
+  },
+  "finish_reason": "stop",
+  "latency_s": 9.93206016626209
+}

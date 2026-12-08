@@ -1,0 +1,32 @@
+{
+  "id": "Tcc6291084f0c",
+  "system": "qwen/qwen4-35b-a3b",
+  "input_hash": "9be117ef2e89845e667b737fa96d1e0d95ecd30c610c9f995cc969078e0c24eb",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "[x]-x [x]-x [x]-x",
+      "[x]-x [x]-x [x]-x",
+      "[x]-x [x]-x [x]-x"
+    ],
+    "reverse": [
+      "[x]-x [x]-x",
+      "[x]-x",
+      "[x]-x [x]-x [x]-x",
+      "[x]-x [x]-x [x]-x"
+    ]
+  },
+  "cost_usd": 0.00067836,
+  "reserved_usd": "0.08650752",
+  "started_utc": "2026-12-08T07:04:46.369727+00:00",
+  "generation": "gen-1796713486-NjwC9j1EgcQpoyMyHf7j",
+  "served_model": "qwen/qwen4-35b-a3b",
+  "usage": {
+    "prompt_tokens": 3410,
+    "completion_tokens": 1316
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"[x]-x [x]-x [x]-x\",\n    \"[x]-x [x]-x [x]-x\",\n    \"[x]-x [x]-x [x]-x\"\n  ],\n  \"reverse\": [\n    \"[x]-x [x]-x\",\n    \"[x]-x\",\n    \"[x]-x [x]-x [x]-x\",\n    \"[x]-x [x]-x [x]-x\"\n  ]\n}",
+  "latency_s": 6.660587291698903
+}

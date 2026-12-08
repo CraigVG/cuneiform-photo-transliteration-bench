@@ -1,0 +1,42 @@
+{
+  "id": "T4475d462dec8",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "38de73206e729d785f059f4acc0d63aea930f9c6ff08978a0052c8ff32e10670",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "&C1",
+      "1. 1(disz) 1/2(disz) sila3 kasz",
+      "2. 1(disz) 1/2(disz) sila3 kasz",
+      "3. 1(disz) sila3 kasz",
+      "4. 1(disz) sila3 kasz",
+      "5. 1(disz) sila3 kasz",
+      "6. 1(disz) sila3 kasz",
+      "7. 1(disz) sila3 kasz",
+      "8. 1(disz) sila3 kasz",
+      "9. 1(disz) sila3 kasz",
+      "10. 1(disz) sila3 kasz"
+    ],
+    "reverse": [
+      "&C2",
+      "1. szu-nigin2 1(u) 1(disz) sila3 kasz",
+      "2. iti# sze-sag11-ku5",
+      "3. mu us2-sa bad3 mar-tu",
+      "4. mu# [...] x [...] x"
+    ],
+    "unplaced": []
+  },
+  "cost_usd": 0.00114978,
+  "reserved_usd": "0.21626880",
+  "started_utc": "2026-12-08T07:06:31.834153+00:00",
+  "generation": "gen-1796713591-OAoJYysN9ihkReLQF6fN",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2598,
+    "completion_tokens": 252
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"&C1\",\n    \"1. 1(disz) 1/2(disz) sila3 kasz\",\n    \"2. 1(disz) 1/2(disz) sila3 kasz\",\n    \"3. 1(disz) sila3 kasz\",\n    \"4. 1(disz) sila3 kasz\",\n    \"5. 1(disz) sila3 kasz\",\n    \"6. 1(disz) sila3 kasz\",\n    \"7. 1(disz) sila3 kasz\",\n    \"8. 1(disz) sila3 kasz\",\n    \"9. 1(disz) sila3 kasz\",\n    \"10. 1(disz) sila3 kasz\"\n  ],\n  \"reverse\": [\n    \"&C2\",\n    \"1. szu-nigin2 1(u) 1(disz) sila3 kasz\",\n    \"2. iti# sze-sag11-ku5\",\n    \"3. mu us2-sa bad3 mar-tu\",\n    \"4. mu# [...] x [...] x\"\n  ],\n  \"unplaced\": []\n}\n```",
+  "latency_s": 5.841151500120759
+}

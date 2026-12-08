@@ -1,0 +1,48 @@
+{
+  "id": "T0c80536d50c8",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "31e25d819edb67257f31f2e49fce8870c4b08c4776d7086725905dcdd2b9df07",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 5(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 5(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 3(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 3(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3"
+    ],
+    "reverse": [
+      "szunigin 3(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "szunigin 3(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(gesz2) 3(u) gurusz u4 5(disz)-sze3",
+      "1(gesz2) 3(u) gurusz u4 5(disz)-sze3",
+      "1(gesz2) 2(u) 7(disz) gurusz u4 5(disz)-sze3",
+      "1(gesz2) 2(u) 7(disz) gurusz u4 5(disz)-sze3",
+      "1(gesz2) 2(u) gurusz u4 5(disz)-sze3",
+      "1(gesz2) 2(u) gurusz u4 5(disz)-sze3",
+      "1(gesz2) 1(u) 4(disz) gurusz u4 5(disz)-sze3",
+      "1(gesz2) 1(u) 4(disz) gurusz u4 5(disz)-sze3",
+      "1(gesz2) 1(u) gurusz u4 5(disz)-sze3",
+      "1(gesz2) 1(u) gurusz u4 5(disz)-sze3"
+    ]
+  },
+  "cost_usd": 0.00150503,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:44:35.666506+00:00",
+  "generation": "gen-1796712275-o9KWnSBbJHkr3GYRUgtt",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 658
+  },
+  "finish_reason": "stop",
+  "latency_s": 13.35138237522915
+}

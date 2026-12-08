@@ -1,0 +1,31 @@
+{
+  "id": "Tdfe789c5b8ca",
+  "system": "anthropic/claude-haiku-5.5",
+  "input_hash": "b824bfbfde0c6cae5c2d85adc207e290ff4b1674d8b57592b94ea9aae2c565ea",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x x x x x",
+      "x x x x",
+      "x x x [...] x",
+      "x x x x"
+    ],
+    "reverse": [
+      "[...] x x x",
+      "x x x",
+      "x x"
+    ]
+  },
+  "cost_usd": 0.0016341,
+  "reserved_usd": "0.126024000",
+  "started_utc": "2026-12-08T06:51:48.751242+00:00",
+  "generation": "gen-1796712708-QrnFM7XPkjMQHDRg3P0m",
+  "served_model": "anthropic/claude-haiku-5.5",
+  "usage": {
+    "prompt_tokens": 11381,
+    "completion_tokens": 992
+  },
+  "finish_reason": "stop",
+  "latency_s": 6.580397958867252
+}

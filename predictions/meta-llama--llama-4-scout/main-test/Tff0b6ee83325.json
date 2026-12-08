@@ -1,0 +1,41 @@
+{
+  "id": "Tff0b6ee83325",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "3adaa8b872d04d5f5e8a59cbaeea6d0479fcaf125e782d518ce052757c0dbfc5",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "PISAN.DU URUX.BAR [...]",
+      "1(AS) 1/2 KASPU ERIN2(MA2) [...]",
+      "[...] NINDA2 SAR GI6 [...]",
+      "[...] NINDA2 SAR GI6 [...]",
+      "[...] x x x [...]",
+      "x [...]",
+      "x [...]",
+      "[...] x [...]"
+    ],
+    "reverse": [
+      "[...] x x [...]",
+      "[...] x x [...]",
+      "[...] x x [...]",
+      "[...] x x [...]",
+      "[...] x x [...]",
+      "[...] x x [...]",
+      "[...] x x [...]",
+      "[...] x x [...]"
+    ]
+  },
+  "cost_usd": 0.0005294,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:59:40.894844+00:00",
+  "generation": "gen-1796713181-MPPXnFVfsyjcOQucr2jG",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 173
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"PISAN.DU URUX.BAR [...]\",\n    \"1(AS) 1/2 KASPU ERIN2(MA2) [...]\",\n    \"[...] NINDA2 SAR GI6 [...]\",\n    \"[...] NINDA2 SAR GI6 [...]\",\n    \"[...] x x x [...]\",\n    \"x [...]\",\n    \"x [...]\",\n    \"[...] x [...]\"\n  ],\n  \"reverse\": [\n    \"[...] x x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x x [...]\"\n  ]\n}\n```",
+  "latency_s": 3.6095870421268046
+}

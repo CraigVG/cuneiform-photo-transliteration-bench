@@ -1,0 +1,48 @@
+{
+  "id": "T41bc76374ba7",
+  "system": "qwen/qwen4-35b-a3b",
+  "input_hash": "7f2451e679e241a8f932452c517d4ad3f6c373f4890c9dc61f6c08bfdd9153d4",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x"
+    ],
+    "reverse": [
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x"
+    ]
+  },
+  "cost_usd": 0.00067812,
+  "reserved_usd": "0.06365184",
+  "started_utc": "2026-12-08T06:38:49.192860+00:00",
+  "generation": "gen-1796711929-ZgEzdBdwLJJvYZi2heXk",
+  "served_model": "qwen/qwen4-35b-a3b",
+  "usage": {
+    "prompt_tokens": 2386,
+    "completion_tokens": 1486
+  },
+  "finish_reason": "stop",
+  "latency_s": 8.276980833150446
+}

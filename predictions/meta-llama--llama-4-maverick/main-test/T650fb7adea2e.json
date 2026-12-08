@@ -1,0 +1,48 @@
+{
+  "id": "T650fb7adea2e",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "fdb6647d01d79636a43392766e21ca9de4a491bde6d4988869fc68372a36dc3b",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x"
+    ],
+    "reverse": [
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x",
+      "1(u) 1(disz) masz2-sag x [...] x x"
+    ]
+  },
+  "cost_usd": 0.00132503,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:46:29.388848+00:00",
+  "generation": "gen-1796712389-BhxPO6YTVTDoMhNNEhA1",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 478
+  },
+  "finish_reason": "stop",
+  "latency_s": 7.150232833810151
+}

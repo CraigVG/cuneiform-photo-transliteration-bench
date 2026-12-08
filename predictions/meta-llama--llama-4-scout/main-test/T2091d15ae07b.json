@@ -1,0 +1,27 @@
+{
+  "id": "T2091d15ae07b",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "9ae44f4142311eae16fa034ea4736cc4f0ff27163e686a5039f07abe22ab2cc9",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "lu2-ut-"
+    ],
+    "reverse": [
+      "unplaced"
+    ]
+  },
+  "cost_usd": 0.0004865,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:20.943283+00:00",
+  "generation": "gen-1796713101-6LlDfImOU74Loi7OOfym",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 30
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"lu2-ut-\"\n  ],\n  \"reverse\": [\n    \"unplaced\"\n  ]\n}",
+  "latency_s": 1.3014157079160213
+}

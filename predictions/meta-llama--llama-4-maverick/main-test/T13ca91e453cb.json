@@ -1,0 +1,48 @@
+{
+  "id": "T13ca91e453cb",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "46f08256cae079455086c4137967ee9692c84964cfcc79a4c7823b726efe6c3d",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3",
+      "1(u) 1(gesz2) 4(u) 8(disz) gurusz u4 1(disz)-sze3"
+    ],
+    "reverse": [
+      "1(gesz2) 3(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "1(gesz2) 3(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "1(gesz2) 3(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "1(gesz2) 3(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "1(gesz2) 3(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "1(gesz2) 3(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "1(gesz2) 3(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "1(gesz2) 3(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "1(gesz2) 3(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "1(gesz2) 3(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "szu-nigin2 2(gesz'u) 3(gesz2) 4(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "iti 1(u) 2(disz)-sze3"
+    ]
+  },
+  "cost_usd": 0.00163603,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:44:44.366019+00:00",
+  "generation": "gen-1796712284-297OOHLTYMaaROEgnn8e",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 789
+  },
+  "finish_reason": "stop",
+  "latency_s": 10.769999042153358
+}

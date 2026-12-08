@@ -1,0 +1,22 @@
+{
+  "id": "T17c733785d5c",
+  "system": "qwen/qwen3-vl-235b-a22b-instruct",
+  "input_hash": "979b4d14108dee5e18cd98b6378ec3c4aec92004bb670a923c2e82df98181426",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [],
+    "reverse": [],
+    "unplaced": []
+  },
+  "cost_usd": 0.0004958,
+  "reserved_usd": "0.05809024",
+  "generation": "gen-1796703681-7CO5bVjwbur3Rras1Ucm",
+  "served_model": "qwen/qwen3-vl-235b-a22b-instruct",
+  "usage": {
+    "prompt_tokens": 2180,
+    "completion_tokens": 20
+  },
+  "raw_output": "{\n  \"obverse\": [],\n  \"reverse\": [],\n  \"unplaced\": []\n}",
+  "latency_s": 1.9729974172078073
+}

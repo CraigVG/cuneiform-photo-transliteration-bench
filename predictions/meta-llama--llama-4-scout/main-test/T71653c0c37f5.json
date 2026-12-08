@@ -1,0 +1,35 @@
+{
+  "id": "T71653c0c37f5",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "0844650b7809e46677d75b6842ceef1b34cb9782459703defd1882078be9723b",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "ur2 u4 1(u) 1(diš) 1(u) 1(diš) [...]",
+      "1(bara2) 3(diš) sar 1(bara2) 2(diš) sar [...]",
+      "[...] 1(u) 4(diš) 1(u) 4(diš) [...]",
+      "[...] x x [...]",
+      "[...] x [...]"
+    ],
+    "reverse": [
+      "1(bara2) 3(diš) sar [...]",
+      "1(u) 1(diš) 2(u) 8(diš) [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]"
+    ]
+  },
+  "cost_usd": 0.000296,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:59:00.760397+00:00",
+  "generation": "gen-1796713140-bMgk7eRl5KwvS5oaE34J",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 169
+  },
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"ur2 u4 1(u) 1(diš) 1(u) 1(diš) [...]\",\n    \"1(bara2) 3(diš) sar 1(bara2) 2(diš) sar [...]\",\n    \"[...] 1(u) 4(diš) 1(u) 4(diš) [...]\",\n    \"[...] x x [...]\",\n    \"[...] x [...]\"\n  ],\n  \"reverse\": [\n    \"1(bara2) 3(diš) sar [...]\",\n    \"1(u) 1(diš) 2(u) 8(diš) [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ]\n}\n```",
+  "latency_s": 2.747497625183314
+}

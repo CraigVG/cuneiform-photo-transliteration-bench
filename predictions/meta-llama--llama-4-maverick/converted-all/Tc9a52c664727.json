@@ -1,0 +1,44 @@
+{
+  "id": "Tc9a52c664727",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "8402905e7f9b077c7f65d50dfad7bf76738a62c5ead809c60927bd13f5ead75b",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(disz) sila3 kasz szesz2",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x",
+      "1(disz) sila3 kasz x x x x"
+    ],
+    "reverse": [
+      "szu ba-ti",
+      "iti sze-sag11-ku5",
+      "mu en {d}inanna masz2-e i3-pad3"
+    ],
+    "unplaced": []
+  },
+  "cost_usd": 0.00113303,
+  "reserved_usd": "0.21626880",
+  "started_utc": "2026-12-08T07:08:37.508857+00:00",
+  "generation": "gen-1796713717-nmyUoqwaPrsVdvBQ5FYx",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 286
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sila3 kasz szesz2\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\",\n    \"1(disz) sila3 kasz x x x x\"\n  ],\n  \"reverse\": [\n    \"szu ba-ti\",\n    \"iti sze-sag11-ku5\",\n    \"mu en {d}inanna masz2-e i3-pad3\"\n  ],\n  \"unplaced\": []\n}\n```",
+  "latency_s": 4.918011124711484
+}

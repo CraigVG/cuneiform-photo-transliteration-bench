@@ -1,0 +1,15 @@
+.env
+.env.*
+*.token
+*.key
+*credentials*
+__pycache__/
+*.pyc
+*.tmp
+*.lock
+data/photos/
+data/cache/
+.venv/
+*.log
+
+data/photos

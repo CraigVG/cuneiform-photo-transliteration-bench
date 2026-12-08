@@ -1,0 +1,33 @@
+{
+  "id": "Ta92293d38ef2",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "9020615cc7f0927776930939c5f0b1e5bd488cf50293c5ef69752d9342352deb",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x"
+    ]
+  },
+  "cost_usd": 0.0002801,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:59:15.713179+00:00",
+  "generation": "gen-1796713155-sbKiiaNYtRB7IEstytAd",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 116
+  },
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\"\n  ]\n}\n```",
+  "latency_s": 2.8084456250071526
+}

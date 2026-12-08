@@ -1,0 +1,35 @@
+{
+  "id": "T5f9da82dbeb0",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "2cbb4d7aa97b22c1e6e218827ea87e525e2a605e79329c06a99b5a5c6f4e397d",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "en 3(dumu)-nin-a szu-gar",
+      "ur-szisz-tar en 3(dumu)-nin-a szu-gar",
+      "3(dumu)-nin-a szu-gar en 3(dumu)-nin-a szu-gar",
+      "szu-gar 3(dumu)-nin-a szu-gar en 3(dumu)-nin-a",
+      "3(dumu)-nin-a szu-gar en 3(dumu)-nin-a szu-gar"
+    ],
+    "reverse": [
+      "i 3(u) sze 3(asz) 3(u) sze 1(asz) gi",
+      "3(u) sze 3(asz) 3(u) sze 1(asz) gi",
+      "3(u) sze 3(asz) 3(u) sze 1(asz) gi",
+      "3(u) sze 3(asz) 3(u) sze 1(asz) gi",
+      "3(u) sze 3(asz) 3(u) sze 1(asz) gi"
+    ]
+  },
+  "cost_usd": 0.0003339,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:54.122576+00:00",
+  "generation": "gen-1796713134-Rz9gT4ySV1OdeKxBU7VH",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2598,
+    "completion_tokens": 247
+  },
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"en 3(dumu)-nin-a szu-gar\",\n    \"ur-szisz-tar en 3(dumu)-nin-a szu-gar\",\n    \"3(dumu)-nin-a szu-gar en 3(dumu)-nin-a szu-gar\",\n    \"szu-gar 3(dumu)-nin-a szu-gar en 3(dumu)-nin-a\",\n    \"3(dumu)-nin-a szu-gar en 3(dumu)-nin-a szu-gar\"\n  ],\n  \"reverse\": [\n    \"i 3(u) sze 3(asz) 3(u) sze 1(asz) gi\",\n    \"3(u) sze 3(asz) 3(u) sze 1(asz) gi\",\n    \"3(u) sze 3(asz) 3(u) sze 1(asz) gi\",\n    \"3(u) sze 3(asz) 3(u) sze 1(asz) gi\",\n    \"3(u) sze 3(asz) 3(u) sze 1(asz) gi\"\n  ]\n}\n```",
+  "latency_s": 4.249505917076021
+}

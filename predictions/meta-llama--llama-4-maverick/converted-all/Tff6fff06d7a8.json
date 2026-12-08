@@ -1,0 +1,13 @@
+{
+  "id": "Tff6fff06d7a8",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "622dd0bc2451de470f57bc5de8ee503a58aabb60d4e1840fe6a86d96b7ce6d19",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "0.21626880",
+  "started_utc": "2026-12-08T07:08:52.245152+00:00",
+  "note": "HTTP 429",
+  "latency_s": 0.37886137515306473
+}

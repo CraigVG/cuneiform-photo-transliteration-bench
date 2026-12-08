@@ -1,0 +1,43 @@
+{
+  "id": "T791d18d50a93",
+  "system": "openai/gpt-6.2-sol",
+  "input_hash": "0fbad48820641f7af577eb2f871c2830289a3b543bb4761d92bdbb8f67475d1a",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "[...] x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x"
+    ],
+    "reverse": [
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "[...] x x"
+    ]
+  },
+  "cost_usd": 0.018896,
+  "reserved_usd": "2.6454800",
+  "started_utc": "2026-12-08T06:34:15.643221+00:00",
+  "generation": "gen-1796711655-od5B1w1Murxx9xFfcOKl",
+  "served_model": "openai/gpt-6.2-sol",
+  "usage": {
+    "prompt_tokens": 3739,
+    "completion_tokens": 955
+  },
+  "latency_s": 25.080946958623827
+}

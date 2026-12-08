@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it and the individual editions and photographs."
+title: "Cuneiform Photo Transliteration Benchmark"
+version: "1.0"
+date-released: 2026-12-08
+authors:
+  - given-names: Craig
+    family-names: Vander Galien
+    orcid: https://orcid.org/0009-0002-7714-2210
+repository-code: https://github.com/CraigVG/cuneiform-photo-transliteration-bench
+# DOI pending; not yet registered.

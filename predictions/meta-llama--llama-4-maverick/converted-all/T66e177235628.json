@@ -1,0 +1,36 @@
+{
+  "id": "T66e177235628",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "7d9bf9a76994a9cc1b1ee0bb827afb768b41ff822d435ceb7bb65a76af5ae141",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "&C1",
+      "1. 1(disz) sila3 kasz",
+      "2. 1(disz) sila3 ninda",
+      "3. 1(disz) gin2 kasz",
+      "4. 1(disz) gin2 ninda"
+    ],
+    "reverse": [
+      "&C2",
+      "1. szesz-x [...]",
+      "2. 1(u) 4(disz) x [...]",
+      "3. x x x [...]",
+      "4. x [...] x"
+    ],
+    "unplaced": []
+  },
+  "cost_usd": 0.00103378,
+  "reserved_usd": "0.21626880",
+  "started_utc": "2026-12-08T07:07:04.619520+00:00",
+  "generation": "gen-1796713624-C7UNJeaz9VvntPQnxVmx",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2598,
+    "completion_tokens": 136
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"&C1\",\n    \"1. 1(disz) sila3 kasz\",\n    \"2. 1(disz) sila3 ninda\",\n    \"3. 1(disz) gin2 kasz\",\n    \"4. 1(disz) gin2 ninda\"\n  ],\n  \"reverse\": [\n    \"&C2\",\n    \"1. szesz-x [...]\",\n    \"2. 1(u) 4(disz) x [...]\",\n    \"3. x x x [...]\",\n    \"4. x [...] x\"\n  ],\n  \"unplaced\": []\n}\n```",
+  "latency_s": 11.031620792113245
+}

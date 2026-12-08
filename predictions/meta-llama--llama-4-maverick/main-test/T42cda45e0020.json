@@ -1,0 +1,48 @@
+{
+  "id": "T42cda45e0020",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "f1bdc4c77e68f49abe2912516feae852a862bf139843b493110c65776a321106",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(gesz2) 4(u) gur",
+      "sza3 x [...] x x x",
+      "a2 x [...] x x x",
+      "nig2-kasz7 [...] x x x",
+      "sza3 [...] x x x x",
+      "a2 lu2 x x x x x",
+      "nig2-kasz7 x x x x x",
+      "sza3 [...] x x x x",
+      "a2 lu2 x x x x x",
+      "nig2-kasz7 x x x x x"
+    ],
+    "reverse": [
+      "1(u) 8(disz) 1/2(disz) gur",
+      "sza3-bi2-ta",
+      "1(u) 5(disz) 1/2(disz) gur",
+      "nig2-kasz7 sza3 x [...] x",
+      "1(u) 4(disz) gur",
+      "a2 lu2 hun-ga2",
+      "1(u) 2(disz) gur",
+      "nig2-kasz7 sza3 x [...] x",
+      "1(u) 1(disz) gur",
+      "a2 lu2 hun-ga2",
+      "szunigin 1(gesz'u) 4(gesz2) 4(u) 1(disz) 1/2(disz) gur",
+      "szunigin 3(u) 1(disz) gur",
+      "a2 lu2 hun-ga2",
+      "la2-ia3 1(gesz2) 3(u) 4(disz) 1/2(disz) gur"
+    ]
+  },
+  "cost_usd": 0.00284343,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:45:55.602704+00:00",
+  "generation": "gen-1796712355-Jr2QB3ech8Bw6UI1r3jy",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 371
+  },
+  "finish_reason": "stop",
+  "latency_s": 7.14948366722092
+}

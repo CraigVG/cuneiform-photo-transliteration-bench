@@ -1,0 +1,43 @@
+{
+  "id": "Tcf08d2d17993",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "8c5aa37561c5cd34f514d9eb943a9149c19701a03dffeceba2fe087b058b2d9e",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) sila3 kasz",
+      "1(u) 1(disz) sila3 ninda",
+      "1(u) 1(disz) sila3 zu2-lum",
+      "1(u) 1(disz) sila3 kasz",
+      "1(u) 1(disz) sila3 ninda",
+      "1(u) 1(disz) sila3 zu2-lum",
+      "1(u) 1(disz) sila3 kasz",
+      "1(u) 1(disz) sila3 ninda",
+      "1(u) 1(disz) sila3 zu2-lum",
+      "1(u) 1(disz) sila3 kasz",
+      "1(u) 1(disz) sila3 ninda",
+      "1(u) 1(disz) sila3 zu2-lum"
+    ],
+    "reverse": [
+      "szu-nigin2 4(u) 8(disz) sila3 kasz",
+      "szu-nigin2 4(u) 8(disz) sila3 ninda",
+      "szu-nigin2 4(u) 8(disz) sila3 zu2-lum",
+      "iti sze-sag11-ku5",
+      "mu {d}szu-{d}suen lugal-e na-ru2-a-mah {d}en-lil2-ra mu-ne-ru",
+      "x [...]",
+      "x [...]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.00117903,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:35:31.835625+00:00",
+  "generation": "gen-1796711731-T8Fy2kRwsSZVP89hc0B2",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 332
+  },
+  "latency_s": 4.924066750332713
+}

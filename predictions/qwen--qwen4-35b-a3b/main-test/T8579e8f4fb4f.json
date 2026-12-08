@@ -1,0 +1,29 @@
+{
+  "id": "T8579e8f4fb4f",
+  "system": "qwen/qwen4-35b-a3b",
+  "input_hash": "08bf94cafa16f9061220d400ed5365027c3ae2c805caf6f153f530eea0500ba6",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "x x [x] x x x",
+      "x x x x x x x"
+    ],
+    "reverse": [
+      "x x x [x] x x",
+      "x x x x x x"
+    ]
+  },
+  "cost_usd": 0.00107148,
+  "reserved_usd": "0.08650752",
+  "started_utc": "2026-12-08T07:03:59.123828+00:00",
+  "generation": "gen-1796713439-USqhsDfk7YoBu6nB68cm",
+  "served_model": "qwen/qwen4-35b-a3b",
+  "usage": {
+    "prompt_tokens": 8534,
+    "completion_tokens": 1554
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"x x [x] x x x\",\n    \"x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x [x] x x\",\n    \"x x x x x x\"\n  ]\n}",
+  "latency_s": 9.346488750074059
+}

@@ -1,0 +1,19 @@
+{
+  "id": "T478196de9248",
+  "system": "openai/gpt-6.1-terra",
+  "input_hash": "d675c0599c999afd6f6b3715881b4a82507da861f873f3afc2065d3024b65622",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "empty",
+  "lines": {},
+  "cost_usd": 0.0093105,
+  "reserved_usd": "1.32274000",
+  "started_utc": "2026-12-08T06:32:52.945603+00:00",
+  "generation": "gen-1796711573-c0sI9k3EJnJNZ9ki2e3A",
+  "served_model": "openai/gpt-6.1-terra",
+  "usage": {
+    "prompt_tokens": 4661,
+    "completion_tokens": 697
+  },
+  "note": "No physical lines returned",
+  "latency_s": 16.27022820804268
+}

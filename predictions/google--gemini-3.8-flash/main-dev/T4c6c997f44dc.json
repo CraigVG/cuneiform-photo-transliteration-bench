@@ -1,0 +1,19 @@
+{
+  "id": "T4c6c997f44dc",
+  "system": "google/gemini-3.8-flash",
+  "input_hash": "b4c6979c881be3a8f0fada6255ecd99532d4db4ef32598fae27bd393ad82c550",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.00857625,
+  "reserved_usd": "0.881972025",
+  "started_utc": "2026-12-08T06:33:18.322105+00:00",
+  "generation": "gen-1796711598-7QkdM9hv30UivUWf08Hi",
+  "served_model": "google/gemini-3.8-flash",
+  "usage": {
+    "prompt_tokens": 1215,
+    "completion_tokens": 2044
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 17.20974012464285
+}

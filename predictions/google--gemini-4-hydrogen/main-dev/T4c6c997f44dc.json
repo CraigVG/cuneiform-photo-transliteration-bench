@@ -1,0 +1,19 @@
+{
+  "id": "T4c6c997f44dc",
+  "system": "google/gemini-4-hydrogen",
+  "input_hash": "b4c6979c881be3a8f0fada6255ecd99532d4db4ef32598fae27bd393ad82c550",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.0172305,
+  "reserved_usd": "1.6035855",
+  "started_utc": "2026-12-08T06:33:17.571538+00:00",
+  "generation": "gen-1796711597-wvQVLDGpwgMn1dOtgvpP",
+  "served_model": "google/gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 1247,
+    "completion_tokens": 2048
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 14.838219875004143
+}

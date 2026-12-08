@@ -1,0 +1,30 @@
+{
+  "id": "Taee7d1571e9c",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "a0e690c1f26c39ee19800579b5dfddc053119c4ad49c16cfdabe1de417f0161d",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "urudu lu a-gi-bi lu2 ensi2",
+      "ki a-pir3-hi lu2 gi-gi-[...]",
+      "[...] lu2 gi-gi-[...]",
+      "[...] 1(ban2) sze bar [...]"
+    ],
+    "reverse": [
+      "u4 10(disz) ba-zi2 [...]",
+      "iti sig4 [...]",
+      "mu [...] ensi2 [...]"
+    ]
+  },
+  "cost_usd": 0.0007424,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T06:35:12.903157+00:00",
+  "generation": "gen-1796711714-xb0ZjR4Mvffo4ajslEd8",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 109
+  },
+  "latency_s": 5.416704167146236
+}

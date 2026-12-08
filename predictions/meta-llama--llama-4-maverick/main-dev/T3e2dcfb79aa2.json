@@ -1,0 +1,49 @@
+{
+  "id": "T3e2dcfb79aa2",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "978efb8c220155e6e423ea799df2be8c83792511083dd9e3160aeb84364d0536",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) sila3 kasz",
+      "1(u) 1(disz) sila3 ninda",
+      "1(u) 1(disz) sila3 zu2-lum",
+      "1(u) 1(disz) gin2 i3",
+      "1(u) 1(disz) gin2 szah2",
+      "1(disz) masz2 1(disz) sila3",
+      "1(u) 1(disz) gin2 ninda",
+      "1(u) 1(disz) gin2 kasz",
+      "1(u) 1(disz) gin2 zu2-lum",
+      "1(u) 1(disz) gin2 i3",
+      "1(u) 1(disz) gin2 szah2",
+      "1(disz) masz2 1(disz) sila3",
+      "1(u) 1(disz) gin2 ninda"
+    ],
+    "reverse": [
+      "1(u) 1(disz) gin2 kasz",
+      "1(u) 1(disz) gin2 zu2-lum",
+      "1(u) 1(disz) gin2 i3",
+      "1(u) 1(disz) gin2 szah2",
+      "1(disz) masz2 1(disz) sila3",
+      "1(u) 1(disz) gin2 ninda",
+      "1(u) 1(disz) gin2 kasz",
+      "1(u) 1(disz) gin2 zu2-lum",
+      "1(u) 1(disz) gin2 i3",
+      "1(u) 1(disz) gin2 szah2",
+      "1(disz) masz2 1(disz) sila3",
+      "1(u) 1(disz) gin2 ninda",
+      "szu-nigin2 4(ban2) 1(disz) sila3 ninda"
+    ]
+  },
+  "cost_usd": 0.00290843,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:32:15.170545+00:00",
+  "generation": "gen-1796711535-K4FniXr1HdB3ihQR6cqM",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 436
+  },
+  "latency_s": 8.009858875069767
+}

@@ -1,0 +1,31 @@
+{
+  "id": "T83aeff8a2461",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "67f8a48bc1c2af1d680c39c86812f1db6f0397153735cd4863f32a0dcca88ac0",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(disz) masz-sze lu2",
+      "1(disz) sila4 nita2",
+      "szu-nigin2 2(disz) sila4 nita2 masz-sze lu2"
+    ],
+    "reverse": [
+      "mu {d}szu-{d}suen lugal-e {d}szara2-ra in-gar-ra-ta",
+      "mu en {d}inanna masz-e i3-pad3 ba-hun-ga2-sze3"
+    ],
+    "unplaced": []
+  },
+  "cost_usd": 0.00102478,
+  "reserved_usd": "0.21626880",
+  "started_utc": "2026-12-08T07:07:38.456266+00:00",
+  "generation": "gen-1796713658-foYPN4DHyKk3Q5kjqYul",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2598,
+    "completion_tokens": 127
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) masz-sze lu2\",\n    \"1(disz) sila4 nita2\",\n    \"szu-nigin2 2(disz) sila4 nita2 masz-sze lu2\"\n  ],\n  \"reverse\": [\n    \"mu {d}szu-{d}suen lugal-e {d}szara2-ra in-gar-ra-ta\",\n    \"mu en {d}inanna masz-e i3-pad3 ba-hun-ga2-sze3\"\n  ],\n  \"unplaced\": []\n}\n```",
+  "latency_s": 3.11857687542215
+}

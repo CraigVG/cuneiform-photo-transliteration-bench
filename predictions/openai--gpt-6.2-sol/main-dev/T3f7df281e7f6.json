@@ -1,0 +1,19 @@
+{
+  "id": "T3f7df281e7f6",
+  "system": "openai/gpt-6.2-sol",
+  "input_hash": "12f6b1651493addece772d69de8d7af577ccf9bfbcdc14a5180085c8fa0b0838",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.0465335,
+  "reserved_usd": "2.6454800",
+  "started_utc": "2026-12-08T06:32:33.921201+00:00",
+  "generation": "gen-1796711554-550q0oLpgU2SMJBKkzF1",
+  "served_model": "openai/gpt-6.2-sol",
+  "usage": {
+    "prompt_tokens": 10422,
+    "completion_tokens": 2048
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 49.38134558266029
+}

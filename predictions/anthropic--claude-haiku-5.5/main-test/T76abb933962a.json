@@ -1,0 +1,20 @@
+{
+  "id": "T76abb933962a",
+  "system": "anthropic/claude-haiku-5.5",
+  "input_hash": "e20526791b0e6926f03428186a274fef80cd1218b2281ebc8cba8cb82b385701",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.0006942,
+  "reserved_usd": "0.126024000",
+  "started_utc": "2026-12-08T06:50:55.520156+00:00",
+  "generation": "gen-1796712655-nKHMiPQdhjDJNWHUUjYs",
+  "served_model": "anthropic/claude-haiku-5.5",
+  "usage": {
+    "prompt_tokens": 3827,
+    "completion_tokens": 623
+  },
+  "finish_reason": "stop",
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 4.084163041785359
+}

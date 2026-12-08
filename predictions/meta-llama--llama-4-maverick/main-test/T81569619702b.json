@@ -1,0 +1,48 @@
+{
+  "id": "T81569619702b",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "8a095c823a828dc02125308256e34ee3c00fa5a84edda773fddfcc95740a9af5",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(gesz2) 4(u) gur",
+      "sza3-bi-ta",
+      "1(gesz2) 4(u) sze gur",
+      "nig2-gal2-la",
+      "1(u) la2 1(disz) 1/2(disz) sila3 sze-ba",
+      "iti sze-sag11-ku5-ta",
+      "iti ezem-dnin-a-zu-sze3",
+      "iti 4(disz)-kam",
+      "iti 1(u)-sze3",
+      "1(u) 8(disz) 1/2(disz) sila3 sze gur",
+      "sze-ba erin2-na",
+      "1(u) 5(disz) 1/2(disz) sila3 gur",
+      "sze-ba geme2 u3 dumu",
+      "1(u) 4(disz) 1(barig) 4(ban2) 7(disz) sila3 1/2(disz) sila3 gur",
+      "szunigin 1(gesz'u) 4(gesz2) 4(u) 4(disz) 1(barig) 2(ban2) 8(disz) sila3 gur"
+    ],
+    "reverse": [
+      "sze-ba iti 1(u)-kam",
+      "mu en {d}inanna ba-hun",
+      "1(u) 5(disz) gur",
+      "1(u) 8(disz) gur",
+      "1(u) 4(disz) 1(barig) 4(ban2) 7(disz) sila3 1/2(disz) sila3 gur",
+      "sze-ba erin2-na",
+      "sze-ba geme2 u3 dumu",
+      "szunigin 1(gesz'u) 4(gesz2) 4(u) 4(disz) 1(barig) 2(ban2) 8(disz) sila3 gur",
+      "x [...] x x"
+    ]
+  },
+  "cost_usd": 0.00293043,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:46:55.375327+00:00",
+  "generation": "gen-1796712415-Eo9hSb8NUIhvBh45Wik7",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 458
+  },
+  "finish_reason": "stop",
+  "latency_s": 8.30351108405739
+}

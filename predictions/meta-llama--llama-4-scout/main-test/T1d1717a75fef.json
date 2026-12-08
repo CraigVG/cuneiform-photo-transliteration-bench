@@ -1,0 +1,30 @@
+{
+  "id": "T1d1717a75fef",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "762f38e63dfbaac7306b79a5e6a94c2894884b7b679881510547b082f8f4ac3f",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "mu en-me-barag-si ensik nam-en-nun",
+      "[mu] nam-en-nun ba-hun-g[á]",
+      "ki-áĝ ĝá-ki-áĝ é ĝá-é",
+      "é ĝá-é [...]",
+      "mu en-me-barag-si [...]",
+      "[...]"
+    ],
+    "reverse": []
+  },
+  "cost_usd": 0.0005027,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:58:18.937255+00:00",
+  "generation": "gen-1796713099-XbChO9HMQfkxC4VB2T9C",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 84
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"mu en-me-barag-si ensik nam-en-nun\",\n    \"[mu] nam-en-nun ba-hun-g[á]\",\n    \"ki-áĝ ĝá-ki-áĝ é ĝá-é\",\n    \"é ĝá-é [...]\",\n    \"mu en-me-barag-si [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": []\n}",
+  "latency_s": 2.4377271248959005
+}

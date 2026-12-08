@@ -1,0 +1,49 @@
+{
+  "id": "T8337f54c80fd",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "7c8c8dbf07f15289869b30e1b4cb8da6429938c3626121ad749801c2d52dabe0",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "&C1 $ beginning of column 1",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "$ rest of column 1 blank",
+      "&C2 $ beginning of column 2",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "$ rest of column 2 blank"
+    ],
+    "reverse": [
+      "[]"
+    ],
+    "unplaced": []
+  },
+  "cost_usd": 0.00118578,
+  "reserved_usd": "0.21626880",
+  "started_utc": "2026-12-08T07:07:33.792538+00:00",
+  "generation": "gen-1796713653-ZbhQ1qDuwwfsO4dHEnyv",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2598,
+    "completion_tokens": 288
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"&C1 $ beginning of column 1\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"$ rest of column 1 blank\",\n    \"&C2 $ beginning of column 2\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"$ rest of column 2 blank\"\n  ],\n  \"reverse\": [\n    \"[]\"\n  ],\n  \"unplaced\": []\n}\n```",
+  "latency_s": 5.191869500093162
+}

@@ -1,0 +1,20 @@
+{
+  "id": "T927146e90b04",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "eb1a98b0d87492893fdd477cd2f5f6ed13cedc57fec208ca648086f86f63f1c7",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.00370773,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:41:04.857556+00:00",
+  "generation": "gen-1796712064-BFR2Ptfmz1YYhyaydUZC",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 2048
+  },
+  "finish_reason": "length",
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 26.50157095817849
+}

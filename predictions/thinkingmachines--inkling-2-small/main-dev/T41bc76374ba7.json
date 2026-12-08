@@ -1,0 +1,20 @@
+{
+  "id": "T41bc76374ba7",
+  "system": "thinkingmachines/inkling-2-small",
+  "input_hash": "7f2451e679e241a8f932452c517d4ad3f6c373f4890c9dc61f6c08bfdd9153d4",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.00126505,
+  "reserved_usd": "0.15831040",
+  "started_utc": "2026-12-08T06:38:55.527463+00:00",
+  "generation": "gen-1796711935-jlbXBEQ5Pise48NOxJWo",
+  "served_model": "thinkingmachines/inkling-2-small",
+  "usage": {
+    "prompt_tokens": 1607,
+    "completion_tokens": 2048
+  },
+  "finish_reason": "length",
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 19.744448625016958
+}

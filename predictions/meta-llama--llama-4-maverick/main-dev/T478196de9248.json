@@ -1,0 +1,49 @@
+{
+  "id": "T478196de9248",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "d675c0599c999afd6f6b3715881b4a82507da861f873f3afc2065d3024b65622",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) sila3 kasz#",
+      "1(u) 1(disz) sila3 ninda",
+      "1(u) 1(disz) sila3 ziz2",
+      "1(u) 1(disz) sila3 zid2#",
+      "1(u) 1(disz) gin2# [x] x [...]",
+      "1(u) 1(disz) ma-na# siki# [...]",
+      "1(u) 1(disz) udu# nita2#",
+      "1(u) 1(disz) sila3 i3-nun#",
+      "1(u) 1(disz) sila3 i3-sag3#",
+      "1(u) 1(disz) gin2 ku3-babbar#",
+      "szu+gid2#",
+      "iti sze-sag11-ku5#",
+      "mu en-mah-gal#-[an-na] en# {d}inanna# ba-hun#"
+    ],
+    "reverse": [
+      "1(u) 5(disz) udu# nita2#",
+      "1(u) 1(disz) sila3 kasz#",
+      "1(u) 1(disz) sila3 ninda#",
+      "1(u) 1(disz) sila3 ziz2#",
+      "1(u) 1(disz) sila3 zid2#-gu2#",
+      "1(u) 1(disz) gin2 ku3-babbar#",
+      "1(u) 1(disz) ma-na siki#",
+      "1(u) 1(disz) sila3 i3-nun#",
+      "1(u) 1(disz) sila3 i3-sag3#",
+      "szu+gid2#",
+      "iti# [...]",
+      "mu# [...] x# [...]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.00132478,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:33:01.650117+00:00",
+  "generation": "gen-1796711581-oequxZQ3rs9D3yQRk3tY",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 2598,
+    "completion_tokens": 427
+  },
+  "latency_s": 9.343590874690562
+}

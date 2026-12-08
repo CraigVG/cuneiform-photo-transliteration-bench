@@ -1,0 +1,13 @@
+{
+  "id": "Tf43bd92d9dbe",
+  "system": "meta/muse-wonder",
+  "input_hash": "617f101765120a76f0ebae2c1171a9cff08ec46bb41352833daa5dbf18b2e247",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "4.235264",
+  "started_utc": "2026-12-08T06:36:16.531189+00:00",
+  "note": "HTTP 402",
+  "latency_s": 0.3016618746332824
+}

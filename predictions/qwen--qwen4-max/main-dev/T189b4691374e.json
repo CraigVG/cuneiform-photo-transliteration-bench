@@ -1,0 +1,33 @@
+{
+  "id": "T189b4691374e",
+  "system": "qwen/qwen4-max",
+  "input_hash": "a3ae120d7d38e115b05e05c04aab3b7d549752e8701e67d8b4060279a18ff9c9",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(disz) ma-na ku3-babbar",
+      "ki ur-{d}nin-gesz-zi-da-ta",
+      "{d}szu-{d}suen-i3-szu",
+      "su-ba-an-ti",
+      "iti szu-esz5-sza ud 2(u) 3(disz)"
+    ],
+    "reverse": [
+      "mu en {d}nanna",
+      "kar-zi-da",
+      "ba-hun",
+      "u3 ma2-gur8",
+      "ba-ab-gid2"
+    ]
+  },
+  "cost_usd": 0.011033775,
+  "reserved_usd": "1.79000520000",
+  "started_utc": "2026-12-08T06:30:00.317111+00:00",
+  "generation": "gen-1796711401-txlphP3n61HuFnT5c5kg",
+  "served_model": "qwen/qwen4-max",
+  "usage": {
+    "prompt_tokens": 3090,
+    "completion_tokens": 1551
+  },
+  "latency_s": 24.570803083945066
+}

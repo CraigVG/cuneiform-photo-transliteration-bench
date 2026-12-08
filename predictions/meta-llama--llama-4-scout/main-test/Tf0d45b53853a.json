@@ -1,0 +1,39 @@
+{
+  "id": "Tf0d45b53853a",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "6f595adb03ff9a44a78ec4ea97d2aea25c025799d1731d0705472e9bad7abd5f",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "uruk lu2 ninnun2 [...]",
+      "en2-li2 ki sag10 [...]",
+      "[...] x x x [...]",
+      "[...] x x x [...]",
+      "[...] x x x [...]",
+      "[...] x x x [...]",
+      "[mu]-en2-[...]"
+    ],
+    "reverse": [
+      "en2-li2 ki sag10 [...]",
+      "[...] x x x [...]",
+      "[...] x x x [...]",
+      "[...] x x x [...]",
+      "[...] x x x [...]",
+      "[...] x x x [...]",
+      "[mu]-en2-[...]"
+    ]
+  },
+  "cost_usd": 0.0007562,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T06:59:34.779026+00:00",
+  "generation": "gen-1796713174-A6ZuR3AX2TJrkAX4cepJ",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 7097,
+    "completion_tokens": 155
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"uruk lu2 ninnun2 [...]\",\n    \"en2-li2 ki sag10 [...]\",\n    \"[...] x x x [...]\",\n    \"[...] x x x [...]\",\n    \"[...] x x x [...]\",\n    \"[...] x x x [...]\",\n    \"[mu]-en2-[...]\"\n  ],\n  \"reverse\": [\n    \"en2-li2 ki sag10 [...]\",\n    \"[...] x x x [...]\",\n    \"[...] x x x [...]\",\n    \"[...] x x x [...]\",\n    \"[...] x x x [...]\",\n    \"[...] x x x [...]\",\n    \"[mu]-en2-[...]\"\n  ]\n}\n```",
+  "latency_s": 2.7979606250301003
+}

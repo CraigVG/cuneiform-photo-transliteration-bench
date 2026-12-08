@@ -1,0 +1,19 @@
+{
+  "id": "Tbdf13b00c74b",
+  "system": "cohere/command-a-plus",
+  "input_hash": "94212bef5396e2fb495e823689a78b4bd30b557c0909bf04910fe78462cf368e",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.0041106,
+  "reserved_usd": "0.0606720",
+  "started_utc": "2026-12-08T06:35:27.334832+00:00",
+  "generation": "gen-1796711727-rmQ7ycsRw3WoVkmeXzqE",
+  "served_model": "cohere/command-a-plus",
+  "usage": {
+    "prompt_tokens": 3462,
+    "completion_tokens": 2048
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 12.795553667005152
+}

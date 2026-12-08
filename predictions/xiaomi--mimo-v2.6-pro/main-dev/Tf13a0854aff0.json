@@ -1,0 +1,19 @@
+{
+  "id": "Tf13a0854aff0",
+  "system": "xiaomi/mimo-v2.6-pro",
+  "input_hash": "1c1d78cbba73b488412d32b964fba7b7ba6bdd11a2bc03e5a25ec004b08c50df",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.002673945,
+  "reserved_usd": "0.457912320",
+  "started_utc": "2026-12-08T06:36:11.100633+00:00",
+  "generation": "gen-1796711771-ReSh8AW89JVickZkhUhi",
+  "served_model": "xiaomi/mimo-v2.6-pro",
+  "usage": {
+    "prompt_tokens": 2051,
+    "completion_tokens": 2048
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 40.74698637519032
+}

@@ -1,0 +1,13 @@
+{
+  "id": "T7a8beb1dac20",
+  "system": "deepseek/deepseek-v4.1-flash-1017",
+  "input_hash": "2904228ed9f29d2d9326ef7d7d77426a07ee2104ff1eb71e22d855ec658d8f4c",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "0.02138112",
+  "started_utc": "2026-12-08T06:34:25.638458+00:00",
+  "note": "HTTP 404",
+  "latency_s": 0.22591383382678032
+}

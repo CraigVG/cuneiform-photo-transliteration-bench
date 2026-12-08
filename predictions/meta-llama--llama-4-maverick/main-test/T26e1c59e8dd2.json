@@ -1,0 +1,45 @@
+{
+  "id": "T26e1c59e8dd2",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "df982d005f843f63ebaa9e4318f330ffe94b74f6284e13f028b3df9c29daac68",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "1(u) 1(disz) sila3 kasz#",
+      "1(u) 1(disz) sila3 ninda#",
+      "1(u) 1(disz) sila3# ziz2#",
+      "1(u) 1(disz) sila3# ziz2 babbar2#",
+      "1(u) 1(disz) sila3 ziz2 gu2 gal2#",
+      "1(u) 1(disz) sila3 ziz2 gu2 nu-gal2#",
+      "1(u) 1(disz) sila3 sze#",
+      "1(u) 1(disz) sila3 sze sa2-du11#",
+      "1(u) 1(disz) sila3 sze sa2#-[du11 ...]",
+      "1(u) 1(disz) sila3# [x x] x"
+    ],
+    "reverse": [
+      "1(u) 1(disz) sila3 kasz saga",
+      "1(u) 1(disz) sila3 ninda du8-a",
+      "1(u) 1(disz) sila3 ziz2 amar-ku3",
+      "1(u) 1(disz) sila3 ziz2 saga",
+      "1(u) 1(disz) sila3 ziz2 gu2 gal2",
+      "1(u) 1(disz) sila3 ziz2 gu2 nu-gal2",
+      "1(u) 1(disz) sila3 sze saga",
+      "1(u) 1(disz) sila3 sze sa2-du11",
+      "1(u) 1(disz) sila3 sze sa2-du11 zi3 sig15",
+      "1(u) 1(disz) sila3 x [...]"
+    ],
+    "unplaced": []
+  },
+  "cost_usd": 0.00205673,
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T06:45:29.625756+00:00",
+  "generation": "gen-1796712329-VEiOhVnEffgwIiWUgkhB",
+  "served_model": "meta-llama/llama-4-maverick",
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 397
+  },
+  "finish_reason": "stop",
+  "latency_s": 7.057759957853705
+}

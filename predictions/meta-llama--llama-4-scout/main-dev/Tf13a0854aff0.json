@@ -1,0 +1,45 @@
+{
+  "id": "Tf13a0854aff0",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "1c1d78cbba73b488412d32b964fba7b7ba6bdd11a2bc03e5a25ec004b08c50df",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "ri-ib-bi-im dumu lu-ub-la-an",
+      "a-qa-am a-qa-am lu-ub-la-an",
+      "i-na ba-ur-sag-dur-bi-im",
+      "lu-ub-la-an dumu ri-ib-bi-im",
+      "a-qa-am lu-ub-la-an dumu",
+      "ri-ib-bi-im i-na ba-ur-",
+      "sag-dur-bi-im en-ki-im",
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]"
+    ],
+    "reverse": [
+      "ri-ib-bi-im dumu lu-ub-la-an",
+      "a-qa-am a-qa-am lu-ub-la-an",
+      "i-na ba-ur-sag-dur-bi-im",
+      "lu-ub-la-an dumu ri-ib-bi-im",
+      "a-qa-am lu-ub-la-an dumu",
+      "ri-ib-bi-im i-na ba-ur-",
+      "sag-dur-bi-im en-ki-im",
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.0003215,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T06:36:03.909932+00:00",
+  "generation": "gen-1796711764-7ToTv3UlQ6pHmJIBQcrT",
+  "served_model": "meta-llama/llama-4-scout",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 254
+  },
+  "latency_s": 6.318717249669135
+}

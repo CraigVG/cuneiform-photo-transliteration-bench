@@ -1,0 +1,19 @@
+{
+  "id": "T012f5d78519d",
+  "system": "minimax/minimax-m4",
+  "input_hash": "c69d9cc0939734c35af6d2495081b1b4e2b97540bb21448bf0cefbaad7d5ad87",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.0087664,
+  "reserved_usd": "0.8063488",
+  "started_utc": "2026-12-08T06:27:17.103318+00:00",
+  "generation": "gen-1796711237-VZ6bmrad0xZqwxwt3ToM",
+  "served_model": "minimax/minimax-m4",
+  "usage": {
+    "prompt_tokens": 3202,
+    "completion_tokens": 2048
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 31.600555416196585
+}

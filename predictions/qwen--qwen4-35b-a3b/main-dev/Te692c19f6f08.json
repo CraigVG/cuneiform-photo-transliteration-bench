@@ -1,0 +1,30 @@
+{
+  "id": "Te692c19f6f08",
+  "system": "qwen/qwen4-35b-a3b",
+  "input_hash": "f6d4919d27687b74fd7d51b916e9545645c16e569151d10d65775db62ae58eea",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "ok",
+  "lines": {
+    "obverse": [
+      "[...] x x x [...]",
+      "x x x x x [...]",
+      "x x x x x [...]",
+      "x x x x x [...]",
+      "x x x x x [...]",
+      "x x x x x [...]",
+      "x x x x x [...]",
+      "x x x [...]"
+    ],
+    "reverse": []
+  },
+  "cost_usd": 0.00057084,
+  "reserved_usd": "0.06365184",
+  "started_utc": "2026-12-08T06:35:41.799355+00:00",
+  "generation": "gen-1796711742-DO53shGiFB56jRWomGOQ",
+  "served_model": "qwen/qwen4-35b-a3b",
+  "usage": {
+    "prompt_tokens": 4756,
+    "completion_tokens": 793
+  },
+  "latency_s": 4.99298462504521
+}

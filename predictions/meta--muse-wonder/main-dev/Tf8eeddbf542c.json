@@ -1,0 +1,19 @@
+{
+  "id": "Tf8eeddbf542c",
+  "system": "meta/muse-wonder",
+  "input_hash": "5c6c6ddadedd9a985f30d15b5b49649b788a1375864bd026b5f0c5b8734d31f0",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "invalid",
+  "lines": {},
+  "cost_usd": 0.0568764,
+  "reserved_usd": "4.235264",
+  "started_utc": "2026-12-08T06:36:31.599976+00:00",
+  "generation": "gen-1796711791-7dm5nRd3mlurxCf3WjjT",
+  "served_model": "meta/muse-wonder",
+  "usage": {
+    "prompt_tokens": 3781,
+    "completion_tokens": 2107
+  },
+  "note": "Refusal, malformed, or missing JSON face arrays",
+  "latency_s": 32.14985783305019
+}

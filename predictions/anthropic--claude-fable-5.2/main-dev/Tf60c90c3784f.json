@@ -1,0 +1,13 @@
+{
+  "id": "Tf60c90c3784f",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "16e4dd096efddf833a5584b170c0d1e2170caf1b2353c144dccf7809f03d5e6b",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "10.08192",
+  "started_utc": "2026-12-08T06:36:24.879560+00:00",
+  "note": "HTTP 402",
+  "latency_s": 0.1565986662171781
+}

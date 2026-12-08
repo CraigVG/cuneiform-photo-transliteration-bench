@@ -1,0 +1,20 @@
+{
+  "id": "Tb747e862c341",
+  "system": "anthropic/claude-haiku-5.5",
+  "input_hash": "9cacf343a220379ef93cbc17504cb8053f4da61bf7205b73b978a622d34481ba",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "empty",
+  "lines": {},
+  "cost_usd": 0.0006794,
+  "reserved_usd": "0.126024000",
+  "started_utc": "2026-12-08T06:51:34.007245+00:00",
+  "generation": "gen-1796712694-EIdOLsDNRauu1sJvEElR",
+  "served_model": "anthropic/claude-haiku-5.5",
+  "usage": {
+    "prompt_tokens": 4049,
+    "completion_tokens": 549
+  },
+  "finish_reason": "stop",
+  "note": "No physical lines returned",
+  "latency_s": 3.9376531252637506
+}

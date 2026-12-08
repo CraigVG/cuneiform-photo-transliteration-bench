@@ -6,6 +6,8 @@ Read photographs of ancient cuneiform tablets into ordered, physical-line ATF tr
 
 ## Leaderboard
 
+> **Provisional (2026-12-08): do not cite these scores yet.** Most low scores below come from our answer parser rejecting model output (for example 171 of 178 Claude Haiku answers and all Nemotron answers were scored as empty), not from the models' reading. The frontier models were not run because the API account ran out of credit. A fixed parser and a complete rerun will replace this table.
+
 Ranked by micro-averaged aligned sign accuracy (higher is better). Model prediction files, scores and metered charges are retained for reproducibility. Dev and test are never mixed; failed readings score zero. Non-ok counts include empty, malformed and refused model responses and confirmed input-limit failures. Verified deterministic model/provider input limits count as zero on the frozen item; funding, routing and unresolved transport errors are recorded but exclude a cohort from ranked comparison. See [attempt coverage](results/attempt_coverage.csv). All metrics are defined in [the design](DESIGN.md). This is end-to-end protocol accuracy: failure to produce the requested JSON is penalized, so it is not a pure sign-recognition score. The [spend ledger](spend.csv) retains every attempt.
 
 <!-- LEADERBOARD:START -->

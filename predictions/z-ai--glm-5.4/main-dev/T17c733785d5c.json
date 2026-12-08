@@ -3,17 +3,31 @@
   "system": "z-ai/glm-5.4",
   "input_hash": "979b4d14108dee5e18cd98b6378ec3c4aec92004bb670a923c2e82df98181426",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "invalid",
+  "status": "unparseable",
   "lines": {},
   "cost_usd": 0.0130348,
-  "reserved_usd": "1.4770176",
-  "started_utc": "2026-12-08T06:27:12.999405+00:00",
-  "generation": "gen-1796711233-lNX8aadT7WlG0vGmXpYN",
+  "reserved_usd": "5.6203656",
+  "started_utc": "2026-12-08T07:31:19.574867+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/z-ai--glm-5.4/main-dev/T17c733785d5c--2026-12-08T07-31-19.574867+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.4,
+    "completion": 4.4,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715079-auucPqA1zLP0f4rG6KbL",
   "served_model": "z-ai/glm-5.4",
   "usage": {
     "prompt_tokens": 2874,
     "completion_tokens": 2048
   },
-  "note": "Refusal, malformed, or missing JSON face arrays",
-  "latency_s": 15.209092541132122
+  "finish_reason": "length",
+  "raw_output": null,
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": null,
+  "unicode_signs": false,
+  "parse_status": "unparseable",
+  "latency_s": 7.978751000016928
 }

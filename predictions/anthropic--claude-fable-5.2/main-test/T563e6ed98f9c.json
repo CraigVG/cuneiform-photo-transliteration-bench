@@ -1,0 +1,46 @@
+{
+  "id": "T563e6ed98f9c",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "ba14c25e9e0c94bcf39309383e3bd9d9b10f2bc3707c85d66197eeb9f04a4453",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) udu-nita2 x x x",
+      "x x x x x",
+      "ki x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "iti x x u4 x-kam",
+      "mu x x x x"
+    ],
+    "reverse": []
+  },
+  "cost_usd": 0.091248,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:36.564486+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T563e6ed98f9c--2026-12-08T08-32-36.564486+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718756-9HOOO2FMfeHzVPZQxe5R",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 7456,
+    "completion_tokens": 790
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) udu-nita2 x x x\",\n    \"x x x x x\",\n    \"ki x x x x\",\n    \"x x x x x x\",\n    \"x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x\",\n    \"iti x x u4 x-kam\",\n    \"mu x x x x\"\n  ],\n  \"reverse\": []\n}\n```\n\nThis is a low-confidence reading: the script is small and cursive, and I could not securely identify most signs from the photographs. The obverse has about nine lines, most rendered here as unread signs (x). The few signs given in lines 1, 3, 8 and 9 (a sheep entry, \"ki\", and a month/day/year formula) are tentative guesses from the layout rather than firm readings. The reverse appears uninscribed. Some obverse lines run over onto the right edge, which I have not transcribed separately.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.716838667169213
+}

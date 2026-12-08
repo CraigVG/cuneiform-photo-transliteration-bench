@@ -1,0 +1,22 @@
+{
+  "id": "T84047ea261f3",
+  "system": "moonshotai/kimi-k3.1-pro",
+  "input_hash": "3ed57d5191c8d0e96432b5a8a4b9291b3c89af203e2e446acacb5697e3ed0838",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "0.281878528",
+  "started_utc": "2026-12-08T07:49:55.272137+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/moonshotai--kimi-k3.1-pro/main-dev/T84047ea261f3--2026-12-08T07-49-55.272137+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.253,
+    "completion": 8.1,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "note": "HTTP 429",
+  "api_error_message": "Provider returned error",
+  "latency_s": 0.3579728747718036
+}

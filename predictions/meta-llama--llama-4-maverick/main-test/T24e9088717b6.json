@@ -3,34 +3,53 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "3384855135228c4fec09d853522175f7f240c036bba884530a613af0716db26c",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
       "1(u) 1(disz) sila3 kasz szesz",
-      "1(u) 1(disz) sila3 ninda x [...] x",
-      "1(u) 1(disz@t) sila3 ziz2 x [...] x",
-      "1(u) 1(disz@t) sila3 sze",
-      "1(u) 1(disz@t) sila3 kasz",
-      "1(u) 1(disz@t) sila3 ninda"
+      "1(u) 1(disz) sila3 kasz nin",
+      "1(u) 1(disz) sila3 ninda",
+      "1(u) 1(disz) sila3 ninda nin",
+      "1(u) 1(disz) gin2 i3",
+      "1(u) 1(disz) gin2 i3 nin",
+      "1/2(disz) sila3 szaman2",
+      "1/2(disz) sila3 szaman2 nin",
+      "1(disz) tug2 [...] x x x"
     ],
     "reverse": [
-      "szunigin 1(barig) 3(ban2) 3(disz) sila3 ninda",
-      "szunigin 1(barig) 3(ban2) 3(disz) sila3 kasz",
-      "szunigin 1(barig) 3(ban2) 3(disz) sila3 ziz2",
-      "szunigin 1(barig) 3(ban2) 3(disz) sila3 sze gur",
-      "iti sze-sag11-ku5",
-      "mu en {d}inanna ba-hun"
+      "1(disz) masz2 1(disz) udu nita2",
+      "1(disz) masz2 1(disz) sila4 nita2",
+      "szunigin 2(disz) masz2 2(disz) udu nita2",
+      "szunigin 1(u) 4(disz) sila3 kasz",
+      "szunigin 1(u) 4(disz) sila3 ninda",
+      "szunigin 2(u) 2(disz) gin2 i3",
+      "szunigin 1(disz) sila3 szaman2",
+      "mu x x x x x x"
     ]
   },
-  "cost_usd": 0.00272443,
+  "cost_usd": 0.00277543,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:45:23.471616+00:00",
-  "generation": "gen-1796712323-pBsUhwJuRpTYuPZGG2gf",
+  "started_utc": "2026-12-08T09:10:23.173664+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-test/T24e9088717b6--2026-12-08T09-10-23.173664+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721023-vgxeEDbtqNdxSFvuQ0mG",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 252
+    "completion_tokens": 303
   },
   "finish_reason": "stop",
-  "latency_s": 6.1457081669941545
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 1(disz) sila3 kasz szesz\",\n    \"1(u) 1(disz) sila3 kasz nin\",\n    \"1(u) 1(disz) sila3 ninda\",\n    \"1(u) 1(disz) sila3 ninda nin\",\n    \"1(u) 1(disz) gin2 i3\",\n    \"1(u) 1(disz) gin2 i3 nin\",\n    \"1/2(disz) sila3 szaman2\",\n    \"1/2(disz) sila3 szaman2 nin\",\n    \"1(disz) tug2 [...] x x x\"\n  ],\n  \"reverse\": [\n    \"1(disz) masz2 1(disz) udu nita2\",\n    \"1(disz) masz2 1(disz) sila4 nita2\",\n    \"szunigin 2(disz) masz2 2(disz) udu nita2\",\n    \"szunigin 1(u) 4(disz) sila3 kasz\",\n    \"szunigin 1(u) 4(disz) sila3 ninda\",\n    \"szunigin 2(u) 2(disz) gin2 i3\",\n    \"szunigin 1(disz) sila3 szaman2\",\n    \"mu x x x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 7.063162000384182
 }

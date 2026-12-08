@@ -1,0 +1,13 @@
+{
+  "id": "Tb012e69b26ba",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "3157534452f6ea1761708e0cbf33bd1517ad261e89624f590dedf70750c000bf",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T07:58:04.807552+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796716684-9bXlhZqy3HiItN6X2Y6c\",\"object\":\"chat.completion\",\"created\":1796716684,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) sila3 kasz\\\",\\n    \\\"1(disz) sila3 ninda\\\",\\n    \\\"1(disz) gin2 kasz\\\",\\n    \\\"1(disz) gin2 ninda\\\",\\n    \\\"szu-nigin2 2(disz) sila3 kasz\\\",\\n    \\\"szu-nigin2 2(disz) sila3 ninda\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"iti sze-sag11-ku5\\\",\\n    \\\"mu en-mah-gal-an-na en {d}utu ba-hun\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":2598,\"completion_tokens\":128,\"total_tokens\":2726,\"cost\":0.0010373,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0010373,\"upstream_inference_prompt_cost\":0.0009093,\"upstream_inference_completions_cost\":0.000128},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796716684-9bXlhZqy3HiItN6X2Y6c",
+  "parse_status": "parsed",
+  "note": null
+}

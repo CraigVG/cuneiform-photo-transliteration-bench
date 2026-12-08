@@ -3,18 +3,49 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "734fa64ab9b77baaca8ccb001147f0b39c532de609d541e9ca00a201a670a92d",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "invalid",
-  "lines": {},
-  "cost_usd": 0.00452043,
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) 1/2(disz) sila3 sze gur lugal",
+      "sza3-bi-ta",
+      "1(disz) sila3 sze gur",
+      "nig2-gal2-la",
+      "1(disz) sila3 sze gur",
+      "nig2-kasz4",
+      "szunigin 2(disz) 1/2(disz) sila3 sze gur lugal",
+      "zi-ga-am3",
+      "la2-ia3 1(disz) sila3 sze gur lugal"
+    ],
+    "reverse": [
+      "mu en {d}inanna masz-e in-pad3",
+      "iti sze-sag11-ku5",
+      "lu2-{d}iszkur szu ba-ti"
+    ],
+    "unplaced": []
+  },
+  "cost_usd": 0.00265643,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:41:18.325189+00:00",
-  "generation": "gen-1796712078-8mdBvHInC4fyzQuvj1Fh",
+  "started_utc": "2026-12-08T07:54:59.636509+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-dev/Ta7f6b9398edf--2026-12-08T07-54-59.636509+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716499-hFWDUkjc1YufYRUEDAUp",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 2048
+    "completion_tokens": 184
   },
-  "finish_reason": "length",
-  "note": "Refusal, malformed, or missing JSON face arrays",
-  "latency_s": 24.63324650004506
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) 1/2(disz) sila3 sze gur lugal\",\n    \"sza3-bi-ta\",\n    \"1(disz) sila3 sze gur\",\n    \"nig2-gal2-la\",\n    \"1(disz) sila3 sze gur\",\n    \"nig2-kasz4\",\n    \"szunigin 2(disz) 1/2(disz) sila3 sze gur lugal\",\n    \"zi-ga-am3\",\n    \"la2-ia3 1(disz) sila3 sze gur lugal\"\n  ],\n  \"reverse\": [\n    \"mu en {d}inanna masz-e in-pad3\",\n    \"iti sze-sag11-ku5\",\n    \"lu2-{d}iszkur szu ba-ti\"\n  ],\n  \"unplaced\": []\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 4.396273874677718
 }

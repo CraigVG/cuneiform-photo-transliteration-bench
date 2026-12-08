@@ -1,0 +1,48 @@
+{
+  "id": "T3dd1839cc3df",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "eab5a902b442058858f867dc2648949d139cb0f1f2952e6ec17eed81b2aafe8b",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) gin2 ku3-babbar x x x",
+      "ki {d}suen-x x",
+      "{disz}x x x x",
+      "szu ba-an-ti",
+      "iti x x x"
+    ],
+    "reverse": [
+      "igi x x x",
+      "igi x x x x",
+      "kiszib3-a-ni ib2-ra",
+      "iti x x u4 1(u)-kam",
+      "mu x x x x x"
+    ]
+  },
+  "cost_usd": 0.097064,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:30.897809+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T3dd1839cc3df--2026-12-08T08-32-30.897809+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718751-WXLmX4BdcjL97sNygXMz",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 6938,
+    "completion_tokens": 1039
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photographs; the transliteration below is a tentative reconstruction based on the layout and typical formulae of a small sealed Old Babylonian receipt or loan, not a secure sign-by-sign reading. The line count follows what is visible: five lines on the obverse, and three lines, a seal space, then two date lines on the reverse.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) gin2 ku3-babbar x x x\",\n    \"ki {d}suen-x x\",\n    \"{disz}x x x x\",\n    \"szu ba-an-ti\",\n    \"iti x x x\"\n  ],\n  \"reverse\": [\n    \"igi x x x\",\n    \"igi x x x x\",\n    \"kiszib3-a-ni ib2-ra\",\n    \"iti x x u4 1(u)-kam\",\n    \"mu x x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 15.450449374970049
+}

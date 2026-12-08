@@ -3,34 +3,44 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "3f1d35ca3944e5bc30b7cc32d720cecee8c7ecf028974a063c6cc0982324957d",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1(u) 1(disz) masz2 [...]",
-      "1(u) 1(disz) udu [...]",
-      "1(u) 1(disz) sila4 [...]",
-      "1(u) 1(disz) masz2 [...]",
-      "1(u) 1(disz) udu [...]",
-      "1(u) 1(disz) sila4 [...]"
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 ninda x [...] x",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 ninda x x x x"
     ],
     "reverse": [
-      "1(u) 1(disz) masz2 x [...]",
-      "1(u) 1(disz) udu x [...]",
-      "1(u) 1(disz) sila4 x [...]",
-      "1(u) 1(disz) masz2 x [...]",
-      "1(u) 1(disz) udu x [...]",
-      "1(u) 1(disz) sila4 x [...]"
+      "szu-nigin2 4(disz) sila3 ninda",
+      "szu-nigin2 2(disz) sila3 kasz",
+      "iti sze-sag11-ku5",
+      "mu en-mah-gal-an-na en {d}utu ba-hun"
     ]
   },
-  "cost_usd": 0.00109378,
+  "cost_usd": 0.00103278,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:46:05.675729+00:00",
-  "generation": "gen-1796712365-ybzyZnhEKl2FCjvEBwe7",
+  "started_utc": "2026-12-08T09:11:28.801750+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-test/T49c5a2b7ddbc--2026-12-08T09-11-28.801750+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721088-UHnctwe30VLUMM9D9ncq",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 2598,
-    "completion_tokens": 196
+    "completion_tokens": 135
   },
   "finish_reason": "stop",
-  "latency_s": 3.7878653751686215
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda x [...] x\",\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda x x x x\"\n  ],\n  \"reverse\": [\n    \"szu-nigin2 4(disz) sila3 ninda\",\n    \"szu-nigin2 2(disz) sila3 kasz\",\n    \"iti sze-sag11-ku5\",\n    \"mu en-mah-gal-an-na en {d}utu ba-hun\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 5.628823000006378
 }

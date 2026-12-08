@@ -3,41 +3,39 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "e55b52dd5fdf83e5d6de765460fe577f63778d4601dd3146afb154aa1ee3e75d",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "ur-bi-en",
-      "ki ba-qa2-ar",
-      "[....] x [...]",
-      "2(eshig) 2(u) 2(nigida) sze-gish-iti",
-      "eqlat Nergal-ibila-ni",
-      "u3 [...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "mu-sar-u3 [...]"
+      "PISAN.DU.URUDU.SAG.NIG.2.30.SE"
     ],
     "reverse": [
-      "u3 1(aszag) ikkar [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...]"
+      "KISKU.AN.USAN [...]",
+      "[...] x [...]"
     ]
   },
-  "cost_usd": 0.0002975,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:59:21.767358+00:00",
-  "generation": "gen-1796713161-JFjAMNQkHSQZoVqMV2Z8",
+  "cost_usd": 0.000263,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:20:26.633855+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/Tb70be9e7c734--2026-12-08T09-20-26.633855+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721626-Xl4OZfaUX3n6frZh5cwE",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 174
+    "completion_tokens": 59
   },
   "finish_reason": "stop",
-  "raw_output": "{\n  \"obverse\": [\n    \"ur-bi-en\",\n    \"ki ba-qa2-ar\",\n    \"[....] x [...]\",\n    \"2(eshig) 2(u) 2(nigida) sze-gish-iti\",\n    \"eqlat Nergal-ibila-ni\",\n    \"u3 [...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"mu-sar-u3 [...]\"\n  ],\n  \"reverse\": [\n    \"u3 1(aszag) ikkar [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...]\"\n  ]\n}",
-  "latency_s": 2.7058179578743875
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"PISAN.DU.URUDU.SAG.NIG.2.30.SE\"\n  ],\n  \"reverse\": [\n    \"KISKU.AN.USAN [...]\",\n    \"[...] x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 1.0436167498119175
 }

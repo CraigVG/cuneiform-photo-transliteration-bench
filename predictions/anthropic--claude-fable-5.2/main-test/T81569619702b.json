@@ -1,0 +1,54 @@
+{
+  "id": "T81569619702b",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "8a095c823a828dc02125308256e34ee3c00fa5a84edda773fddfcc95740a9af5",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "4(disz) udu niga 1(disz) sila4",
+      "u4 2(u) 6(disz)-kam",
+      "1(u) udu 2(disz) sila4",
+      "u4 2(u) 7(disz)-kam",
+      "3(u) 2(disz) udu 1(u) masz2-gal",
+      "u4 2(u) 8(disz)-kam",
+      "2(u) 3(disz) udu 5(disz) sila4 2(disz) masz2",
+      "u4 2(u) 9(disz)-kam"
+    ],
+    "reverse": [
+      "1(u) 4(disz) udu 3(disz) masz2-gal",
+      "u4 3(u)-kam",
+      "szunigin 4(disz) udu niga 1(gesz2) 1(u) 9(disz) udu",
+      "szunigin 8(disz) sila4 1(u) 5(disz) masz2",
+      "ki ab-ba-sa6-ga-ta",
+      "in-ta-e3-a i3-dab5",
+      "iti ezem-me-ki-gal2",
+      "mu en-mah-gal-an-na en {d}nanna ba-hun"
+    ]
+  },
+  "cost_usd": 0.14588,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:39.017372+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T81569619702b--2026-12-08T08-31-39.017372+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718699-tqOQ9b2alv3JkUvESO8e",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11085,
+    "completion_tokens": 1430
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"4(disz) udu niga 1(disz) sila4\",\n    \"u4 2(u) 6(disz)-kam\",\n    \"1(u) udu 2(disz) sila4\",\n    \"u4 2(u) 7(disz)-kam\",\n    \"3(u) 2(disz) udu 1(u) masz2-gal\",\n    \"u4 2(u) 8(disz)-kam\",\n    \"2(u) 3(disz) udu 5(disz) sila4 2(disz) masz2\",\n    \"u4 2(u) 9(disz)-kam\"\n  ],\n  \"reverse\": [\n    \"1(u) 4(disz) udu 3(disz) masz2-gal\",\n    \"u4 3(u)-kam\",\n    \"szunigin 4(disz) udu niga 1(gesz2) 1(u) 9(disz) udu\",\n    \"szunigin 8(disz) sila4 1(u) 5(disz) masz2\",\n    \"ki ab-ba-sa6-ga-ta\",\n    \"in-ta-e3-a i3-dab5\",\n    \"iti ezem-me-ki-gal2\",\n    \"mu en-mah-gal-an-na en {d}nanna ba-hun\"\n  ]\n}\n```\n\nThis is a low-confidence reading: the surface is too worn and stained in the photographs for me to read most signs securely. The line count and layout are reliable (eight obverse lines, eight reverse lines with a blank space before the two-line date), and each obverse line opens with numerals. The specific numbers, animal terms, personal names, month and year name are reconstructed from the usual formulary of Ur III livestock receipts, not read sign by sign.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 19.620502582751215
+}

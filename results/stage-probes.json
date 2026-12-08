@@ -1,0 +1,132 @@
+[
+  {
+    "model": "anthropic/claude-fable-5.2",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.078312,
+      0.05812
+    ],
+    "estimate_usd": "0",
+    "accepted": true
+  },
+  {
+    "model": "openai/gpt-6.2-astra",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.088104,
+      0.070694
+    ],
+    "estimate_usd": "0",
+    "accepted": true
+  },
+  {
+    "model": "openai/gpt-6.2-sol",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.023406,
+      0.0160335
+    ],
+    "estimate_usd": "0",
+    "accepted": true
+  },
+  {
+    "model": "meta-llama/llama-4-maverick",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.00109655,
+      0.00116003
+    ],
+    "estimate_usd": "0",
+    "accepted": true
+  },
+  {
+    "model": "anthropic/claude-opus-5.5",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.029176,
+      0.02394
+    ],
+    "estimate_usd": "0",
+    "accepted": true
+  },
+  {
+    "model": "google/gemini-4-carbon",
+    "statuses": [
+      "parsed",
+      "unparseable"
+    ],
+    "costs_usd": [
+      0.014812,
+      0.045888
+    ],
+    "estimate_usd": "0",
+    "accepted": true
+  },
+  {
+    "model": "meta-llama/llama-4-scout",
+    "statuses": [
+      "unparseable",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.0008597,
+      0.0003677
+    ],
+    "estimate_usd": "0",
+    "accepted": true
+  },
+  {
+    "model": "qwen/qwen4-max",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.009654375,
+      0.00637545
+    ],
+    "estimate_usd": "0",
+    "accepted": true
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.012268,
+      0.01093
+    ],
+    "estimate_usd": "0",
+    "accepted": true
+  },
+  {
+    "model": "x-ai/grok-4.7",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.08816,
+      0.024658
+    ],
+    "estimate_usd": "0",
+    "accepted": true
+  }
+]

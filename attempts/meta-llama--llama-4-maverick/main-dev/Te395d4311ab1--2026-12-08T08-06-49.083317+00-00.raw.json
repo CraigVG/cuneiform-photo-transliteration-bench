@@ -1,0 +1,13 @@
+{
+  "id": "Te395d4311ab1",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "54ecc9b579a8c7ddb090df9e2904b0009b4ba141cd8925608ab637df49504a22",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T08:06:49.083317+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796717209-jeM6faM9rXgF6Cb8XMbL\",\"object\":\"chat.completion\",\"created\":1796717209,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 1(disz) sila3 kasz szesz\\\",\\n    \\\"1(u) 1(disz) sila3 ninda x [...] x\\\",\\n    \\\"1(u) 1(disz) sila3 ziz2 gur\\\",\\n    \\\"1(u) 1(disz) sila3 sze gur\\\",\\n    \\\"szunigin 4(u) 4(disz) sila3 sze gur\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"mu en {d}inanna masz-e in-pad3\\\",\\n    \\\"ki lu2-{d}szara2-ta\\\",\\n    \\\"ba-zi\\\",\\n    \\\"iti ezem-{d}szul-gi\\\",\\n    \\\"mu us2-sa {d}szu-{d}suen lugal-e na-ru-a-mah {d}en-lil2-ra mu-ne-du3\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4775,\"completion_tokens\":190,\"total_tokens\":4965,\"cost\":0.00186125,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00186125,\"upstream_inference_prompt_cost\":0.00167125,\"upstream_inference_completions_cost\":0.00019},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796717209-jeM6faM9rXgF6Cb8XMbL",
+  "parse_status": "parsed",
+  "note": null
+}

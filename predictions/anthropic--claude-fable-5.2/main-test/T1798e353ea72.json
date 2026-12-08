@@ -1,0 +1,47 @@
+{
+  "id": "T1798e353ea72",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "42d775314f497f6eb2d63cb7319c559a7fe858ae1890e9f06607e5e39f6a9c6d",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) sila4 {d}en-lil2",
+      "1(disz) sila4 {d}nin-lil2",
+      "mu-kux(DU) ensi2 nibru{ki}",
+      "zabar-dab5 maszkim",
+      "1(disz) amar masz-da e2-uz-ga",
+      "mu-kux(DU) x x"
+    ],
+    "reverse": [
+      "a-a-kal-la maszkim",
+      "zi-ga u4 1(u) 2(disz)-kam",
+      "iti ezem-mah"
+    ]
+  },
+  "cost_usd": 0.150808,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:19.082832+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T1798e353ea72--2026-12-08T08-31-19.082832+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718679-Y7K5bYpGr8MpMvW0vn6U",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11011,
+    "completion_tokens": 1568
+  },
+  "finish_reason": "stop",
+  "raw_output": "This is a best-effort reading: the signs are hard to make out in these photographs, and much of it is reconstructed from the usual formula of small Ur III livestock records rather than read sign by sign. Treat every line as uncertain, especially the names, the day number and the month.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) sila4 {d}en-lil2\",\n    \"1(disz) sila4 {d}nin-lil2\",\n    \"mu-kux(DU) ensi2 nibru{ki}\",\n    \"zabar-dab5 maszkim\",\n    \"1(disz) amar masz-da e2-uz-ga\",\n    \"mu-kux(DU) x x\"\n  ],\n  \"reverse\": [\n    \"a-a-kal-la maszkim\",\n    \"zi-ga u4 1(u) 2(disz)-kam\",\n    \"iti ezem-mah\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 20.67620062502101
+}

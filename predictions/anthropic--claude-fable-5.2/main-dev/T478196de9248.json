@@ -3,11 +3,60 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "d675c0599c999afd6f6b3715881b4a82507da861f873f3afc2065d3024b65622",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:32:52.973877+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.32264283299446106
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] x x x mu-bi-im",
+      "1(u) 1(u) x x x x x",
+      "1(u) 1(u) x x x x",
+      "5(disz) 5(disz) x x x x",
+      "1(u) 1(u) x x x x x",
+      "5(disz) 5(disz) x x x x",
+      "1(u) 1(u) x x x x",
+      "5(disz) 5(disz) x x x x",
+      "1(u) 1(u) x x x x",
+      "5(disz) x x x x x",
+      "1(u) x x x x x",
+      "[...] x x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x x",
+      "[...] x x"
+    ],
+    "reverse": [
+      "x x",
+      "x x"
+    ]
+  },
+  "cost_usd": 0.078624,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T07:45:09.527773+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/T478196de9248--2026-12-08T07-45-09.527773+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715909-LeGZ3HycZR3oUH4IRTPv",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4953,
+    "completion_tokens": 975
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"[...] x x x mu-bi-im\",\n    \"1(u) 1(u) x x x x x\",\n    \"1(u) 1(u) x x x x\",\n    \"5(disz) 5(disz) x x x x\",\n    \"1(u) 1(u) x x x x x\",\n    \"5(disz) 5(disz) x x x x\",\n    \"1(u) 1(u) x x x x\",\n    \"5(disz) 5(disz) x x x x\",\n    \"1(u) 1(u) x x x x\",\n    \"5(disz) x x x x x\",\n    \"1(u) x x x x x\",\n    \"[...] x x x x\",\n    \"[...] x x x\",\n    \"[...] x x x\",\n    \"[...] x x x\",\n    \"[...] x x x\",\n    \"[...] x x x\",\n    \"[...] x x x\",\n    \"[...] x x x\",\n    \"[...] x x x\",\n    \"[...] x x x x\",\n    \"[...] x x\"\n  ],\n  \"reverse\": [\n    \"x x\",\n    \"x x\"\n  ]\n}\n```\n\nI could not read this tablet sign by sign from the photographs, so this is a structural sketch rather than a reliable transliteration. The obverse looks like a tabular account with a header line, numerals on the left and entries (probably names) on the right. The numerals shown (1(u), 5(disz)), the header ending \"mu-bi-im\" and the line count of about 22 are guesses, not confirmed readings. The lower half of the obverse is badly damaged on the left. The reverse is mostly blank, with only a few signs near the left edge that I could not identify.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.144149249885231
 }

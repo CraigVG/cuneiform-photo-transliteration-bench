@@ -3,11 +3,55 @@
   "system": "openai/gpt-6.2-astra",
   "input_hash": "8328ea267a59c9710068b29544bdba754695c1514a7afff6c872ada7c2df4524",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.58192",
-  "started_utc": "2026-12-08T06:34:35.172056+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.34073308389633894
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] ku3-babbar",
+      "[...] x igi-x-gal2",
+      "[...] x ku3-bi",
+      "[...] x x x",
+      "ki x-ku3-x-ta",
+      "x-x x-x",
+      "{d}x-x-x [...]",
+      "x x in-x-x",
+      "x x ku3 x x",
+      "x x in-x",
+      "x x x x"
+    ],
+    "reverse": [
+      "x x x in-pa3",
+      "igi x-x-x",
+      "igi x-x-x",
+      "x x x x",
+      "igi x-x-x",
+      "x x x",
+      "iti x x x",
+      "mu [...]"
+    ]
+  },
+  "cost_usd": 0.088024,
+  "reserved_usd": "21.12288",
+  "started_utc": "2026-12-08T08:01:07.027870+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/openai--gpt-6.2-astra/main-dev/T80e1dc2d952b--2026-12-08T08-01-07.027870+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716867-BPwSmt3GaOM2uoDkSWac",
+  "served_model": "openai/gpt-6.2-astra",
+  "usage": {
+    "prompt_tokens": 5199,
+    "completion_tokens": 901
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"[...] ku3-babbar\",\n    \"[...] x igi-x-gal2\",\n    \"[...] x ku3-bi\",\n    \"[...] x x x\",\n    \"ki x-ku3-x-ta\",\n    \"x-x x-x\",\n    \"{d}x-x-x [...]\",\n    \"x x in-x-x\",\n    \"x x ku3 x x\",\n    \"x x in-x\",\n    \"x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x in-pa3\",\n    \"igi x-x-x\",\n    \"igi x-x-x\",\n    \"x x x x\",\n    \"igi x-x-x\",\n    \"x x x\",\n    \"iti x x x\",\n    \"mu [...]\"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 49.09394995914772
 }

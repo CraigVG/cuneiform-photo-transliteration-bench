@@ -3,51 +3,52 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "7f2451e679e241a8f932452c517d4ad3f6c373f4890c9dc61f6c08bfdd9153d4",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1(disz) masz2-sag-x [...]",
+      "1(disz) masz2-sag x [...] x",
       "sanga-{d}nanna masz2-sag",
-      "1(disz) masz2-sag lu2-{d}nin-gir2-su",
+      "1(disz) sila4-nita2",
+      "1(disz) udu-nita2",
+      "szu-nigin2 2(disz) udu-nita2",
       "sanga-{d}nanna masz2-sag",
-      "1(disz) masz2-sag lu2-{d}szara2",
-      "sanga-{d}nanna masz2-sag",
-      "1(disz) masz2-sag ur-{d}szara2 dumu lugal-ku3-zu",
-      "sanga-{d}nanna masz2-sag",
-      "1(disz) masz2-sag a-kal-la dumu ur-{d}szara2",
-      "sanga-{d}nanna masz2-sag",
-      "1(disz) masz2-sag ur-{d}szara2 dumu ur-e2-masz",
-      "sanga-{d}nanna masz2-sag",
-      "1(disz) masz2-sag lugal-ezem dumu lugal-ku3-zu",
-      "sanga-{d}nanna masz2-sag"
+      "iti ezem-{d}li9-si4",
+      "mu en {d}inanna masz-e-e",
+      "pa3-da"
     ],
     "reverse": [
-      "1(disz) masz2-sag lugal-e-ba-an-sa6 dumu ur-{d}szara2",
+      "1(u) 4(disz) udu-nita2",
+      "1(disz) masz2-nita2",
+      "szu-nigin2 1(u) 5(disz) udu-nita2 u8",
       "sanga-{d}nanna masz2-sag",
-      "1(disz) masz2-sag ur-{d}lamma dumu lugal-ezem",
-      "sanga-{d}nanna masz2-sag",
-      "1(disz) masz2-sag ur-{d}nin-gir2-su dumu lugal-ku3-zu",
-      "sanga-{d}nanna masz2-sag",
-      "1(disz) masz2-sag ur-{d}szara2 dumu ur-{d}lamma",
-      "sanga-{d}nanna masz2-sag",
-      "1(disz) masz2-sag a-kal-la dumu lugal-ezem",
-      "sanga-{d}nanna masz2-sag",
-      "1(disz) masz2-sag ur-{d}szara2 dumu lugal-uru-da",
-      "sanga-{d}nanna masz2-sag",
-      "szu-nigin2 1(u) 2(disz) masz2-sag",
-      "iti ezem-{d}li9-si4 u4 1(u) 4(disz)-kam",
-      "mu en {d}inanna masz2-e i3-pa3"
+      "iti ezem-{d}li9-si4",
+      "mu en {d}inanna masz-e-e",
+      "pa3-da"
     ]
   },
-  "cost_usd": 0.00140203,
+  "cost_usd": 0.00108003,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:38:42.510195+00:00",
-  "generation": "gen-1796711922-h1VEHOeHYlYakNcugVvP",
+  "started_utc": "2026-12-08T07:40:11.800665+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-dev/T41bc76374ba7--2026-12-08T07-40-11.800665+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715612-Yivf8W8QqiYRQx3lssiB",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 555
+    "completion_tokens": 233
   },
   "finish_reason": "stop",
-  "latency_s": 7.83711608313024
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) masz2-sag x [...] x\",\n    \"sanga-{d}nanna masz2-sag\",\n    \"1(disz) sila4-nita2\",\n    \"1(disz) udu-nita2\",\n    \"szu-nigin2 2(disz) udu-nita2\",\n    \"sanga-{d}nanna masz2-sag\",\n    \"iti ezem-{d}li9-si4\",\n    \"mu en {d}inanna masz-e-e\",\n    \"pa3-da\"\n  ],\n  \"reverse\": [\n    \"1(u) 4(disz) udu-nita2\",\n    \"1(disz) masz2-nita2\",\n    \"szu-nigin2 1(u) 5(disz) udu-nita2 u8\",\n    \"sanga-{d}nanna masz2-sag\",\n    \"iti ezem-{d}li9-si4\",\n    \"mu en {d}inanna masz-e-e\",\n    \"pa3-da\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 4.482508250046521
 }

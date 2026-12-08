@@ -1,0 +1,13 @@
+{
+  "id": "Tb0b30eb9d0c9",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "3b014e0b12c77697f1d3beae5845a117896620983f4485eecab9f57b16796c53",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:14:52.973181+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796721293-UuCrJmS27M1XOBBItMAm\",\"object\":\"chat.completion\",\"created\":1796721293,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"&P1 $ broken blank\\\",\\n    \\\"&P2 $ broken blank\\\",\\n    \\\"&P3 1. 1(disz) 1/2(disz) sila3 kasz szesz2-a-bi\\\",\\n    \\\"&P3 2. 1(disz) 1/2(disz) sila3 ninda2 x [...] x\\\",\\n    \\\"&P3 3. 1(disz) 1/2(disz) sila3 i3-sag3\\\",\\n    \\\"&P4 1. 1(disz) gin2 1(u) 5(disz) sze i3-nun\\\",\\n    \\\"&P4 2. 1(disz) gin2 la2 1(disz) sze szaman2\\\",\\n    \\\"&P4 3. szu-nigin2 2(disz) gin2 1(u) 4(disz) sze i3-bi\\\",\\n    \\\"&P5 $ broken blank\\\",\\n    \\\"&P6 1. ki ur-{d}szara2-ta\\\",\\n    \\\"&P6 2. ur-{d}li9-si4 szu ba-ti\\\",\\n    \\\"&P7 $ broken blank\\\",\\n    \\\"&P8 $ broken blank\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"&P1 $ blank\\\",\\n    \\\"&P2 $ blank\\\",\\n    \\\"&P3 1. iti {d}li9-si4\\\",\\n    \\\"&P3 2. mu en {d}inanna masz-e in-pad3\\\",\\n    \\\"&P4 $ blank\\\",\\n    \\\"&P5 $ blank\\\",\\n    \\\"&P6 $ blank\\\",\\n    \\\"&P7 $ blank\\\",\\n    \\\"&P8 $ blank\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7532,\"completion_tokens\":356,\"total_tokens\":7888,\"cost\":0.00298068,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00298068,\"upstream_inference_prompt_cost\":0.00262468,\"upstream_inference_completions_cost\":0.000356},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721293-UuCrJmS27M1XOBBItMAm",
+  "parse_status": "parsed",
+  "note": null
+}

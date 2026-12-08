@@ -1,0 +1,46 @@
+{
+  "id": "Tf79c53cfeb37",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "a9a5a371c3b485a57df3e05fb7eea7ad0d4e3010b652e52dee94ea4f6a6ad207",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "ki-su7 gu-la gub-ba",
+      "ugula lugal-ku3-zu",
+      "kiszib3 lu2-dingir-ra",
+      "iti sze-kar-ra-gal2-la"
+    ],
+    "reverse": [
+      "x x x x",
+      "mu en {d}nanna",
+      "masz-e i3-pa3"
+    ]
+  },
+  "cost_usd": 0.133272,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:32:14.558489+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tf79c53cfeb37--2026-12-08T08-32-14.558489+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718734-hYieuAIPfGCUKNf64bqQ",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11899,
+    "completion_tokens": 952
+  },
+  "finish_reason": "stop",
+  "raw_output": "This reading is a best guess from the photographs: the signs are small and worn, and most of the names and the date formula are uncertain. The reverse has a blank space between its first line and its last two lines.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"ki-su7 gu-la gub-ba\",\n    \"ugula lugal-ku3-zu\",\n    \"kiszib3 lu2-dingir-ra\",\n    \"iti sze-kar-ra-gal2-la\"\n  ],\n  \"reverse\": [\n    \"x x x x\",\n    \"mu en {d}nanna\",\n    \"masz-e i3-pa3\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 17.358423000201583
+}

@@ -1,0 +1,48 @@
+{
+  "id": "T24e9088717b6",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "3384855135228c4fec09d853522175f7f240c036bba884530a613af0716db26c",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "3(disz) gu4",
+      "1(u) udu",
+      "1(u) masz2-gal",
+      "u4 1(u) 2(disz)-kam",
+      "ki ab-ba-sa6-ga-ta"
+    ],
+    "reverse": [
+      "in-ta-e3-a i3-dab5",
+      "iti szu-esz5-sza",
+      "mu en-mah-gal-an-na",
+      "en {d}nanna",
+      "ba-hun"
+    ]
+  },
+  "cost_usd": 0.149472,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:19.031149+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T24e9088717b6--2026-12-08T08-31-19.031149+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718679-E0E6FzqVw5kO3liIwnaw",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11529,
+    "completion_tokens": 1431
+  },
+  "finish_reason": "stop",
+  "raw_output": "This reading is tentative: the signs are hard to resolve in the photographs, and several lines are reconstructed from the usual formulae of an Ur III livestock receipt rather than read sign by sign. The day number, the recipient's name and the year name are the least secure parts.\n\n```json\n{\n  \"obverse\": [\n    \"3(disz) gu4\",\n    \"1(u) udu\",\n    \"1(u) masz2-gal\",\n    \"u4 1(u) 2(disz)-kam\",\n    \"ki ab-ba-sa6-ga-ta\"\n  ],\n  \"reverse\": [\n    \"in-ta-e3-a i3-dab5\",\n    \"iti szu-esz5-sza\",\n    \"mu en-mah-gal-an-na\",\n    \"en {d}nanna\",\n    \"ba-hun\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 18.111041457857937
+}

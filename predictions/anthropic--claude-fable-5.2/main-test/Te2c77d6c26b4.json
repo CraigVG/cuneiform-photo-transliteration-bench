@@ -1,0 +1,64 @@
+{
+  "id": "Te2c77d6c26b4",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "3c585ad123896186cf2ff5065950019c93a5c6d1bdf497e4d70153b4a526f9f2",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "a-na be-li2-ia",
+      "qi2-bi2-ma",
+      "um-ma {d}suen-i-din-nam",
+      "wa-ra-ad-ka-a-ma",
+      "{d}utu u3 {d}marduk da-ri-isz u4-mi",
+      "be-li2 li-ba-al-li-t,u2-ka",
+      "asz-szum a-sza3-im sza be-li2 isz-pu-ra-am",
+      "a-na a-wi-le-e x x x",
+      "aq-bi-ma um-ma a-na-ku-ma",
+      "a-sza3-um sza x x x x",
+      "x x x x i-na qa2-ti-ia",
+      "u2-ul i-ba-asz-szi x x",
+      "x x x a-na s,e-ri-ia",
+      "il-li-ku-nim-ma x x x",
+      "um-ma szu-nu-ma x x x",
+      "sze-a-am sza x x x x",
+      "x x x u2-ul ni-id-di-in",
+      "x x x x x x x",
+      "[...] x x x x",
+      "[...] x x x-ma",
+      "[...] x x x x"
+    ],
+    "reverse": [
+      "[...] x x",
+      "[...] x x x",
+      "[...] x x x x",
+      "[...] li-isz-pu-ra-am",
+      "[...] x x x"
+    ]
+  },
+  "cost_usd": 0.062096,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:37:35.552081+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Te2c77d6c26b4--2026-12-08T08-37-35.552081+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719055-FVV13SQcHpZahbYYiyRO",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 2717,
+    "completion_tokens": 1009
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photographs. The transliteration below is a best-effort guess: it assumes an Old Babylonian letter and fills in the standard opening formula, and most individual signs are not securely read. Line counts are approximate (about 20 lines on the obverse, about 5 on the damaged reverse).\n\n```json\n{\n  \"obverse\": [\n    \"a-na be-li2-ia\",\n    \"qi2-bi2-ma\",\n    \"um-ma {d}suen-i-din-nam\",\n    \"wa-ra-ad-ka-a-ma\",\n    \"{d}utu u3 {d}marduk da-ri-isz u4-mi\",\n    \"be-li2 li-ba-al-li-t,u2-ka\",\n    \"asz-szum a-sza3-im sza be-li2 isz-pu-ra-am\",\n    \"a-na a-wi-le-e x x x\",\n    \"aq-bi-ma um-ma a-na-ku-ma\",\n    \"a-sza3-um sza x x x x\",\n    \"x x x x i-na qa2-ti-ia\",\n    \"u2-ul i-ba-asz-szi x x\",\n    \"x x x a-na s,e-ri-ia\",\n    \"il-li-ku-nim-ma x x x\",\n    \"um-ma szu-nu-ma x x x\",\n    \"sze-a-am sza x x x x\",\n    \"x x x u2-ul ni-id-di-in\",\n    \"x x x x x x x\",\n    \"[...] x x x x\",\n    \"[...] x x x-ma\",\n    \"[...] x x x x\"\n  ],\n  \"reverse\": [\n    \"[...] x x\",\n    \"[...] x x x\",\n    \"[...] x x x x\",\n    \"[...] li-isz-pu-ra-am\",\n    \"[...] x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 14.781049457844347
+}

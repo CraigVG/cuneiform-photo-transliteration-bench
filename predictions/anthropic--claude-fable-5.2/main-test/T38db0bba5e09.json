@@ -1,0 +1,68 @@
+{
+  "id": "T38db0bba5e09",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "8e58c988784961c3e7853be960c2d42b5e99edde84b39d0db8e1c38ee3812593",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] x x x x x [...]",
+      "DIŠ x x x x x x x x [...]",
+      "x x x x x x x x x x [...]",
+      "DIŠ x x x x ina x x x x x [...]",
+      "x x x x x x x x x [...]",
+      "DIŠ x x x x x ana x x x x [...]",
+      "x x x x x x x x x [...]",
+      "DIŠ x x x x x x x x x [...]",
+      "x x x x sza2 x x x x [...]",
+      "DIŠ x x x x x x x x [...]",
+      "x x x x x x x x [...]",
+      "DIŠ x x x x x x x [...]",
+      "x x x x x x x x [...]",
+      "DIŠ x x x x x x x [...]",
+      "x x x x x x x [...]",
+      "[...] x x x x x x [...]",
+      "[...] x x x x [...]"
+    ],
+    "reverse": [
+      "[...] x x x [...]",
+      "[...] x x x x [...]",
+      "[...] x x x x [...]",
+      "[...] x x x x x x [...]",
+      "x x x x x x x x [...]",
+      "x x x x x x x x x [...]",
+      "x x x x ina x x x x [...]",
+      "x x x x x x x x [...]",
+      "x x x x x x u x x [...]",
+      "x x x x x x x [...]",
+      "x x x x x GAR x [...]",
+      "x x x x x [...]",
+      "x x x [...]"
+    ]
+  },
+  "cost_usd": 0.07508,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:34:17.835547+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T38db0bba5e09--2026-12-08T08-34-17.835547+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718857-2uaOlgpehTDXI7c9rdI2",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3235,
+    "completion_tokens": 1230
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet reliably from the photographs, so the transliteration below is mostly a structural placeholder rather than a secure reading. The line counts (17 obverse, 13 reverse) and the paired-line layout between rulings are my best estimate from the image. The few signs given (DIŠ, ina, ana, ša₂, u, GAR) are tentative and should be checked against the original.\n\n```json\n{\n  \"obverse\": [\n    \"[...] x x x x x [...]\",\n    \"DIŠ x x x x x x x x [...]\",\n    \"x x x x x x x x x x [...]\",\n    \"DIŠ x x x x ina x x x x x [...]\",\n    \"x x x x x x x x x [...]\",\n    \"DIŠ x x x x x ana x x x x [...]\",\n    \"x x x x x x x x x [...]\",\n    \"DIŠ x x x x x x x x x [...]\",\n    \"x x x x ša₂ x x x x [...]\",\n    \"DIŠ x x x x x x x x [...]\",\n    \"x x x x x x x x [...]\",\n    \"DIŠ x x x x x x x [...]\",\n    \"x x x x x x x x [...]\",\n    \"DIŠ x x x x x x x [...]\",\n    \"x x x x x x x [...]\",\n    \"[...] x x x x x x [...]\",\n    \"[...] x x x x [...]\"\n  ],\n  \"reverse\": [\n    \"[...] x x x [...]\",\n    \"[...] x x x x [...]\",\n    \"[...] x x x x [...]\",\n    \"[...] x x x x x x [...]\",\n    \"x x x x x x x x [...]\",\n    \"x x x x x x x x x [...]\",\n    \"x x x x ina x x x x [...]\",\n    \"x x x x x x x x [...]\",\n    \"x x x x x x u x x [...]\",\n    \"x x x x x x x [...]\",\n    \"x x x x x GAR x [...]\",\n    \"x x x x x [...]\",\n    \"x x x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 14.618650457821786
+}

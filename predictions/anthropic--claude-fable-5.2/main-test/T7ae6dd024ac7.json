@@ -1,0 +1,67 @@
+{
+  "id": "T7ae6dd024ac7",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "d800b34c98908ce3f65be13cb77d2876bdbb023bacf07a9e66a4e91b0eb6cb9a",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "{gesz}gu-za x",
+      "{gesz}gu-za x x",
+      "{gesz}gu-za x x",
+      "{gesz}gu-za x x x"
+    ],
+    "reverse": [
+      "{gesz}x [...]",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x x",
+      "{gesz}x x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x x",
+      "{gesz}x [...]",
+      "{gesz}x [...]",
+      "{gesz}x [...]",
+      "{gesz}x [...]",
+      "{gesz}x [...]",
+      "{gesz}x [...]"
+    ]
+  },
+  "cost_usd": 0.079736,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:35:37.039032+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T7ae6dd024ac7--2026-12-08T08-35-37.039032+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718937-t9Hb23HuPwLXlRtVkKFY",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4197,
+    "completion_tokens": 1154
+  },
+  "finish_reason": "stop",
+  "raw_output": "Most of this reading is a guess: the signs are too worn in these photographs for me to identify more than the general layout. It appears to be a school exercise tablet, with four lines of large signs on the obverse and about three columns of small lexical entries on the reverse. I have assumed the entries are wooden objects with the determinative gesz, which is not certain, and the reverse line count is approximate.\n\n```json\n{\n  \"obverse\": [\n    \"{gesz}gu-za x\",\n    \"{gesz}gu-za x x\",\n    \"{gesz}gu-za x x\",\n    \"{gesz}gu-za x x x\"\n  ],\n  \"reverse\": [\n    \"{gesz}x [...]\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x x\",\n    \"{gesz}x x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x x\",\n    \"{gesz}x [...]\",\n    \"{gesz}x [...]\",\n    \"{gesz}x [...]\",\n    \"{gesz}x [...]\",\n    \"{gesz}x [...]\",\n    \"{gesz}x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 16.81352383317426
+}

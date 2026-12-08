@@ -1,0 +1,52 @@
+{
+  "id": "T158b48f5a8d6",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "ac754f9016fe5cb11932bbe334d649c33537204cea78be1267fadc77cd4b205b",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) x x x x",
+      "1(disz) x x x x",
+      "1(disz) x x dumu x x",
+      "1(disz) x x x x",
+      "1(disz) x x x x x",
+      "1(disz) x x dumu x x",
+      "1(disz) x x x x",
+      "1(disz) x x x x",
+      "1(disz) x x dumu x x",
+      "1(disz) x x x x",
+      "1(disz) x x x x",
+      "1(disz) x x x x x",
+      "1(disz) x x x x x"
+    ],
+    "reverse": [
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.073856,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:16.317939+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T158b48f5a8d6--2026-12-08T08-32-16.317939+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718736-vqtYxPrxZ0NzcB3dqbBm",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 5532,
+    "completion_tokens": 740
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet securely from the photographs, so the transliteration below is largely a placeholder. The obverse carries about thirteen lines that look like a list of entries each opening with a single vertical wedge, possibly personal names with patronyms. The `1(disz)` and `dumu` readings are tentative, and the remaining signs are marked `x`. The reverse surface is destroyed.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) x x x x\",\n    \"1(disz) x x x x\",\n    \"1(disz) x x dumu x x\",\n    \"1(disz) x x x x\",\n    \"1(disz) x x x x x\",\n    \"1(disz) x x dumu x x\",\n    \"1(disz) x x x x\",\n    \"1(disz) x x x x\",\n    \"1(disz) x x dumu x x\",\n    \"1(disz) x x x x\",\n    \"1(disz) x x x x\",\n    \"1(disz) x x x x x\",\n    \"1(disz) x x x x x\"\n  ],\n  \"reverse\": [\n    \"[...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 11.176065125036985
+}

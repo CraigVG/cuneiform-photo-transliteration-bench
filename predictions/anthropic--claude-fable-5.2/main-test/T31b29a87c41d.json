@@ -1,0 +1,59 @@
+{
+  "id": "T31b29a87c41d",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "fa2161984a69d955f3cfe9222d30e9b3af7a02a7d51f476df37afb5c0d029238",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] x x x a-na {m}x x x [...]",
+      "A-szú szá {m}{d}x-x-x A {m}x x x [...]",
+      "x x x x x x x x x [...]",
+      "x x x szá {m}x x x x x [...]",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x [...] x x x",
+      "x x x x [...] x x",
+      "[...] x x x [...]"
+    ],
+    "reverse": [
+      "[...] x x x x x x",
+      "[...] x x x x x x x",
+      "{lu2}mu-kin-nu {m}x x x A-szú szá {m}x x x",
+      "A {m}x x x {m}x x x A-szú szá {m}x x x",
+      "{m}x x x A-szú szá {m}x x x A {m}x x x",
+      "{m}x x x A-szú szá {m}x x x x x",
+      "{m}x x x A-szú szá {m}x x x [...]",
+      "{lu2}UMBISAG {m}x x x A-szú szá {m}x x [...]",
+      "UNUG{ki} {iti}x U4 x-KAM MU x-KAM [...]",
+      "{m}x x x LUGAL x x x"
+    ]
+  },
+  "cost_usd": 0.078592,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:34:10.323154+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T31b29a87c41d--2026-12-08T08-34-10.323154+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718850-Wivtgrc6GYtgPakhZcbo",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4419,
+    "completion_tokens": 1081
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"[...] x x x a-na {m}x x x [...]\",\n    \"A-šú šá {m}{d}x-x-x A {m}x x x [...]\",\n    \"x x x x x x x x x [...]\",\n    \"x x x šá {m}x x x x x [...]\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x [...] x x x\",\n    \"x x x x [...] x x\",\n    \"[...] x x x [...]\"\n  ],\n  \"reverse\": [\n    \"[...] x x x x x x\",\n    \"[...] x x x x x x x\",\n    \"{lu2}mu-kin-nu {m}x x x A-šú šá {m}x x x\",\n    \"A {m}x x x {m}x x x A-šú šá {m}x x x\",\n    \"{m}x x x A-šú šá {m}x x x A {m}x x x\",\n    \"{m}x x x A-šú šá {m}x x x x x\",\n    \"{m}x x x A-šú šá {m}x x x [...]\",\n    \"{lu2}UMBISAG {m}x x x A-šú šá {m}x x [...]\",\n    \"UNUG{ki} {iti}x U4 x-KAM MU x-KAM [...]\",\n    \"{m}x x x LUGAL x x x\"\n  ]\n}\n```\n\nThis is a low-confidence reading. I could not resolve most signs from the photographs, so the lines are largely placeholders marked with x. The line counts (11 obverse, 10 reverse) are approximate. The few words given — the filiation formula (A-šú šá, \"son of\"), the witness heading, the scribe line and the date line with UNUG{ki} (Uruk) — are assumed from the usual layout of a Neo- or Late Babylonian legal tablet, not read sign by sign.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 14.715421500150114
+}

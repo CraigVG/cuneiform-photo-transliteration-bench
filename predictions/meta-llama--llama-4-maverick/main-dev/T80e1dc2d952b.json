@@ -3,49 +3,52 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "8328ea267a59c9710068b29544bdba754695c1514a7afff6c872ada7c2df4524",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1(disz) 1/2(disz) sila3 kasz",
-      "1(disz) 1/2(disz) sila3 ninda",
-      "1(disz) sila3 zu2-lum",
-      "1(u) gin2 i3-sag",
-      "1(u) gin2 i3-nun",
-      "1(disz) sila3 mun",
-      "1(disz) 1/2(disz) sila3 sik2",
-      "1(disz) 1/2(disz) sila3 sum-sikil",
-      "szu-nigin2 1(disz) 1/2(disz) sila3 kasz",
-      "szu-nigin2 1(disz) 1/2(disz) sila3 ninda",
-      "szu-nigin2 2(disz) sila3 zu2-lum i3-sik2 sum-sikil",
-      "szu-nigin2 2(u) gin2 i3-sag i3-nun",
-      "szu-nigin2 1(disz) sila3 mun",
-      "iti sze-sag11-ku5 u4 1(u) 4(disz)-kam",
-      "mu en {d}inanna ba-hun"
+      "1/2(disz) ninda 5(disz) kusz3 [...]",
+      "[...] 1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "[...] 1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "[...] x 1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "[...] 1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "[...] 1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "[1/2(disz)] ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "[1/2(disz) ninda] 5(disz) kusz3 1(disz) 1/2(disz) szu-si"
     ],
     "reverse": [
-      "1(disz) 1/2(disz) sila3 kasz",
-      "1(disz) 1/2(disz) sila3 ninda",
-      "1(disz) sila3 zu2-lum",
-      "1(u) gin2 i3-sag",
-      "1(u) gin2 i3-nun",
-      "1(disz) sila3 mun",
-      "1(disz) 1/2(disz) sila3 sik2",
-      "1(disz) 1/2(disz) sila3 sum-sikil",
-      "szu-nigin2 1(disz) 1/2(disz) sila3 kasz",
-      "szu-nigin2 1(disz) 1/2(disz) sila3 ninda",
-      "szu-nigin2 2(disz) sila3 zu2-lum i3-sik2 sum-sikil",
-      "szu-nigin2 2(u) gin2 i3-sag i3-nun",
-      "szu-nigin2 1(disz) sila3 mun"
+      "1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si",
+      "1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si"
     ]
   },
-  "cost_usd": 0.00218673,
+  "cost_usd": 0.00222873,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:34:38.106258+00:00",
-  "generation": "gen-1796711678-EbwXalNEnEoiKotdhGvX",
+  "started_utc": "2026-12-08T07:49:03.175486+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-dev/T80e1dc2d952b--2026-12-08T07-49-03.175486+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716143-YvzfoDjNyTmqejLMREQM",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 4775,
-    "completion_tokens": 527
+    "completion_tokens": 569
   },
-  "latency_s": 8.7302295002155
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1/2(disz) ninda 5(disz) kusz3 [...]\",\n    \"[...] 1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"[...] 1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"[...] x 1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"[...] 1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"[...] 1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"[1/2(disz)] ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"[1/2(disz) ninda] 5(disz) kusz3 1(disz) 1/2(disz) szu-si\"\n  ],\n  \"reverse\": [\n    \"1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\",\n    \"1/2(disz) ninda 5(disz) kusz3 1(disz) 1/2(disz) szu-si\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 8.095505875069648
 }

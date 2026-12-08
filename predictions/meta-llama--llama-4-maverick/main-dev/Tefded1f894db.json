@@ -3,43 +3,48 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "05d6bbcb480623acc14f902ccdecc1ed046de91adb354a80890d4027e296c325",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1(u) 8(disz) sila gur",
-      "sze-ba lu2-dnin-szubur",
-      "1(u) 5(disz) sila gur",
-      "sze-ba ur-{d}szul-pa-e3",
-      "1(u) 2(disz) sila gur",
-      "sze-ba lu2-{d}nin-gir2-su{ki}",
-      "1(u) 2(disz) sila gur",
-      "sze-ba ur-{d}iszkur",
-      "1(u) 2(disz) sila gur",
-      "sze-ba lu2-{d}szara2"
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur"
     ],
     "reverse": [
-      "1(u) 2(disz) sila gur",
-      "sze-ba lu2-{d}nin-urta",
-      "1(u) 2(disz) sila gur",
-      "sze-ba lu2-{d}utu",
-      "1(u) 2(disz) sila gur",
-      "sze-ba lu2-{d}nin-mar{ki}",
-      "1(u) 2(disz) sila gur",
-      "sze-ba lu2-{d}en-lil2-la2",
-      "1(u) 2(disz) sila gur",
-      "sze-ba ur-{d}nin-mug",
-      "szu-nigin2 2(barig) 4(ban2) 2(disz) sila gur"
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur"
     ]
   },
-  "cost_usd": 0.00116903,
+  "cost_usd": 0.00103655,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:43:21.220027+00:00",
-  "generation": "gen-1796712201-7JHYHY6s8ClTnY04qNjO",
+  "started_utc": "2026-12-08T08:08:39.418574+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-dev/Tefded1f894db--2026-12-08T08-08-39.418574+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796717319-56CPnAN5PkdHNmtlCHwZ",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 322
+    "completion_tokens": 178
   },
   "finish_reason": "stop",
-  "latency_s": 5.4190382501110435
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\"\n  ],\n  \"reverse\": [\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 5.142630208283663
 }

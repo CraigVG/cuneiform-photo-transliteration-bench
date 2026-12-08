@@ -1,0 +1,44 @@
+{
+  "id": "T317f51675582",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "e542c897ec639da563e69f959ed4470e18b2e61024e7e15b7f5495de2b25d7ba",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) x x x",
+      "x x x",
+      "x x x",
+      "x x x"
+    ],
+    "reverse": [
+      "iti x x u4 x-kam",
+      "mu x x x"
+    ]
+  },
+  "cost_usd": 0.055384,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:34:01.547206+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T317f51675582--2026-12-08T08-34-01.547206+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718841-LAsS8InH1lH8AUkzKs1y",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4123,
+    "completion_tokens": 560
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) x x x\",\n    \"x x x\",\n    \"x x x\",\n    \"x x x\"\n  ],\n  \"reverse\": [\n    \"iti x x u4 x-kam\",\n    \"mu x x x\"\n  ]\n}\n```\n\nThe tablet surface is badly worn and I could not read most signs with confidence. The line counts (four on the obverse, two on the reverse above a blank space) are what the photographs show. The opening numeral and the date-formula frame on the reverse (month, day, year name) are tentative readings based partly on what such small dockets usually contain, not on clearly legible signs.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 8.728804541286081
+}

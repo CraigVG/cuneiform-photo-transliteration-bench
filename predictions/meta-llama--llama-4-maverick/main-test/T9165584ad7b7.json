@@ -3,42 +3,31 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "74f8b7a64e718a255c1e626426795de32574c4d40d20079b87f339ad48d08c24",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
-  "lines": {
-    "obverse": [
-      "1(u) 1(disz) sila3 kasz szesz2",
-      "1(u) 1(disz) sila3 ninda2",
-      "1(u) 1(disz) sila3 szesz2",
-      "1(u) 1(disz) sila3 ninda2",
-      "1(u) 1(disz) sila3 kasz",
-      "1(u) 1(disz) sila3 ninda2",
-      "1(u) 1(disz) sila3 szesz2",
-      "1(u) 1(disz) sila3 ninda2",
-      "1(u) 1(disz) sila3 kasz",
-      "1(u) 1(disz) sila3 ninda2"
-    ],
-    "reverse": [
-      "1(u) 1(disz) sila3 szesz2",
-      "1(u) 1(disz) sila3 ninda2",
-      "1(u) 1(disz) sila3 kasz",
-      "1(u) 1(disz) sila3 ninda2",
-      "1(u) 1(disz) sila3 szesz2",
-      "1(u) 1(disz) sila3 ninda2",
-      "1(u) 1(disz) sila3 kasz",
-      "1(u) 1(disz) sila3 ninda2",
-      "1(u) 1(disz) sila3 szesz2",
-      "1(u) 1(disz) sila3 ninda2"
-    ]
-  },
-  "cost_usd": 0.00199973,
+  "status": "unparseable",
+  "lines": {},
+  "cost_usd": 0.00370773,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:47:14.083486+00:00",
-  "generation": "gen-1796712434-gUgC6amWo2X21ljnu4ZN",
+  "started_utc": "2026-12-08T09:13:39.931185+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-test/T9165584ad7b7--2026-12-08T09-13-39.931185+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721220-j8DqobL1qUs9f8UFmzi2",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 4775,
-    "completion_tokens": 340
+    "completion_tokens": 2048
   },
-  "finish_reason": "stop",
-  "latency_s": 7.037377040833235
+  "finish_reason": "length",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 1(disz) sila3 kasz\",\n    \"1(u) 1(disz) sila3 ninda\",\n    \"1(u) 1(disz) sila3 ziz2\",\n    \"[...] x [...]\",\n    \"x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": null,
+  "unicode_signs": false,
+  "parse_status": "unparseable",
+  "latency_s": 31.064841208048165
 }

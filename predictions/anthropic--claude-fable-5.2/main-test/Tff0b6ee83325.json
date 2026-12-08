@@ -1,0 +1,56 @@
+{
+  "id": "Tff0b6ee83325",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "3adaa8b872d04d5f5e8a59cbaeea6d0479fcaf125e782d518ce052757c0dbfc5",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x x [...]",
+      "x x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x",
+      "x x x x x x x x",
+      "[...]",
+      "x [...]",
+      "x x x x x x x",
+      "x",
+      "x x x x x",
+      "x x x x x x"
+    ],
+    "reverse": [
+      "1(disz) x x x x"
+    ]
+  },
+  "cost_usd": 0.110896,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:59.681766+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tff0b6ee83325--2026-12-08T08-32-59.681766+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718779-jZJU3LEbtaNehdiGw9l7",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 7382,
+    "completion_tokens": 1296
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"x x x x [...]\",\n    \"x x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x x x\",\n    \"[...]\",\n    \"x [...]\",\n    \"x x x x x x x\",\n    \"x\",\n    \"x x x x x\",\n    \"x x x x x x\"\n  ],\n  \"reverse\": [\n    \"1(disz) x x x x\"\n  ]\n}\n```\n\nI could not read the signs on this tablet with any confidence, so the transliteration is almost entirely placeholders. What it does record is the layout as I see it:\n\n- **Obverse, left column (first 11 strings):** a header line, a ruled section of four lines, a second section of four lines, then two lines running onto the lower edge. The sign counts per line are approximate.\n- **Obverse, right column (last 6 strings):** a lost top, one line starting with a single visible sign, a section of two lines, then two lines on the lower edge.\n- **Reverse:** a single line of large signs beginning with one vertical wedge, which I have taken as the numeral 1; the four signs after it are unread.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 18.360774709377438
+}

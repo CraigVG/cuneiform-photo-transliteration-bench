@@ -1,0 +1,33 @@
+{
+  "id": "T109b9b0e2e24",
+  "system": "qwen/qwen4-max",
+  "input_hash": "27267e14d69142fa468b2eff13208660de2bd2b620a6071f6ffbe2769b9d9190",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "unparseable",
+  "lines": {},
+  "cost_usd": 0.012996,
+  "reserved_usd": "1.79000520000",
+  "started_utc": "2026-12-08T09:22:10.403812+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/qwen--qwen4-max/main-test/T109b9b0e2e24--2026-12-08T09-22-10.403812+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.425,
+    "completion": 4.275,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721730-Ijeo1hrmRhlmcRH5aKY3",
+  "served_model": "qwen/qwen4-max",
+  "usage": {
+    "prompt_tokens": 4500,
+    "completion_tokens": 1540
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\",\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\",\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\",\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\",\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\",\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\",\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\",\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\",\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\",\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\",\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\",\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\",\n    \"[...] x x x x x x x x x\",\n    \"[...] x x x x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x...... x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x\",......\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": null,
+  "unicode_signs": false,
+  "parse_status": "unparseable",
+  "latency_s": 29.123760875314474
+}

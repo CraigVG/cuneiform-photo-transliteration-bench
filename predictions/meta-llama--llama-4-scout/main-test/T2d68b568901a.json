@@ -3,29 +3,46 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "887c64c5be8419016c6798a659da2e6848c2dcf83b8084fba6ebf9dc4bef98aa",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1. [...] 2. [...] 3. [...]",
-      "4. [...] 5. [...] 6. [...]",
-      "7. [...] 8. [...] 9. [...]"
+      "sag nita [...]",
+      "[...] lu [...]",
+      "[...] ur [...]",
+      "[...] lu [...]",
+      "[...] x [...]"
     ],
     "reverse": [
-      "1. [...] 2. [...] 3. [...]",
-      "4. [...] 5. [...] 6. [...]",
-      "7. [...] 8. [...] 9. [...]"
+      "1(ik) [...]",
+      "[...] [...]",
+      "[...] [...]",
+      "[...] [...]",
+      "[...] [...]-li"
     ]
   },
-  "cost_usd": 0.0007415,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:28.942133+00:00",
-  "generation": "gen-1796713109-yMEFZ92P1McUWLLDUC8P",
+  "cost_usd": 0.0007373,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:23.769176+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T2d68b568901a--2026-12-08T09-18-23.769176+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721504-oL2BpqA8U8jg1JzcbNV9",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 106
+    "completion_tokens": 92
   },
   "finish_reason": "stop",
-  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1. [...] 2. [...] 3. [...]\",\n    \"4. [...] 5. [...] 6. [...]\",\n    \"7. [...] 8. [...] 9. [...]\"\n  ],\n  \"reverse\": [\n    \"1. [...] 2. [...] 3. [...]\",\n    \"4. [...] 5. [...] 6. [...]\",\n    \"7. [...] 8. [...] 9. [...]\"\n  ]\n}\n```",
-  "latency_s": 2.920082834083587
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"sag nita [...]\",\n    \"[...] lu [...]\",\n    \"[...] ur [...]\",\n    \"[...] lu [...]\",\n    \"[...] x [...]\"\n  ],\n  \"reverse\": [\n    \"1(ik) [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\",\n    \"[...] [...]-li\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.0743862078525126
 }

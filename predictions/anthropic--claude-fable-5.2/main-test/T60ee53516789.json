@@ -1,0 +1,47 @@
+{
+  "id": "T60ee53516789",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "1098901f143a47ad2bdf6906e134c2f7d7cda3f29dc4a0a51b0790ee6fd4da20",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) udu niga saga",
+      "u4 2(u) 5(disz)-kam",
+      "ki ab-ba-sa6-ga-ta",
+      "{d}szul-gi-a-a-mu",
+      "i3-dab5"
+    ],
+    "reverse": [
+      "iti ezem-{d}nin-a-zu",
+      "x x x",
+      "mu en-unu6-gal {d}inanna",
+      "unu{ki} ba-hun"
+    ]
+  },
+  "cost_usd": 0.161776,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:33.793412+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T60ee53516789--2026-12-08T08-31-33.793412+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718693-KrJizpz61YRVHUCHFYDO",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11307,
+    "completion_tokens": 1783
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) udu niga saga\",\n    \"u4 2(u) 5(disz)-kam\",\n    \"ki ab-ba-sa6-ga-ta\",\n    \"{d}szul-gi-a-a-mu\",\n    \"i3-dab5\"\n  ],\n  \"reverse\": [\n    \"iti ezem-{d}nin-a-zu\",\n    \"x x x\",\n    \"mu en-unu6-gal {d}inanna\",\n    \"unu{ki} ba-hun\"\n  ]\n}\n```\n\nThis reading is tentative: the signs are worn and partly obscured, and most lines are reconstructed from the usual formulae of Ur III animal-delivery records rather than read sign by sign. The second reverse line (indented, above the seal impression) I could not read. The animal in line 1, the day number, the personal names, the month and the year name are all uncertain.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 23.691645292099565
+}

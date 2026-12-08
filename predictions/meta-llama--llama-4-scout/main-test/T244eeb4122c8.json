@@ -3,27 +3,45 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "d2db163185f06c0bf66809f4ef89786f44bf884436164cb09c97216faa8bf32a",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "dingir-szaszka ur-szaszka nin-szaszka",
-      "en-me-li A-ur-sze-szesz IGI-szesz"
+      "lu2 u3 ensi2",
+      "Ninurta-sina",
+      "ensi2 An-sze-an-na",
+      "Urukagina lugal",
+      "e2 dumu Nanna",
+      "1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze",
+      "1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze",
+      "1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze",
+      "1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze",
+      "1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze"
     ],
-    "reverse": [
-      "u4 szu-nigin 1(ban2) 2(asz) sze bar szu-nigin 1(ban2) 2(asz) sze",
-      "szu-nigin 2(ban2) 3(asz) sze szu-nigin 3(ban2) 3(asz) sze"
-    ]
+    "reverse": []
   },
-  "cost_usd": 0.0007469,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:22.249220+00:00",
-  "generation": "gen-1796713102-NnDXRcsrmdI6voLMEcfv",
+  "cost_usd": 0.0007775,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:15.109302+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T244eeb4122c8--2026-12-08T09-18-15.109302+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721495-C98ATvTEHwr7piAkYPf7",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 124
+    "completion_tokens": 226
   },
   "finish_reason": "stop",
-  "raw_output": "{\n  \"obverse\": [\n    \"dingir-szaszka ur-szaszka nin-szaszka\",\n    \"en-me-li A-ur-sze-szesz IGI-szesz\"\n  ],\n  \"reverse\": [\n    \"u4 szu-nigin 1(ban2) 2(asz) sze bar szu-nigin 1(ban2) 2(asz) sze\",\n    \"szu-nigin 2(ban2) 3(asz) sze szu-nigin 3(ban2) 3(asz) sze\"\n  ]\n}",
-  "latency_s": 2.4915762916207314
+  "raw_output": "{\n  \"obverse\": [\n    \"lu2 u3 ensi2\",\n    \"Ninurta-sina\",\n    \"ensi2 An-sze-an-na\",\n    \"Urukagina lugal\",\n    \"e2 dumu Nanna\",\n    \"1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze\",\n    \"1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze\",\n    \"1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze\",\n    \"1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze\",\n    \"1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze\"\n  ],\n  \"reverse\": []\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 3.3191125001758337
 }

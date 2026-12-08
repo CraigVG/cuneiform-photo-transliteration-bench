@@ -1,0 +1,42 @@
+{
+  "id": "T907a852717b7",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "a34b5faf87d8f099cb11b72a7ede627afff82f093759e86486756a9a740307f9",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...]"
+    ],
+    "reverse": [
+      "x x [...]",
+      "[...] x x [...]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.099632,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:46.403801+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T907a852717b7--2026-12-08T08-32-46.403801+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718766-fpTDeZkMG9uFRVueKydX",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 9694,
+    "completion_tokens": 552
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\"[...]\"],\n  \"reverse\": [\n    \"x x [...]\",\n    \"[...] x x [...]\",\n    \"[...]\"\n  ]\n}\n```\n\nThe obverse surface is entirely broken away in the photographs, so no signs can be read there. On the reverse only traces survive: a few wedges at the upper left and one sign cluster in the middle. I could not identify either with confidence, so they are given as `x`. The loose small fragments carry a few wedges but cannot be placed, and I have not transliterated them.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 9.981200166977942
+}

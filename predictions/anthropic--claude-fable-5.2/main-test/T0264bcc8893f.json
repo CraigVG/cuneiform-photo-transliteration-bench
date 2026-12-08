@@ -1,0 +1,48 @@
+{
+  "id": "T0264bcc8893f",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "e3ecb258a3b6339071d7558f7fda91f1e6c510a6ae952dab58471512970d0911",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) udu-nita2 x x",
+      "ki x x x",
+      "x x x x",
+      "szu ba-an-ti",
+      "x x x x"
+    ],
+    "reverse": [
+      "x x x x",
+      "x x x x",
+      "iti x x u4 1(u)-kam",
+      "mu x x x x",
+      "x x x x"
+    ]
+  },
+  "cost_usd": 0.058664,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:31:02.900188+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T0264bcc8893f--2026-12-08T08-31-02.900188+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718663-MXbHl82rUI27eimhe2fM",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4123,
+    "completion_tokens": 642
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) udu-nita2 x x\",\n    \"ki x x x\",\n    \"x x x x\",\n    \"szu ba-an-ti\",\n    \"x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x\",\n    \"x x x x\",\n    \"iti x x u4 1(u)-kam\",\n    \"mu x x x x\",\n    \"x x x x\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the signs are too small and worn in the photograph for me to read most of them with confidence. The line count (about five per face) is what I could see. The opening entry, the receipt formula and the date lines are inferred from what a small administrative receipt of this shape usually contains, not securely read. Treat every sign not marked x as tentative.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 10.404673292301595
+}

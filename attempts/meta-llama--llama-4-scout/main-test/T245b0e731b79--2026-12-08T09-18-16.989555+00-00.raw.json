@@ -1,0 +1,13 @@
+{
+  "id": "T245b0e731b79",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "48cf8330a743dd81e97014aaf105c4ffb4cea63ab6c54527fe73f24b1e709036",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:18:16.989555+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721497-4KiaZ2q1Mh0yXcKi0WgE\",\"object\":\"chat.completion\",\"created\":1796721497,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"mu-us-sa-sa lu-ga-al uri ki ba-du\\\",\\n    \\\"en-me-li-a u3 en-me-ba-al-si-ik-ka\\\",\\n    \\\"in-na-an-zi-ir u3 ba-an-ku4 [...]\\\",\\n    \\\"[...] lu-ga-al uri ki ba-du\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"mu-us-sa-sa lu-ga-al uri ki ba-du\\\",\\n    \\\"[...] en-me-li-a u3 en-me-ba-al-si-ik-ka\\\",\\n    \\\"[...] in-na-an-zi-ir u3 ba-an-ku4 [...]\\\",\\n    \\\"[...] lu-ga-al uri ki ba-du\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":8114,\"completion_tokens\":144,\"total_tokens\":8258,\"cost\":0.0008546,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0008546,\"upstream_inference_prompt_cost\":0.0008114,\"upstream_inference_completions_cost\":0.0000432},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721497-4KiaZ2q1Mh0yXcKi0WgE",
+  "parse_status": "parsed",
+  "note": null
+}

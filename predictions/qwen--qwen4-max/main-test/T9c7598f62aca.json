@@ -1,0 +1,33 @@
+{
+  "id": "T9c7598f62aca",
+  "system": "qwen/qwen4-max",
+  "input_hash": "9be5604a45f2db944ca943dc405ccf28b17f9b324469fb0a882d4bd296ee8189",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "unparseable",
+  "lines": {},
+  "cost_usd": 0.008317725,
+  "reserved_usd": "1.79000520000",
+  "started_utc": "2026-12-08T09:29:56.310051+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/qwen--qwen4-max/main-test/T9c7598f62aca--2026-12-08T09-29-56.310051+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.425,
+    "completion": 4.275,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796722196-7lTohpAkC3n54fyq15XJ",
+  "served_model": "qwen/qwen4-max",
+  "usage": {
+    "prompt_tokens": 2066,
+    "completion_tokens": 1257
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x......\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\"......\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": null,
+  "unicode_signs": false,
+  "parse_status": "unparseable",
+  "latency_s": 18.693542167078704
+}

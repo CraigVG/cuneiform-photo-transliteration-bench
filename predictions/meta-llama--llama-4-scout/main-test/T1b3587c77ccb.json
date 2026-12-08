@@ -3,36 +3,54 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "fecbbdc244900469fbdb681f7d2e1625a8f155e0addc429ca03a484473023a61",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "ur-utu u3 lu2-[...]",
-      "x x x x x [...]",
-      "x x x x [...]",
-      "x x [...]",
-      "x [...]",
-      "x [...]",
-      "[...]"
+      "u2 [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]"
     ],
     "reverse": [
-      "[...]",
-      "[...]",
-      "[...]",
-      "[...]",
-      "[...]",
-      "[...]"
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]"
     ]
   },
-  "cost_usd": 0.0002732,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:17.486017+00:00",
-  "generation": "gen-1796713097-iSMc4JXMArOhiXZJ0Uhb",
+  "cost_usd": 0.0002888,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:04.440753+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T1b3587c77ccb--2026-12-08T09-18-04.440753+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721484-vydMlcbPpmComvwgVVD1",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 93
+    "completion_tokens": 145
   },
   "finish_reason": "stop",
-  "raw_output": "```\n{\n  \"obverse\": [\n    \"ur-utu u3 lu2-[...]\",\n    \"x x x x x [...]\",\n    \"x x x x [...]\",\n    \"x x [...]\",\n    \"x [...]\",\n    \"x [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"[...]\",\n    \"[...]\",\n    \"[...]\",\n    \"[...]\",\n    \"[...]\",\n    \"[...]\"\n  ]\n}\n```",
-  "latency_s": 2.099902959074825
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"u2 [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ],\n  \"reverse\": [\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 1.9320688750594854
 }

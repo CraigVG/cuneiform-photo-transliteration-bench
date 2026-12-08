@@ -1,0 +1,50 @@
+{
+  "id": "Te745f404af74",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "76a9254e259c3809b76c0724fd7069fcd0a94a996fedc9a1165e21229a6906c3",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) gin2 ku3-babbar",
+      "ki ur-{d}lamma-ta",
+      "ur-{d}ba-ba6 dumu x x",
+      "szu ba-ti",
+      "igi lu2-{d}nin-gir2-su-sze3",
+      "igi ur-nigar{gar}-sze3"
+    ],
+    "reverse": [
+      "igi x x x-sze3",
+      "igi lu2-x x-sze3",
+      "iti sze-sag11-ku5",
+      "mu us2-sa ki-masz{ki}",
+      "mu us2-sa-bi x x",
+      "ba-hul"
+    ]
+  },
+  "cost_usd": 0.147432,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:32:06.896664+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Te745f404af74--2026-12-08T08-32-06.896664+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718727-zBsT8YWOw7jwID88OR3L",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11159,
+    "completion_tokens": 1454
+  },
+  "finish_reason": "stop",
+  "raw_output": "This reading is largely a best guess: I could make out the general layout (an Ur III receipt or loan with a year formula on the reverse) but most individual signs are not securely legible from these photographs. Names and the year formula in particular are uncertain.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) gin2 ku3-babbar\",\n    \"ki ur-{d}lamma-ta\",\n    \"ur-{d}ba-ba6 dumu x x\",\n    \"szu ba-ti\",\n    \"igi lu2-{d}nin-gir2-su-sze3\",\n    \"igi ur-nigar{gar}-sze3\"\n  ],\n  \"reverse\": [\n    \"igi x x x-sze3\",\n    \"igi lu2-x x-sze3\",\n    \"iti sze-sag11-ku5\",\n    \"mu us2-sa ki-masz{ki}\",\n    \"mu us2-sa-bi x x\",\n    \"ba-hul\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 20.39254187513143
+}

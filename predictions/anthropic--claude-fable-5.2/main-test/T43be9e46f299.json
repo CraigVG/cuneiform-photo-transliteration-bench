@@ -1,0 +1,47 @@
+{
+  "id": "T43be9e46f299",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "9d77afaf7d404fc9fd7c5a53499597ca398404e854ca5a121fe8a3a85593044a",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) udu niga saga",
+      "{d}en-lil2",
+      "1(disz) udu niga {d}nin-lil2",
+      "siskur2 gu-la",
+      "u4 2(u) 5(disz)-kam"
+    ],
+    "reverse": [
+      "ki ab-ba-sa6-ga-ta",
+      "ba-zi",
+      "iti ezem-{d}nin-a-zu",
+      "mu en-unu6-gal {d}inanna ba-hun"
+    ]
+  },
+  "cost_usd": 0.144,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:19.605563+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T43be9e46f299--2026-12-08T08-31-19.605563+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718679-V3bH4VNn3qcsnIkErmFf",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11455,
+    "completion_tokens": 1309
+  },
+  "finish_reason": "stop",
+  "raw_output": "This reading is tentative: the signs are hard to make out at this resolution, and several lines are reconstructed from the usual formulary of small Ur III livestock expenditure tablets rather than read sign by sign. Treat the divine names, the month name and the year name in particular as uncertain.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) udu niga saga\",\n    \"{d}en-lil2\",\n    \"1(disz) udu niga {d}nin-lil2\",\n    \"siskur2 gu-la\",\n    \"u4 2(u) 5(disz)-kam\"\n  ],\n  \"reverse\": [\n    \"ki ab-ba-sa6-ga-ta\",\n    \"ba-zi\",\n    \"iti ezem-{d}nin-a-zu\",\n    \"mu en-unu6-gal {d}inanna ba-hun\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 19.366252624895424
+}

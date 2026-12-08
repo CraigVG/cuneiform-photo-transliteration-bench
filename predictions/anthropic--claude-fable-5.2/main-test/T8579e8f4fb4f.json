@@ -1,0 +1,46 @@
+{
+  "id": "T8579e8f4fb4f",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "08bf94cafa16f9061220d400ed5365027c3ae2c805caf6f153f530eea0500ba6",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "ka i7-da ka-giri3-da-ka",
+      "kun-zi-da gub-ba",
+      "ugula lugal-ku3-zu",
+      "kiszib3 lu2-{d}szara2"
+    ],
+    "reverse": [
+      "iti sze-kar-ra-gal2-la",
+      "mu en {d}nanna",
+      "kar-zi-da ba-hun"
+    ]
+  },
+  "cost_usd": 0.134496,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:39.806909+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T8579e8f4fb4f--2026-12-08T08-31-39.806909+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718699-o4tswTugN0AY6l6cyZzp",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11307,
+    "completion_tokens": 1101
+  },
+  "finish_reason": "stop",
+  "raw_output": "This is a low-confidence reading: the surface is heavily mottled and worn, so most signs are inferred from the general layout of an Ur III worker receipt rather than read clearly. Treat the personal names, numerals, month and year name as tentative.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"ka i7-da ka-giri3-da-ka\",\n    \"kun-zi-da gub-ba\",\n    \"ugula lugal-ku3-zu\",\n    \"kiszib3 lu2-{d}szara2\"\n  ],\n  \"reverse\": [\n    \"iti sze-kar-ra-gal2-la\",\n    \"mu en {d}nanna\",\n    \"kar-zi-da ba-hun\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 15.713647790718824
+}

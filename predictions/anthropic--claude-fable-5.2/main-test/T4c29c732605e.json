@@ -1,0 +1,70 @@
+{
+  "id": "T4c29c732605e",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "fe39df417c04f5943dbccd70fbed4973f078d923f9394b62913aa6d21c994e20",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "{disz}x x x mu-ni-im",
+      "dumu x x x",
+      "ki x x x ad-da-ni",
+      "u3 x x x ama-ni",
+      "{disz}x x x",
+      "nam-dumu-ni-sze3 szu ba-an-ti",
+      "x x x x x x",
+      "x x x x x x",
+      "u4 kur2-sze3 x x x",
+      "x x x x x",
+      "dumu-mu nu-me-en ba-an-na-du11",
+      "x x x x x x",
+      "x x x x x",
+      "u3 x x x x x",
+      "ad-da-mu nu-me-en",
+      "ba-an-na-du11 x x x",
+      "x x x x x x",
+      "mu lugal-bi in-pa3"
+    ],
+    "reverse": [
+      "[...] x x x",
+      "[...] x x x",
+      "[igi ...] x x",
+      "[igi ...] dumu x x",
+      "[igi ...] x x x",
+      "[igi ...] dumu x x x",
+      "igi x x x x",
+      "igi x x x dumu x x",
+      "igi x x x x",
+      "igi x x x dub-sar",
+      "kiszib lu2-inim-ma-bi-mesz",
+      "iti x x u4 x-kam",
+      "mu x x x x",
+      "x x x x x"
+    ]
+  },
+  "cost_usd": 0.13652,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:32.821142+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T4c29c732605e--2026-12-08T08-31-32.821142+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718693-NQyZBP7w8hbvbtgMfyj6",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 8865,
+    "completion_tokens": 1640
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"{disz}x x x mu-ni-im\",\n    \"dumu x x x\",\n    \"ki x x x ad-da-ni\",\n    \"u3 x x x ama-ni\",\n    \"{disz}x x x\",\n    \"nam-dumu-ni-sze3 szu ba-an-ti\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"u4 kur2-sze3 x x x\",\n    \"x x x x x\",\n    \"dumu-mu nu-me-en ba-an-na-du11\",\n    \"x x x x x x\",\n    \"x x x x x\",\n    \"u3 x x x x x\",\n    \"ad-da-mu nu-me-en\",\n    \"ba-an-na-du11 x x x\",\n    \"x x x x x x\",\n    \"mu lugal-bi in-pa3\"\n  ],\n  \"reverse\": [\n    \"[...] x x x\",\n    \"[...] x x x\",\n    \"[igi ...] x x\",\n    \"[igi ...] dumu x x\",\n    \"[igi ...] x x x\",\n    \"[igi ...] dumu x x x\",\n    \"igi x x x x\",\n    \"igi x x x dumu x x\",\n    \"igi x x x x\",\n    \"igi x x x dub-sar\",\n    \"kiszib lu2-inim-ma-bi-mesz\",\n    \"iti x x u4 x-kam\",\n    \"mu x x x x\",\n    \"x x x x x\"\n  ]\n}\n```\n\nThis is a low-confidence reading: the signs are too small and abraded in these photographs for me to read most of them securely. I took the tablet to be an Old Babylonian legal contract, possibly an adoption. The formulaic phrases given are what that reading would predict rather than signs I could verify individually, and the line counts are approximate.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 23.770397167187184
+}

@@ -1,0 +1,48 @@
+{
+  "id": "T1bd407470fe6",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "e9d658433ab3a19487258d7b2c65bb68f4ebe353f042526b3da7190e9166bec5",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "5 GIN2 KU3.BABBAR a-na",
+      "x x x x x",
+      "a-na {m}{d}AG-x x",
+      "A-szu2 sza2 {m}x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x SUM-in"
+    ],
+    "reverse": [
+      "{iti}APIN U4 1(u) 5-KAM",
+      "MU 2(u)-KAM {d}AG-NIG2.DU-URU3",
+      "LUGAL TIN.TIR{ki}"
+    ]
+  },
+  "cost_usd": 0.06868,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:33:13.611701+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T1bd407470fe6--2026-12-08T08-33-13.611701+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718793-5iKvSPqrHHI96oc3NnPG",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3975,
+    "completion_tokens": 922
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"5 GIN2 KU3.BABBAR a-na\",\n    \"x x x x x\",\n    \"a-na {m}{d}AG-x x\",\n    \"A-szu2 sza2 {m}x x x\",\n    \"x x x x x x\",\n    \"x x x x x\",\n    \"x x x SUM-in\"\n  ],\n  \"reverse\": [\n    \"{iti}APIN U4 1(u) 5-KAM\",\n    \"MU 2(u)-KAM {d}AG-NIG2.DU-URU3\",\n    \"LUGAL TIN.TIR{ki}\"\n  ]\n}\n```\n\nThis reading is largely conjectural: I could not resolve most signs from the photograph, so the legible-looking portions follow the usual pattern of a small Neo-Babylonian receipt rather than a sign-by-sign reading. The line count (seven on the obverse, three on the reverse above a blank space) is what the photograph shows; the amount, names, month, day, year and king are guesses and should not be relied on.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.667904500383884
+}

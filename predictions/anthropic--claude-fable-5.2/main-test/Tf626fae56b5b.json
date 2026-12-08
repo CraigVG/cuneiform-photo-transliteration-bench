@@ -1,0 +1,58 @@
+{
+  "id": "Tf626fae56b5b",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "3d1d3cb9f64daeb40e7248dfd964cf4c87c4cc8d1fafb82dbb92a831100cdd66",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) sar e2 du3-a",
+      "da e2 x x x",
+      "u3 da e2 x x x",
+      "e2 x x x",
+      "ki x x x",
+      "{disz}x x x",
+      "in-szi-sa10",
+      "sa10 til-la-bi-sze3",
+      "x gin2 ku3-babbar",
+      "in-na-an-la2",
+      "u4 kur2-sze3 lu2 lu2-ra"
+    ],
+    "reverse": [
+      "nu-mu-un-gi4-gi4-de3",
+      "mu lugal-bi in-pa3",
+      "igi x x x",
+      "igi x x x",
+      "igi x x x",
+      "igi x x x",
+      "kiszib lu2-inim-ma-bi-mesz",
+      "iti x x",
+      "mu x x x [...]"
+    ]
+  },
+  "cost_usd": 0.063296,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:38:08.846370+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tf626fae56b5b--2026-12-08T08-38-08.846370+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719088-hTflUreXqQmpuhYcKW5s",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3087,
+    "completion_tokens": 965
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read the signs reliably at this resolution, so the JSON below is a conjectural reconstruction rather than a verified transliteration. It follows the standard Old Babylonian house-sale formulary that the tablet's layout suggests (roughly eleven lines on the obverse, nine on the reverse). Personal names, numerals and the date are left as x or [...] because I could not make them out.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) sar e2 du3-a\",\n    \"da e2 x x x\",\n    \"u3 da e2 x x x\",\n    \"e2 x x x\",\n    \"ki x x x\",\n    \"{disz}x x x\",\n    \"in-szi-sa10\",\n    \"sa10 til-la-bi-sze3\",\n    \"x gin2 ku3-babbar\",\n    \"in-na-an-la2\",\n    \"u4 kur2-sze3 lu2 lu2-ra\"\n  ],\n  \"reverse\": [\n    \"nu-mu-un-gi4-gi4-de3\",\n    \"mu lugal-bi in-pa3\",\n    \"igi x x x\",\n    \"igi x x x\",\n    \"igi x x x\",\n    \"igi x x x\",\n    \"kiszib lu2-inim-ma-bi-mesz\",\n    \"iti x x\",\n    \"mu x x x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.116640749853104
+}

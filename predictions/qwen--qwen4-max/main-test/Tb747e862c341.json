@@ -1,0 +1,33 @@
+{
+  "id": "Tb747e862c341",
+  "system": "qwen/qwen4-max",
+  "input_hash": "9cacf343a220379ef93cbc17504cb8053f4da61bf7205b73b978a622d34481ba",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "unparseable",
+  "lines": {},
+  "cost_usd": 0.01306725,
+  "reserved_usd": "1.79000520000",
+  "started_utc": "2026-12-08T09:31:58.468656+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/qwen--qwen4-max/main-test/Tb747e862c341--2026-12-08T09-31-58.468656+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.425,
+    "completion": 4.275,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796722318-vOc7fVv7LI0LYTsa595Y",
+  "served_model": "qwen/qwen4-max",
+  "usage": {
+    "prompt_tokens": 3026,
+    "completion_tokens": 2048
+  },
+  "finish_reason": "length",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"[...] x x x x x\",\n    \"[...] x x x x\",\n    \"[...] x x x x x\",\n    \"[...] x x x\",\n    \"[...] x x x x\",\n    \"[...] x x x\",\n    \"[...] x x\",\n    \"[...] x x x\",\n    \"[...] x x x x\",\n    \"[...] x x\"\n  ],\n  \"reverse\": [\n    \"[...] x",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": null,
+  "unicode_signs": false,
+  "parse_status": "unparseable",
+  "latency_s": 22.65519499965012
+}

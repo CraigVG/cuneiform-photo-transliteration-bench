@@ -3,18 +3,66 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "48c43404a59c2ceeea1f22b5de0d4c7439859fd7e3ef7e59b4ecd574af9f3702",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "invalid",
-  "lines": {},
-  "cost_usd": 0.00289503,
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 ninda",
+      "1(disz) sila3 zu2-lum",
+      "1(disz) gin2 kasz",
+      "1(disz) gin2 ninda",
+      "1(disz) gin2 zu2-lum",
+      "sila4 ga",
+      "1(disz) gin2 i3-nun",
+      "1(disz) gin2 i3-sag",
+      "szumun2",
+      "1(disz) gin2 ga-ar3",
+      "1(disz) gin2 ga SIG7-a",
+      "1(u) gin2 ga SIG7-a",
+      "1(disz) sila3 ga SIG7-a",
+      "1(disz) gin2 ga SIG7-a"
+    ],
+    "reverse": [
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 ninda",
+      "1(disz) sila3 zu2-lum",
+      "1(disz) gin2 kasz",
+      "1(disz) gin2 ninda",
+      "1(disz) gin2 zu2-lum",
+      "sila4 ga",
+      "1(disz) gin2 i3-nun",
+      "1(disz) gin2 i3-sag",
+      "szumun2",
+      "1(disz) gin2 ga-ar3",
+      "1(disz) gin2 ga SIG7-a",
+      "1(u) gin2 ga SIG7-a",
+      "1(disz) sila3 ga SIG7-a",
+      "1(disz) gin2 ga SIG7-a"
+    ]
+  },
+  "cost_usd": 0.00121503,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:44:44.330112+00:00",
-  "generation": "gen-1796712284-lFN9E3fsZMvo5qoSF4ZM",
+  "started_utc": "2026-12-08T09:09:23.927586+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-test/T10bab8f08a86--2026-12-08T09-09-23.927586+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796720964-3MvvPWe6bHf5JVj9kJvD",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 2048
+    "completion_tokens": 368
   },
-  "finish_reason": "length",
-  "note": "Refusal, malformed, or missing JSON face arrays",
-  "latency_s": 27.31777404109016
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda\",\n    \"1(disz) sila3 zu2-lum\",\n    \"1(disz) gin2 kasz\",\n    \"1(disz) gin2 ninda\",\n    \"1(disz) gin2 zu2-lum\",\n    \"sila4 ga\",\n    \"1(disz) gin2 i3-nun\",\n    \"1(disz) gin2 i3-sag\",\n    \"szumun2\",\n    \"1(disz) gin2 ga-ar3\",\n    \"1(disz) gin2 ga SIG7-a\",\n    \"1(u) gin2 ga SIG7-a\",\n    \"1(disz) sila3 ga SIG7-a\",\n    \"1(disz) gin2 ga SIG7-a\"\n  ],\n  \"reverse\": [\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda\",\n    \"1(disz) sila3 zu2-lum\",\n    \"1(disz) gin2 kasz\",\n    \"1(disz) gin2 ninda\",\n    \"1(disz) gin2 zu2-lum\",\n    \"sila4 ga\",\n    \"1(disz) gin2 i3-nun\",\n    \"1(disz) gin2 i3-sag\",\n    \"szumun2\",\n    \"1(disz) gin2 ga-ar3\",\n    \"1(disz) gin2 ga SIG7-a\",\n    \"1(u) gin2 ga SIG7-a\",\n    \"1(disz) sila3 ga SIG7-a\",\n    \"1(disz) gin2 ga SIG7-a\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 7.5895054172724485
 }

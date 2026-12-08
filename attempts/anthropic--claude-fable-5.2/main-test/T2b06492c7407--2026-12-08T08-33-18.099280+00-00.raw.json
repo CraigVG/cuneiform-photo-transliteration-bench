@@ -1,0 +1,13 @@
+{
+  "id": "T2b06492c7407",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "e694e57f652b7a992bdfd0b908251f3a391d96ecdbc1dcde72ec5c7ed9a37e57",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T08:33:18.099280+00:00",
+  "status": "rejected",
+  "raw_response_text": "{\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\":\"Retry after your in-flight requests settle (see the Retry-After header). Adding credits at https://openrouter.ai/settings/credits raises your in-flight budget, up to a capped ceiling.\",\"headers\":{\"Retry-After\":\"120\"},\"provider_name\":null}},\"user_id\":\"user_3GbmSqw5BVWeNF4pyuPkdBfms9s\"}",
+  "http_status": 402,
+  "generation": null,
+  "parse_status": null,
+  "note": "HTTP 402"
+}

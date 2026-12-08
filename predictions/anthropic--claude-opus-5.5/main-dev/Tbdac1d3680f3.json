@@ -3,11 +3,45 @@
   "system": "anthropic/claude-opus-5.5",
   "input_hash": "764df987287640bc617ca4cd816f49495a08d0e1263916c48e1e22abe91cebed",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "5.040960",
-  "started_utc": "2026-12-08T06:35:21.263806+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.2792541249655187
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x x x",
+      "x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x"
+    ],
+    "reverse": [
+      "x x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x"
+    ]
+  },
+  "cost_usd": 0.02732,
+  "reserved_usd": "8.040960",
+  "started_utc": "2026-12-08T08:01:30.032204+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-opus-5.5/main-dev/Tbdac1d3680f3--2026-12-08T08-01-30.032204+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 4.0,
+    "completion": 20.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716890-yhiAU4bZWPi0BuiqdWSk",
+  "served_model": "anthropic/claude-opus-5.5",
+  "usage": {
+    "prompt_tokens": 3975,
+    "completion_tokens": 571
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not confidently identify the individual signs in these photographs, so this transcription marks almost every sign as unreadable. It records only the line structure and a guess at signs per line. The obverse seems to have five lines, the first starting with what may be a numeral, and I left that as x as well. The reverse seems to have two lines at the top and two at the bottom, with an impressed seal in between, which is omitted as instructed.\n\n```json\n{\n  \"obverse\": [\n    \"x x x x x\",\n    \"x x x x\",\n    \"x x x x x x\",\n    \"x x x x x\",\n    \"x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x x\",\n    \"x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 7.977690500207245
 }

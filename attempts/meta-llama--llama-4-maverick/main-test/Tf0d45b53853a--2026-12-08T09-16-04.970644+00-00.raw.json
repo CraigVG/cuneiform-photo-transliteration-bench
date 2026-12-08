@@ -1,0 +1,13 @@
+{
+  "id": "Tf0d45b53853a",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "6f595adb03ff9a44a78ec4ea97d2aea25c025799d1731d0705472e9bad7abd5f",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:16:04.970644+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n\n         \n{\"id\":\"gen-1796721365-Js303tiHMlx4vWtwUZEj\",\"object\":\"chat.completion\",\"created\":1796721365,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 1(disz) sila3 kasz szesz\\\",\\n    \\\"1(u) 1(disz) sila3 kasz saga\\\",\\n    \\\"1(u) 1(disz) sila3 ninda x [...] x\\\",\\n    \\\"1(u) 1(disz) sila3 ziz2 [...] x\\\",\\n    \\\"1(u) 1(disz) sila3 ziz2 saga\\\",\\n    \\\"1(u) 1(disz) gin2 kasz saga\\\",\\n    \\\"1(u) 1(disz) gin2 ninda x [...] x\\\",\\n    \\\"1(u) 1(disz) gin2 ziz2 saga\\\",\\n    \\\"1(u) 1(disz) gin2 kasz saga\\\",\\n    \\\"1(u) 1(disz) gin2 ninda x [...] x\\\",\\n    \\\"1(u) 1(disz) gin2 ziz2 saga\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(u) 5(disz) sila3 kasz szesz\\\",\\n    \\\"1(u) 5(disz) sila3 kasz saga\\\",\\n    \\\"1(u) 5(disz) sila3 ninda x [...] x\\\",\\n    \\\"1(u) 5(disz) sila3 ziz2 [...] x\\\",\\n    \\\"1(u) 5(disz) sila3 ziz2 saga\\\",\\n    \\\"1(u) 5(disz) gin2 kasz saga\\\",\\n    \\\"1(u) 5(disz) gin2 ninda x [...] x\\\",\\n    \\\"1(u) 5(disz) gin2 ziz2 saga\\\",\\n    \\\"1(u) 5(disz) gin2 kasz saga\\\",\\n    \\\"1(u) 5(disz) gin2 ninda x [...] x\\\",\\n    \\\"1(u) 5(disz) gin2 ziz2 saga\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7097,\"completion_tokens\":398,\"total_tokens\":7495,\"cost\":0.00287043,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00287043,\"upstream_inference_prompt_cost\":0.00247243,\"upstream_inference_completions_cost\":0.000398},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721365-Js303tiHMlx4vWtwUZEj",
+  "parse_status": "parsed",
+  "note": null
+}

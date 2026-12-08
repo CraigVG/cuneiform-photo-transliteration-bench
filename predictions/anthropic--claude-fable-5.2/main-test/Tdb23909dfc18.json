@@ -1,0 +1,51 @@
+{
+  "id": "Tdb23909dfc18",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "b645cb2164fc661129f66745f814b685ae9ea47bd1ab6c1d5ee9f49c33a9a5c5",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) gin2 ku3-babbar",
+      "masz2 {d}utu u2-s,a-ab",
+      "ki {d}suen-i-qi2-sza-am",
+      "{disz}a-pil-i3-li2-szu",
+      "dumu i3-li2-i-din-nam",
+      "szu ba-an-ti",
+      "iti sig4-a ku3-babbar i3-la2-e"
+    ],
+    "reverse": [
+      "igi {d}utu-na-s,i-ir",
+      "igi a-hu-wa-qar",
+      "igi i-din-{d}suen",
+      "iti ab-e3 u4 1(u)-kam",
+      "mu e2 {d}iszkur",
+      "ba-du3"
+    ]
+  },
+  "cost_usd": 0.061952,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:37:21.640791+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tdb23909dfc18--2026-12-08T08-37-21.640791+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719041-Tc7pdg1ttU9sS8Xxtcs7",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3679,
+    "completion_tokens": 813
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photographs, so the transliteration below is a best-guess reconstruction, not a verified reading. It assumes an Old Babylonian silver loan with witnesses and a date, which is what the layout suggests; individual signs, names and numerals are uncertain.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) gin2 ku3-babbar\",\n    \"masz2 {d}utu u2-s,a-ab\",\n    \"ki {d}suen-i-qi2-sza-am\",\n    \"{disz}a-pil-i3-li2-szu\",\n    \"dumu i3-li2-i-din-nam\",\n    \"szu ba-an-ti\",\n    \"iti sig4-a ku3-babbar i3-la2-e\"\n  ],\n  \"reverse\": [\n    \"igi {d}utu-na-s,i-ir\",\n    \"igi a-hu-wa-qar\",\n    \"igi i-din-{d}suen\",\n    \"iti ab-e3 u4 1(u)-kam\",\n    \"mu e2 {d}iszkur\",\n    \"ba-du3\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.11084466567263
+}

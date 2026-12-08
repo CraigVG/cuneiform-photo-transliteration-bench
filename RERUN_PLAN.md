@@ -1,3 +1,5 @@
+> Historical v1.1 planning estimate (before the approved focused v1.2 screen). See the current README and execution plan for actual v1.2 coverage.
+
 # Full rerun plan (parser 1.1)
 
 **Not authorized or executed.** All legacy cohorts are provisional. Funding and approval are required; no credit purchases or new full runs have been made.

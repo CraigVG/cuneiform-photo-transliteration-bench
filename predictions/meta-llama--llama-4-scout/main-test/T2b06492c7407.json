@@ -3,35 +3,42 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "e694e57f652b7a992bdfd0b908251f3a391d96ecdbc1dcde72ec5c7ed9a37e57",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "mu en-me-barag-sig en-sunagir [...]",
-      "[...] lugal-bi na-bé-a [...]",
-      "[...] ki áš-šà-ga [...]",
-      "[...] ùg ki áš-šà-ga [...]",
-      "[...] šu-nigin [...]",
-      "[...] [...]"
+      "x x x x x x",
+      "x x x x x [...]",
+      "[...] x x x x x x"
     ],
     "reverse": [
-      "mu en-me-barag-sig en-sunagir [...]",
-      "[...] lugal-bi na-bé-a [...]",
-      "[...] ki áš-šà-ga [...]",
-      "[...] ùg ki áš-šà-ga [...]",
-      "[...] šu-nigin [...]",
-      "[...] [...]"
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x"
     ]
   },
-  "cost_usd": 0.0003096,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:28.204926+00:00",
-  "generation": "gen-1796713108-qXAeJ0VMP9bdltKfjjKW",
+  "cost_usd": 0.0002826,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:22.224797+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T2b06492c7407--2026-12-08T09-18-22.224797+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721502-1jjxDpsceRTGIqKCn3di",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 2598,
-    "completion_tokens": 166
+    "completion_tokens": 76
   },
   "finish_reason": "stop",
-  "raw_output": "```\n{\n  \"obverse\": [\n    \"mu en-me-barag-sig en-sunagir [...]\",\n    \"[...] lugal-bi na-bé-a [...]\",\n    \"[...] ki áš-šà-ga [...]\",\n    \"[...] ùg ki áš-šà-ga [...]\",\n    \"[...] šu-nigin [...]\",\n    \"[...] [...]\"\n  ],\n  \"reverse\": [\n    \"mu en-me-barag-sig en-sunagir [...]\",\n    \"[...] lugal-bi na-bé-a [...]\",\n    \"[...] ki áš-šà-ga [...]\",\n    \"[...] ùg ki áš-šà-ga [...]\",\n    \"[...] šu-nigin [...]\",\n    \"[...] [...]\"\n  ]\n}\n```",
-  "latency_s": 2.158545750193298
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"x x x x x x\",\n    \"x x x x x [...]\",\n    \"[...] x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 1.4941446660086513
 }

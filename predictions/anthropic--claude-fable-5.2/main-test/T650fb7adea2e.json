@@ -1,0 +1,62 @@
+{
+  "id": "T650fb7adea2e",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "fdb6647d01d79636a43392766e21ca9de4a491bde6d4988869fc68372a36dc3b",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "a-na a-wi-lim",
+      "qi2-bi2-ma",
+      "um-ma {d}suen-i-din-nam-ma",
+      "{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka",
+      "asz-szum a-sza3-im sza x x [...]",
+      "sza ta-asz-pu-ra-am",
+      "x x [...] x a-na x x",
+      "x x x [...] x x",
+      "a-na x x x x x",
+      "u2-ul i-na-ad-di-in",
+      "x x x x sza x x",
+      "x x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x",
+      "a-na x x x x x",
+      "x x x i-na x x",
+      "u3 x x x x x",
+      "x x x x x li-il-li-kam",
+      "x x x x x x",
+      "a-na x x [...] x",
+      "x x x [...] x x",
+      "x x x x x x",
+      "sza x x x x x",
+      "la ta-ka-al-la-a",
+      "x x x szu-bi-lam"
+    ]
+  },
+  "cost_usd": 0.055728,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:35:17.420639+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T650fb7adea2e--2026-12-08T08-35-17.420639+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718917-BIjXKuNhsRoMwy1N7Wkk",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3161,
+    "completion_tokens": 761
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"a-na a-wi-lim\",\n    \"qi2-bi2-ma\",\n    \"um-ma {d}suen-i-din-nam-ma\",\n    \"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\",\n    \"asz-szum a-sza3-im sza x x [...]\",\n    \"sza ta-asz-pu-ra-am\",\n    \"x x [...] x a-na x x\",\n    \"x x x [...] x x\",\n    \"a-na x x x x x\",\n    \"u2-ul i-na-ad-di-in\",\n    \"x x x x sza x x\",\n    \"x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x\",\n    \"a-na x x x x x\",\n    \"x x x i-na x x\",\n    \"u3 x x x x x\",\n    \"x x x x x li-il-li-kam\",\n    \"x x x x x x\",\n    \"a-na x x [...] x\",\n    \"x x x [...] x x\",\n    \"x x x x x x\",\n    \"sza x x x x x\",\n    \"la ta-ka-al-la-a\",\n    \"x x x szu-bi-lam\"\n  ]\n}\n```\n\nThis is a low-confidence reading. The tablet looks like an Old Babylonian letter, but the surface is worn and I could not read most signs securely from the photographs. The opening formula, the sender's name and the few Akkadian phrases given are best guesses from the letter format rather than firm readings; the x marks stand for signs I could not make out, and the line count per face is approximate.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.142791041638702
+}

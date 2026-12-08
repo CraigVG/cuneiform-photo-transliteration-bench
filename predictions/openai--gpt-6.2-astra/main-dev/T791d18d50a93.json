@@ -3,11 +3,54 @@
   "system": "openai/gpt-6.2-astra",
   "input_hash": "0fbad48820641f7af577eb2f871c2830289a3b543bb4761d92bdbb8f67475d1a",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.58192",
-  "started_utc": "2026-12-08T06:34:15.097456+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.5439259163103998
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x",
+      "x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x x"
+    ],
+    "reverse": [
+      "x x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "[...] x x x"
+    ]
+  },
+  "cost_usd": 0.091864,
+  "reserved_usd": "21.12288",
+  "started_utc": "2026-12-08T08:28:25.012847+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/openai--gpt-6.2-astra/main-dev/T791d18d50a93--2026-12-08T08-28-25.012847+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718505-XxS31af3t6bgflKV4cRJ",
+  "served_model": "openai/gpt-6.2-astra",
+  "usage": {
+    "prompt_tokens": 3739,
+    "completion_tokens": 1362
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"[...] x x x\",\n    \"x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x\",\n    \"x x x x\",\n    \"x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"[...] x x x\"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 36.41170595912263
 }

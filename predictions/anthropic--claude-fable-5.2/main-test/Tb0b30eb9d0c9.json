@@ -1,0 +1,47 @@
+{
+  "id": "Tb0b30eb9d0c9",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "3b014e0b12c77697f1d3beae5845a117896620983f4485eecab9f57b16796c53",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gin2 ku3-babbar",
+      "ku3 masz-da-re-a",
+      "x x x",
+      "ki a-kal-la-ta",
+      "lu2-kal-la"
+    ],
+    "reverse": [
+      "szu ba-ti",
+      "iti x x",
+      "mu en {d}nanna",
+      "masz-e i3-pa3"
+    ]
+  },
+  "cost_usd": 0.157032,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:55.809139+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tb0b30eb9d0c9--2026-12-08T08-31-55.809139+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718716-EHy2oqE3eMcAQvpjQVHz",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 13009,
+    "completion_tokens": 1324
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gin2 ku3-babbar\",\n    \"ku3 masz-da-re-a\",\n    \"x x x\",\n    \"ki a-kal-la-ta\",\n    \"lu2-kal-la\"\n  ],\n  \"reverse\": [\n    \"szu ba-ti\",\n    \"iti x x\",\n    \"mu en {d}nanna\",\n    \"masz-e i3-pa3\"\n  ]\n}\n```\n\nThis reading is largely tentative: the signs are hard to resolve in these photographs, and most lines are reconstructed from the usual formula of a short Ur III silver receipt rather than read sign by sign. The numeral in the first line, the personal names and the year name are best guesses.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 18.701816000044346
+}

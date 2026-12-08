@@ -3,41 +3,56 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "94212bef5396e2fb495e823689a78b4bd30b557c0909bf04910fe78462cf368e",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1(disz) sila3 kasz#",
-      "1(disz) sila3 ninda",
-      "1(disz) gin2 kasz",
-      "1(disz) gin2 ninda",
       "1(disz) sila3 kasz",
       "1(disz) sila3 ninda",
       "1(disz) gin2 kasz",
       "1(disz) gin2 ninda",
-      "1(disz) sila3 kasz",
-      "1(disz) sila3 ninda",
-      "1(disz) gin2 kasz",
-      "1(disz) gin2 ninda"
+      "szu-nigin2 2(disz) sila3 kasz",
+      "szu-nigin2 2(disz) sila3 ninda",
+      "1(disz) udu niga",
+      "1(disz) masz2 niga",
+      "szu-nigin2 2(disz) udu niga",
+      "iti sze-sag11-ku5",
+      "mu en-mah-gal-an-na en {d}utu ba-hun"
     ],
     "reverse": [
-      "szu-nigin2 3(disz) sila3 kasz",
-      "szu-nigin2 3(disz) sila3 ninda",
-      "szu-nigin2 3(disz) gin2 kasz",
-      "szu-nigin2 3(disz) gin2 ninda",
-      "x x x x",
-      "x x x x"
+      "lu2-{d}szara2",
+      "dumu ur-{d}szara2",
+      "lu2-inim-gi-na",
+      "dumu ur-e2-musz3-de3",
+      "ki lu2-{d}szara2-ta",
+      "ba-zi",
+      "iti ezem-{d}li9-si4",
+      "mu en {d}inanna ba-hun"
     ],
     "unplaced": []
   },
-  "cost_usd": 0.00109003,
+  "cost_usd": 0.00112155,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:42:17.729347+00:00",
-  "generation": "gen-1796712137-B0Q03cFPteJMA5LXshk6",
+  "started_utc": "2026-12-08T08:02:29.178495+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-dev/Tbdf13b00c74b--2026-12-08T08-02-29.178495+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716949-GewMPfOmFoOfNxrGJ3ye",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 243
+    "completion_tokens": 263
   },
   "finish_reason": "stop",
-  "latency_s": 4.191569666843861
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda\",\n    \"1(disz) gin2 kasz\",\n    \"1(disz) gin2 ninda\",\n    \"szu-nigin2 2(disz) sila3 kasz\",\n    \"szu-nigin2 2(disz) sila3 ninda\",\n    \"1(disz) udu niga\",\n    \"1(disz) masz2 niga\",\n    \"szu-nigin2 2(disz) udu niga\",\n    \"iti sze-sag11-ku5\",\n    \"mu en-mah-gal-an-na en {d}utu ba-hun\"\n  ],\n  \"reverse\": [\n    \"lu2-{d}szara2\",\n    \"dumu ur-{d}szara2\",\n    \"lu2-inim-gi-na\",\n    \"dumu ur-e2-musz3-de3\",\n    \"ki lu2-{d}szara2-ta\",\n    \"ba-zi\",\n    \"iti ezem-{d}li9-si4\",\n    \"mu en {d}inanna ba-hun\"\n  ],\n  \"unplaced\": []\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 4.471472041215748
 }

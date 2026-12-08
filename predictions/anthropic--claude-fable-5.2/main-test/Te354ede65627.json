@@ -1,0 +1,47 @@
+{
+  "id": "Te354ede65627",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "f3e57118e324f4588567992540320301292081a84ff652523fe8b463ba1a55f7",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) gin2 ku3-babbar",
+      "ki x [...] x-ta",
+      "{disz}x x x x",
+      "szu ba-an-ti",
+      "iti x x x x"
+    ],
+    "reverse": [
+      "igi x x x x",
+      "igi x x x",
+      "iti x x x",
+      "mu x x x x ba-du3"
+    ]
+  },
+  "cost_usd": 0.07164,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:37:36.511392+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Te354ede65627--2026-12-08T08-37-36.511392+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719056-tSXh50XQ5bZwQy3TGveq",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4345,
+    "completion_tokens": 922
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photograph. The transliteration below is a largely conjectural reconstruction based on the layout and a typical short loan or receipt formula, not a secure sign-by-sign reading. I have included the line on the lower edge as the last obverse line.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) gin2 ku3-babbar\",\n    \"ki x [...] x-ta\",\n    \"{disz}x x x x\",\n    \"szu ba-an-ti\",\n    \"iti x x x x\"\n  ],\n  \"reverse\": [\n    \"igi x x x x\",\n    \"igi x x x\",\n    \"iti x x x\",\n    \"mu x x x x ba-du3\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.743685208261013
+}

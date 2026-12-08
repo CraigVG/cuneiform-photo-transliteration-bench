@@ -1,0 +1,45 @@
+{
+  "id": "T6aa3b4f05d13",
+  "system": "openai/gpt-6.2-sol",
+  "input_hash": "a0e9320663cc6d40b8a39bfaaf8ad1c4b321aa0b09afd50e3693e61bcc44ae17",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x x",
+      "x x x x",
+      "x x x x",
+      "ki x x-ta",
+      "szu ba-ti"
+    ],
+    "reverse": [
+      "iti x x [...]",
+      "mu x x [...]"
+    ]
+  },
+  "cost_usd": 0.040541,
+  "reserved_usd": "1.251200",
+  "started_utc": "2026-12-08T08:43:19.961416+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/openai--gpt-6.2-sol/main-test/T6aa3b4f05d13--2026-12-08T08-43-19.961416+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 2.0,
+    "completion": 10.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719400-4qp94pgzE5wIcOGgzFKf",
+  "served_model": "openai/gpt-6.2-sol",
+  "usage": {
+    "prompt_tokens": 10345,
+    "completion_tokens": 1468
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"x x x x\",\n    \"x x x x\",\n    \"x x x x\",\n    \"ki x x-ta\",\n    \"szu ba-ti\"\n  ],\n  \"reverse\": [\n    \"iti x x [...]\",\n    \"mu x x [...]\"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 61.07071787491441
+}

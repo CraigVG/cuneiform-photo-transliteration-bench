@@ -3,11 +3,56 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "8328ea267a59c9710068b29544bdba754695c1514a7afff6c872ada7c2df4524",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:34:35.515659+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.5301972078159451
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] 1(u) gin2 ku3-babbar",
+      "[...] x x x",
+      "[...] x x x",
+      "[...] x x x",
+      "ki x x x [...]",
+      "{disz}x x x x",
+      "x x x x x",
+      "szu ba-an-ti",
+      "x x x x x",
+      "x x x x x",
+      "ku3-babbar x x x"
+    ],
+    "reverse": [
+      "i3-la2-e",
+      "igi x x x x",
+      "igi x x x x",
+      "dumu x x x",
+      "igi x x x x",
+      "igi x x x",
+      "iti x x x",
+      "mu x x [...]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.07964,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T07:51:19.659262+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/T80e1dc2d952b--2026-12-08T07-51-19.659262+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716279-dXIhqvz3fOauU85ftNLP",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 5680,
+    "completion_tokens": 855
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"[...] 1(u) gin2 ku3-babbar\",\n    \"[...] x x x\",\n    \"[...] x x x\",\n    \"[...] x x x\",\n    \"ki x x x [...]\",\n    \"{disz}x x x x\",\n    \"x x x x x\",\n    \"szu ba-an-ti\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"ku3-babbar x x x\"\n  ],\n  \"reverse\": [\n    \"i3-la2-e\",\n    \"igi x x x x\",\n    \"igi x x x x\",\n    \"dumu x x x\",\n    \"igi x x x x\",\n    \"igi x x x\",\n    \"iti x x x\",\n    \"mu x x [...]\",\n    \"[...]\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the surface is too abraded in the photographs for me to read most signs with confidence. The line counts and the general layout (an Old Babylonian loan-type contract with witnesses and a date on the reverse) are my best estimate. The few signs given in full — the silver amount in the first line, `ki`, `szu ba-an-ti`, `i3-la2-e`, `igi`, `dumu`, `iti`, `mu` — are supplied partly from that expected formula rather than read clearly from the clay. The lower reverse is broken away.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 11.280799166765064
 }

@@ -1,0 +1,13 @@
+{
+  "id": "Ta7f6b9398edf",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "734fa64ab9b77baaca8ccb001147f0b39c532de609d541e9ca00a201a670a92d",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T07:54:59.636509+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796716499-hFWDUkjc1YufYRUEDAUp\",\"object\":\"chat.completion\",\"created\":1796716499,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) 1/2(disz) sila3 sze gur lugal\\\",\\n    \\\"sza3-bi-ta\\\",\\n    \\\"1(disz) sila3 sze gur\\\",\\n    \\\"nig2-gal2-la\\\",\\n    \\\"1(disz) sila3 sze gur\\\",\\n    \\\"nig2-kasz4\\\",\\n    \\\"szunigin 2(disz) 1/2(disz) sila3 sze gur lugal\\\",\\n    \\\"zi-ga-am3\\\",\\n    \\\"la2-ia3 1(disz) sila3 sze gur lugal\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"mu en {d}inanna masz-e in-pad3\\\",\\n    \\\"iti sze-sag11-ku5\\\",\\n    \\\"lu2-{d}iszkur szu ba-ti\\\"\\n  ],\\n  \\\"unplaced\\\": []\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7097,\"completion_tokens\":184,\"total_tokens\":7281,\"cost\":0.00265643,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00265643,\"upstream_inference_prompt_cost\":0.00247243,\"upstream_inference_completions_cost\":0.000184},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796716499-hFWDUkjc1YufYRUEDAUp",
+  "parse_status": "parsed",
+  "note": null
+}

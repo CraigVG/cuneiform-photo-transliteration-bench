@@ -3,33 +3,56 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "d88f844867b35942750ea76456a5f6b75dd4fd7a414934ed69bba8e87b25cf99",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "uzu nuku [...]",
-      "[...] urudu [...]",
-      "[...] 1(u) [...]",
-      "[...] x [...]",
-      "[...] [...]"
+      "en.me.barr.sag.mesz g~esz-erin.na.[...]",
+      "ki.a g~esz-erin.na [...]",
+      "[...] g~esz-erin.na [...]",
+      "[...] g~esz-erin.na [...]",
+      "[...] g~esz-erin.na [...]",
+      "[...] g~esz-erin.na [...]",
+      "[...] g~esz-erin.na [...]",
+      "[...] g~esz-erin.na [...]",
+      "[...] g~esz-erin.na [...]",
+      "[...] g~esz-erin.na [...]"
     ],
     "reverse": [
-      "[...] x [...]",
+      "[...] [...]",
+      "[...] [...]",
+      "[...] [...]",
+      "[...] [...]",
+      "[...] [...]",
+      "[...] [...]",
       "[...] [...]",
       "[...] [...]",
       "[...] [...]",
       "[...] [...]"
     ]
   },
-  "cost_usd": 0.0005042,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:24.744100+00:00",
-  "generation": "gen-1796713104-Snaqpl9iH378AOPSDoyd",
+  "cost_usd": 0.0005396,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:19.566405+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T25edb9b13409--2026-12-08T09-18-19.566405+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721499-Y3o2wnk0bH0ISceESUVG",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 4775,
-    "completion_tokens": 89
+    "completion_tokens": 207
   },
   "finish_reason": "stop",
-  "raw_output": "```\n{\n  \"obverse\": [\n    \"uzu nuku [...]\",\n    \"[...] urudu [...]\",\n    \"[...] 1(u) [...]\",\n    \"[...] x [...]\",\n    \"[...] [...]\"\n  ],\n  \"reverse\": [\n    \"[...] x [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\"\n  ]\n}\n```",
-  "latency_s": 1.632751792203635
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"en.me.barr.sag.meš ĝeš-erin.na.[...]\",\n    \"ki.a ĝeš-erin.na [...]\",\n    \"[...] ĝeš-erin.na [...]\",\n    \"[...] ĝeš-erin.na [...]\",\n    \"[...] ĝeš-erin.na [...]\",\n    \"[...] ĝeš-erin.na [...]\",\n    \"[...] ĝeš-erin.na [...]\",\n    \"[...] ĝeš-erin.na [...]\",\n    \"[...] ĝeš-erin.na [...]\",\n    \"[...] ĝeš-erin.na [...]\"\n  ],\n  \"reverse\": [\n    \"[...] [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.56600174959749
 }

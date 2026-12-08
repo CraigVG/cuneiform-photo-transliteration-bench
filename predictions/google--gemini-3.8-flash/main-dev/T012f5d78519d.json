@@ -3,17 +3,31 @@
   "system": "google/gemini-3.8-flash",
   "input_hash": "c69d9cc0939734c35af6d2495081b1b4e2b97540bb21448bf0cefbaad7d5ad87",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "invalid",
+  "status": "unparseable",
   "lines": {},
   "cost_usd": 0.00856725,
-  "reserved_usd": "0.881972025",
-  "started_utc": "2026-12-08T06:26:51.304388+00:00",
-  "generation": "gen-1796711211-R1cqaJha7zkdOsxFskmD",
+  "reserved_usd": "1.405748025",
+  "started_utc": "2026-12-08T07:31:34.106095+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/google--gemini-3.8-flash/main-dev/T012f5d78519d--2026-12-08T07-31-34.106095+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.825,
+    "completion": 4.125,
+    "request": 0.0,
+    "image": 8.25e-07
+  },
+  "generation": "gen-1796715094-JApd4L4gCOkGt3pMk7pw",
   "served_model": "google/gemini-3.8-flash",
   "usage": {
     "prompt_tokens": 1203,
     "completion_tokens": 2044
   },
-  "note": "Refusal, malformed, or missing JSON face arrays",
-  "latency_s": 17.29981470806524
+  "finish_reason": "length",
+  "raw_output": " (4(u))? No, 1(asz) [...]\nWait, look at line 4:\nszu ba-ti?\nWait, is \"szu ba-ti\" on Obverse?\nLook at Obverse line 6:\niti {d}dumu-zi ?\nWait!\nLine 6 of Obverse:\niti ... ???\nWait,",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": null,
+  "unicode_signs": false,
+  "parse_status": "unparseable",
+  "latency_s": 13.210896708071232
 }

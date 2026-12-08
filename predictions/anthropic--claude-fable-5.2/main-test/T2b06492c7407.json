@@ -1,0 +1,50 @@
+{
+  "id": "T2b06492c7407",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "e694e57f652b7a992bdfd0b908251f3a391d96ecdbc1dcde72ec5c7ed9a37e57",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) gurusz ugula ab-ba-mu",
+      "1(u) ugula lugal-x",
+      "1(u) ugula x x",
+      "1(u) 2(disz) ugula ur-{d}nansze",
+      "5(disz) ugula ur-{d}x",
+      "x x nu-banda3 x",
+      "ugula x x x"
+    ],
+    "reverse": [
+      "giri3 ur-{d}nansze",
+      "kiszib3 lu2-x x",
+      "u4 x x x x",
+      "iti x x",
+      "mu x x x x x x"
+    ]
+  },
+  "cost_usd": 0.07668,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:34:01.649424+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T2b06492c7407--2026-12-08T08-34-01.649424+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718841-ug2R3GB9EN86B068uuWk",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4345,
+    "completion_tokens": 1048
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) gurusz ugula ab-ba-mu\",\n    \"1(u) ugula lugal-x\",\n    \"1(u) ugula x x\",\n    \"1(u) 2(disz) ugula ur-{d}nansze\",\n    \"5(disz) ugula ur-{d}x\",\n    \"x x nu-banda3 x\",\n    \"ugula x x x\"\n  ],\n  \"reverse\": [\n    \"giri3 ur-{d}nansze\",\n    \"kiszib3 lu2-x x\",\n    \"u4 x x x x\",\n    \"iti x x\",\n    \"mu x x x x x x\"\n  ]\n}\n```\n\nThis reading is largely tentative: at this resolution I could make out the line layout and a few signs, but most of the content is a best guess. The numerals at the left of the obverse lines, the repeated \"ugula\" and the name \"ur-{d}nansze\" are the more likely elements. The other personal names, the reverse lines and the month and year formulae are marked with x where I could not read them.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 16.13530558394268
+}

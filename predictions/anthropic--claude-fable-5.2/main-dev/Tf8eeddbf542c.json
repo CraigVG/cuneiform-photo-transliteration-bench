@@ -3,11 +3,43 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "5c6c6ddadedd9a985f30d15b5b49649b788a1375864bd026b5f0c5b8734d31f0",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:36:29.743867+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.20975250005722046
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) kusz gu4",
+      "ki lugal-x-ta",
+      "x x x",
+      "szu ba-ti"
+    ],
+    "reverse": [
+      "iti x x",
+      "x x x",
+      "mu {d}szu-{d}suen lugal"
+    ]
+  },
+  "cost_usd": 0.07568,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T08:14:58.076487+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/Tf8eeddbf542c--2026-12-08T08-14-58.076487+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796717698-jWgZDwvkGo0xzjJ2T2KL",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3975,
+    "completion_tokens": 1097
+  },
+  "finish_reason": "stop",
+  "raw_output": "This reading is largely a best guess: the photograph is too small and worn for me to read most signs with confidence, so I have filled in a typical Ur III administrative receipt pattern that fits the visible line layout. Only the general structure (a short receipt with a month and a year formula after a blank space on the reverse) should be relied on. The signs along the bottom edge are omitted, as instructed.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) kusz gu4\",\n    \"ki lugal-x-ta\",\n    \"x x x\",\n    \"szu ba-ti\"\n  ],\n  \"reverse\": [\n    \"iti x x\",\n    \"x x x\",\n    \"mu {d}szu-{d}suen lugal\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 16.380968207959086
 }

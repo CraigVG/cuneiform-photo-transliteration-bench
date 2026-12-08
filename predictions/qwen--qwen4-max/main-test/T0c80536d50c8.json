@@ -1,0 +1,54 @@
+{
+  "id": "T0c80536d50c8",
+  "system": "qwen/qwen4-max",
+  "input_hash": "31e25d819edb67257f31f2e49fce8870c4b08c4776d7086725905dcdd2b9df07",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x x x",
+      "x x x x x x x x x"
+    ]
+  },
+  "cost_usd": 0.007058025,
+  "reserved_usd": "1.79000520000",
+  "started_utc": "2026-12-08T09:22:00.963591+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/qwen--qwen4-max/main-test/T0c80536d50c8--2026-12-08T09-22-00.963591+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.425,
+    "completion": 4.275,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721721-DwmxFcW3qL4wA50nwpw4",
+  "served_model": "qwen/qwen4-max",
+  "usage": {
+    "prompt_tokens": 2898,
+    "completion_tokens": 685
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x x x\",\n    \"x x x x x x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 9.39405274996534
+}

@@ -3,28 +3,44 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "ef45d0378ec62b146d45b262fe75b3e700eb7976a29018fb7566f0b018dd07af",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1. [...]",
-      "2. [...]",
-      "3. [...]",
-      "4. [...]",
-      "5. [...]"
+      "PISIRIxKAR x [...]",
+      "[...] 1(ikkar) [...]",
+      "[...] x 1(ikkar) [...]",
+      "[...] x [...]",
+      "[...]"
     ],
     "reverse": [
+      "PN [...]",
+      "[...] x [...]",
       "[...]"
     ]
   },
-  "cost_usd": 0.0004937,
+  "cost_usd": 0.0005024,
   "reserved_usd": "0.1316864",
-  "started_utc": "2026-12-08T06:43:12.359081+00:00",
-  "generation": "gen-1796712192-2H8ksvlk1vfREfAl4qJT",
+  "started_utc": "2026-12-08T08:08:06.850340+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-dev/Tebf8017750c1--2026-12-08T08-08-06.850340+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796717286-ruzK2Wd7EwoCIkwcdwE2",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 4775,
-    "completion_tokens": 54
+    "completion_tokens": 83
   },
   "finish_reason": "stop",
-  "latency_s": 2.242745166644454
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"PISIRIxKAR x [...]\",\n    \"[...] 1(ikkar) [...]\",\n    \"[...] x 1(ikkar) [...]\",\n    \"[...] x [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"PN [...]\",\n    \"[...] x [...]\",\n    \"[...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.3928184169344604
 }

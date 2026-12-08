@@ -1,0 +1,44 @@
+{
+  "id": "T7cf614a5ac89",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "0f4ac7b27e2d154336f83079623e204f3734573666dbffdb87ee579387a59f05",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "kab2-ku5 i7-da gub-ba",
+      "ugula lugal-ku3-zu",
+      "kiszib3 lu2-kal-la"
+    ],
+    "reverse": [
+      "iti x",
+      "mu x [...]"
+    ]
+  },
+  "cost_usd": 0.05908,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:35:43.361773+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T7cf614a5ac89--2026-12-08T08-35-43.361773+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718943-Mf2c68Hnsj6xNTJw5Z4G",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3975,
+    "completion_tokens": 682
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photographs: the transliteration below is largely a guess based on the usual layout of a small sealed Ur III labour receipt, not a sign-by-sign reading. Treat the numerals, the names and the month and year lines as unverified.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"kab2-ku5 i7-da gub-ba\",\n    \"ugula lugal-ku3-zu\",\n    \"kiszib3 lu2-kal-la\"\n  ],\n  \"reverse\": [\n    \"iti x\",\n    \"mu x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 9.40242383396253
+}

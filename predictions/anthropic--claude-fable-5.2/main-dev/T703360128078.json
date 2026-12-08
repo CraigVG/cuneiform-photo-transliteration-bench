@@ -3,11 +3,42 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "819da5c00e2fb4b8108c8530bba1296051d1c797329d9fcabd8148a59e8c601e",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:34:06.755451+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.42965266667306423
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) sila4 niga",
+      "u4 2(u) 5(disz)-kam",
+      "ki ab-ba-sa6-ga-ta",
+      "in-ta-e3-a i3-dab5"
+    ],
+    "reverse": [
+      "iti ezem-an-na",
+      "mu en {d}nanna ba-hun"
+    ]
+  },
+  "cost_usd": 0.07988,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T07:44:53.630652+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/T703360128078--2026-12-08T07-44-53.630652+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715893-AddKlcTU7ud6IOz1bL7t",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4715,
+    "completion_tokens": 1054
+  },
+  "finish_reason": "stop",
+  "raw_output": "This reading is a best-effort guess, not a secure transliteration: the signs are too small and worn in the photograph to read with confidence. I have assumed the tablet is an Ur III animal-delivery receipt of the Drehem type and filled in the formula that best fits the visible wedge patterns. The line count (four on the obverse, two on the reverse) is what I can see; the specific signs, numerals and names are uncertain.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) sila4 niga\",\n    \"u4 2(u) 5(disz)-kam\",\n    \"ki ab-ba-sa6-ga-ta\",\n    \"in-ta-e3-a i3-dab5\"\n  ],\n  \"reverse\": [\n    \"iti ezem-an-na\",\n    \"mu en {d}nanna ba-hun\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 15.750497041270137
 }

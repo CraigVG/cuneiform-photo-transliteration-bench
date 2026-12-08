@@ -1,0 +1,13 @@
+{
+  "id": "T27c304e09b54",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "d05ed663ca647e33ce05680d469f7a1038367b289a93e2ab665c77e72a155875",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:18:21.786664+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721501-OG6o3tRsDOQNEnZE4AvH\",\"object\":\"chat.completion\",\"created\":1796721501,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"obverse\\\": [\\n    \\\"PISAG ŠÀ ŠU [...]\\\",\\n    \\\"NÍG.SID [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(ikkar) [...]\\\",\\n    \\\"UŠ [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\"\\n  ]\\n}\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4775,\"completion_tokens\":165,\"total_tokens\":4940,\"cost\":0.000527,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.000527,\"upstream_inference_prompt_cost\":0.0004775,\"upstream_inference_completions_cost\":0.0000495},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721501-OG6o3tRsDOQNEnZE4AvH",
+  "parse_status": "parsed",
+  "note": null
+}

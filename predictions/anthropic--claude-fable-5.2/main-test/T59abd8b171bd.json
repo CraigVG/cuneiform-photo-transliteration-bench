@@ -1,0 +1,48 @@
+{
+  "id": "T59abd8b171bd",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "7b72437cd8fa3e361013a4d974a8ec93c2b0d4b8a9bf7551b666cff7ef220542",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 2(disz)-sze3",
+      "ma2 gid2-da",
+      "ka i7-da-ta",
+      "e2-amar-ra-sze3",
+      "ma2 gid2-da u3 ma2 ba-al-la"
+    ],
+    "reverse": [
+      "x x x",
+      "ugula lugal-ku3-zu",
+      "kiszib3 lu2-kal-la",
+      "iti sze-kar-ra-gal2-la",
+      "mu si-mu-ru-um{ki} ba-hul"
+    ]
+  },
+  "cost_usd": 0.070784,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:34:59.189430+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T59abd8b171bd--2026-12-08T08-34-59.189430+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718899-Dotnpf3eR6sMIxMvA6Eu",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4493,
+    "completion_tokens": 871
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 2(disz)-sze3\",\n    \"ma2 gid2-da\",\n    \"ka i7-da-ta\",\n    \"e2-amar-ra-sze3\",\n    \"ma2 gid2-da u3 ma2 ba-al-la\"\n  ],\n  \"reverse\": [\n    \"x x x\",\n    \"ugula lugal-ku3-zu\",\n    \"kiszib3 lu2-kal-la\",\n    \"iti sze-kar-ra-gal2-la\",\n    \"mu si-mu-ru-um{ki} ba-hul\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the signs are small and worn in the photograph, and I could not read most of them with confidence. I reconstructed the text from the general shape of an Ur III worker-assignment receipt (workers and days, boat-towing task, overseer, sealing party, month, year). The personal names, month name, year name and the numeral counts in particular are best guesses rather than secure readings.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 11.95186174986884
+}

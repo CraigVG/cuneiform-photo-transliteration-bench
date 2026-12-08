@@ -3,11 +3,42 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "a0e690c1f26c39ee19800579b5dfddc053119c4ad49c16cfdabe1de417f0161d",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:35:11.535095+00:00",
-  "note": "HTTP 402",
-  "latency_s": 1.043150625191629
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "2(disz) gurusz u4 1(disz)-sze3",
+      "u2 gurdub-ba ga6-ga2",
+      "e2-masz-ta gu2-edin-na-sze3",
+      "ugula lugal-ku3-zu"
+    ],
+    "reverse": [
+      "kiszib3 lu2-kal-la",
+      "mu en eridu{ki} ba-hun"
+    ]
+  },
+  "cost_usd": 0.141408,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T07:59:13.948238+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/Taee7d1571e9c--2026-12-08T07-59-13.948238+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716754-XXPVnW9RvmNJQXNJiSGs",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11381,
+    "completion_tokens": 1259
+  },
+  "finish_reason": "stop",
+  "raw_output": "This reading is largely a guess: the surface is too worn for me to read most signs with confidence, and it rests on the layout looking like a short sealed Ur III work receipt. The seal impression on the reverse is omitted as instructed.\n\n```json\n{\n  \"obverse\": [\n    \"2(disz) gurusz u4 1(disz)-sze3\",\n    \"u2 gurdub-ba ga6-ga2\",\n    \"e2-masz-ta gu2-edin-na-sze3\",\n    \"ugula lugal-ku3-zu\"\n  ],\n  \"reverse\": [\n    \"kiszib3 lu2-kal-la\",\n    \"mu en eridu{ki} ba-hun\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 19.56402075011283
 }

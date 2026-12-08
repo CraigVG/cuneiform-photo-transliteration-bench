@@ -1,0 +1,61 @@
+{
+  "id": "T1d1717a75fef",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "762f38e63dfbaac7306b79a5e6a94c2894884b7b679881510547b082f8f4ac3f",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "a-na a-wi-lim qi2-bi2-ma",
+      "um-ma x x x-ma",
+      "{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka",
+      "asz-szum x x x x",
+      "sza ta-asz-pu-ra-am",
+      "x x x x x x",
+      "a-na x x x x",
+      "x x x x x x",
+      "u2-ul x x x [...]",
+      "x x x x [...]",
+      "x x x [...]",
+      "x x [...]"
+    ],
+    "reverse": [
+      "x x x [...]",
+      "x x x x [...]",
+      "x x x x x [...]",
+      "a-na x x x x [...]",
+      "x x x x x x",
+      "x x x x x x",
+      "u3 x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "la x x x x",
+      "x x x x x"
+    ]
+  },
+  "cost_usd": 0.076016,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:22.346065+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T1d1717a75fef--2026-12-08T08-32-22.346065+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718742-YhHpJbBp4ICicYrDAPTT",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 5532,
+    "completion_tokens": 794
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"a-na a-wi-lim qi2-bi2-ma\",\n    \"um-ma x x x-ma\",\n    \"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\",\n    \"asz-szum x x x x\",\n    \"sza ta-asz-pu-ra-am\",\n    \"x x x x x x\",\n    \"a-na x x x x\",\n    \"x x x x x x\",\n    \"u2-ul x x x [...]\",\n    \"x x x x [...]\",\n    \"x x x [...]\",\n    \"x x [...]\"\n  ],\n  \"reverse\": [\n    \"x x x [...]\",\n    \"x x x x [...]\",\n    \"x x x x x [...]\",\n    \"a-na x x x x [...]\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"u3 x x x x\",\n    \"x x x x x x\",\n    \"x x x x x\",\n    \"la x x x x\",\n    \"x x x x x\"\n  ]\n}\n```\n\nThis is a low-confidence reading. The tablet looks like an Old Babylonian letter, so the opening lines follow the standard address and greeting formula for that genre rather than a secure sign-by-sign reading. Most of the body I could not read from the photographs and have marked with x; the line counts (about 12 obverse, 11 reverse) are approximate.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 10.012803583871573
+}

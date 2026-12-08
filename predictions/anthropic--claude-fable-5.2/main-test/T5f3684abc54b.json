@@ -1,0 +1,46 @@
+{
+  "id": "T5f3684abc54b",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "ecbd451dac3f3e8f9870c97022b9cf46d08c63bb4856ec470571e88b6b8df99d",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) gin2 ku3-babbar",
+      "masz2 x x x",
+      "ki x x x-ta",
+      "x x x x",
+      "szu ba-an-ti",
+      "iti x x x",
+      "x x x x"
+    ],
+    "reverse": [
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.076544,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:38.661670+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T5f3684abc54b--2026-12-08T08-32-38.661670+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718758-E5CyH1ItlviSxZsXgdHS",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 6568,
+    "completion_tokens": 600
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) gin2 ku3-babbar\",\n    \"masz2 x x x\",\n    \"ki x x x-ta\",\n    \"x x x x\",\n    \"szu ba-an-ti\",\n    \"iti x x x\",\n    \"x x x x\"\n  ],\n  \"reverse\": [\n    \"[...]\"\n  ]\n}\n```\n\nThis reading is largely a guess: I could not make out most signs with confidence from the photographs. The obverse appears to have about seven ruled lines, and the sign readings given (silver amount, \"masz2\", \"ki ...-ta\", \"szu ba-an-ti\", \"iti\") are what a loan or receipt of this shape would typically carry, not signs I could verify. The reverse surface is effaced and I could read nothing on it.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 8.744792541023344
+}

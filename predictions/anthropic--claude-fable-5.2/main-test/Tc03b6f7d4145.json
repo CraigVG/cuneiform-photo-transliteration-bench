@@ -1,0 +1,54 @@
+{
+  "id": "Tc03b6f7d4145",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "cb987f617159520f0127950ff0623f08e90de73896d655c69d44ec4ed218d223",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] gur sze-bar sza2 {disz}{d}ag-x-x a-szu2 sza2",
+      "{disz}x-x-x ina muh-hi {disz}x-x-x",
+      "a-szu2 sza2 {disz}x-x-x a {disz}x-x",
+      "ina {iti}gu4 sze-bar ina muh-hi",
+      "1(disz)-et rit-tu4 ina e2 x x",
+      "i-nam-din {lu2}mu-kin-nu {disz}x-x-x",
+      "a-szu2 sza2 {disz}x-x-x a {disz}x-x",
+      "{disz}x-x-x a-szu2 sza2 [...]"
+    ],
+    "reverse": [
+      "{disz}x-x-x a-szu2 sza2 {disz}x-x-x",
+      "a {disz}x-x {disz}x-x-x a-szu2 sza2",
+      "{disz}x-x-x a {disz}x-x-x",
+      "u {lu2}umbisag {disz}x-x-x a-szu2 sza2",
+      "{disz}x-x-x a {disz}x-x-x",
+      "unug{ki} {iti}x u4 x-kam2",
+      "mu x-kam2 {d}ag-i",
+      "lugal tin-tir{ki}"
+    ]
+  },
+  "cost_usd": 0.063552,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:36:58.113531+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tc03b6f7d4145--2026-12-08T08-36-58.113531+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719018-n7zkGNdnpUuNUQSah1VZ",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3309,
+    "completion_tokens": 927
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet securely from the photographs at this resolution. The transliteration below is a tentative reconstruction based on the usual form of a Neo-Babylonian promissory note, not a sign-by-sign reading, and should not be relied on. Personal names, numerals and the date are marked as unread or lost.\n\n```json\n{\n  \"obverse\": [\n    \"[...] gur sze-bar sza2 {disz}{d}ag-x-x a-szu2 sza2\",\n    \"{disz}x-x-x ina muh-hi {disz}x-x-x\",\n    \"a-szu2 sza2 {disz}x-x-x a {disz}x-x\",\n    \"ina {iti}gu4 sze-bar ina muh-hi\",\n    \"1(disz)-et rit-tu4 ina e2 x x\",\n    \"i-nam-din {lu2}mu-kin-nu {disz}x-x-x\",\n    \"a-szu2 sza2 {disz}x-x-x a {disz}x-x\",\n    \"{disz}x-x-x a-szu2 sza2 [...]\"\n  ],\n  \"reverse\": [\n    \"{disz}x-x-x a-szu2 sza2 {disz}x-x-x\",\n    \"a {disz}x-x {disz}x-x-x a-szu2 sza2\",\n    \"{disz}x-x-x a {disz}x-x-x\",\n    \"u {lu2}umbisag {disz}x-x-x a-szu2 sza2\",\n    \"{disz}x-x-x a {disz}x-x-x\",\n    \"unug{ki} {iti}x u4 x-kam2\",\n    \"mu x-kam2 {d}ag-i\",\n    \"lugal tin-tir{ki}\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.643199000041932
+}

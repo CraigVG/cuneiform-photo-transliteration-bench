@@ -3,44 +3,46 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "98813297b491d8b33fd394f4d91d2a9f2c7e6c1c15283766e262aeebe2621abd",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "urux [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[EN.KI].NIR [...]",
-      "u3 [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]"
+      "dingir 3(bur) 2(u) 2(barig) 3(ban2) 2(u) 5(she) 1(u) 1(barig) 1(ban2) 1(she) ninda2 1(barig) 2(ban2) 1(u) 5(she) 1(u) 1(barig) 1(ban2) 1(she)",
+      "1(gesz) 2(u) 3(bur) 2(barig) 1(ban2) 2(u) 2(barig) 2(ban2) 1(u) 1(barig) 1(ban2) 2(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2)",
+      "3(bur) 1(barig) 1(ban2) 1(u) 2(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 2(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2)",
+      "1(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 2(u) 2(barig) 2(ban2) 2(u) 2(barig) 2(ban2)",
+      "2(u) 1(barig) 1(ban2) 2(u) 1(barig) 1(ban2) 2(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2)"
     ],
     "reverse": [
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]"
+      "x x x x x x x x x x x x x x x",
+      "x x x x x x x x x x x x x x x",
+      "x x x x x x x x x x x x x x x",
+      "x x x x x x x x x x x x x x x",
+      "x x x x x x x x x x x x x x x"
     ]
   },
-  "cost_usd": 0.0005279,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:59:19.458783+00:00",
-  "generation": "gen-1796713159-nndDGkaIpKQR6ZCbgXYy",
+  "cost_usd": 0.0006476,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:20:17.070580+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/Tb25daa8af934--2026-12-08T09-20-17.070580+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721617-fs1WC1uR6ULRnlyL81sC",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 4775,
-    "completion_tokens": 168
+    "completion_tokens": 567
   },
   "finish_reason": "stop",
-  "raw_output": "```\n{\n  \"obverse\": [\n    \"urux [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[EN.KI].NIR [...]\",\n    \"u3 [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ],\n  \"reverse\": [\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ]\n}\n```",
-  "latency_s": 3.258175666909665
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"dingir 3(bur) 2(u) 2(barig) 3(ban2) 2(u) 5(she) 1(u) 1(barig) 1(ban2) 1(she) ninda2 1(barig) 2(ban2) 1(u) 5(she) 1(u) 1(barig) 1(ban2) 1(she)\",\n    \"1(gesz) 2(u) 3(bur) 2(barig) 1(ban2) 2(u) 2(barig) 2(ban2) 1(u) 1(barig) 1(ban2) 2(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2)\",\n    \"3(bur) 1(barig) 1(ban2) 1(u) 2(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 2(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2)\",\n    \"1(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 2(u) 2(barig) 2(ban2) 2(u) 2(barig) 2(ban2)\",\n    \"2(u) 1(barig) 1(ban2) 2(u) 1(barig) 1(ban2) 2(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2) 1(u) 1(barig) 1(ban2)\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 7.421198667027056
 }

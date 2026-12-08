@@ -3,28 +3,48 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "30e0cc9670b74120ac16aaf6e150afbd01b13d1e11746232521737c14107a869",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "e2 [...]",
-      "[...] 3(0) [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]"
+      "dingir-en",
+      "lu dingir-en",
+      "ensi kar-sze",
+      "ensi uri_5-sze",
+      "3(u) sila_3 iku",
+      "asz 1(u) gur",
+      "sze [...]",
+      "[...]"
     ],
-    "reverse": []
+    "reverse": [
+      "iti sze-uruth",
+      "mu en-si-ik",
+      "ur-bi2-lu2",
+      "ba-usz2-sa"
+    ]
   },
-  "cost_usd": 0.0007292,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:10.459118+00:00",
-  "generation": "gen-1796713090-ajAh3kUvsakyGJEI4YmM",
+  "cost_usd": 0.0007439,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:17:52.309263+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T044f6ffa15d2--2026-12-08T09-17-52.309263+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721472-7KFfrHMlEM6nbg3VfLvI",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 65
+    "completion_tokens": 114
   },
   "finish_reason": "stop",
-  "raw_output": "```json\n{\n  \"obverse\": [\n    \"e2 [...]\",\n    \"[...] 3(0) [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ],\n  \"reverse\": []\n}\n```",
-  "latency_s": 1.4995955000631511
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"dingir-en\",\n    \"lu dingir-en\",\n    \"ensi kar-še\",\n    \"ensi uri_5-še\",\n    \"3(u) sila_3 iku\",\n    \"aš 1(u) gur\",\n    \"še [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"iti še-uruth\",\n    \"mu en-si-ik\",\n    \"ur-bi2-lu2\",\n    \"ba-usz2-sa\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 1.8345743329264224
 }

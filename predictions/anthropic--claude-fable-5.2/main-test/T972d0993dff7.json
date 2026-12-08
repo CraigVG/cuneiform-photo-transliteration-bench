@@ -1,0 +1,50 @@
+{
+  "id": "T972d0993dff7",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "e2ff5eee425b3691a29cc6b72366c08a2d86cb755fef715b8c7db3cfa961baf0",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "3(u) gurusz u4 1(disz)-sze3",
+      "ka i7-da a-sza3 la2-mah-ka gub-ba",
+      "kab2-ku5 x x",
+      "a-sza3 x x gub-ba",
+      "ugula lugal-ku3-zu",
+      "kiszib3 lu2-{d}szara2"
+    ],
+    "reverse": [
+      "x x x",
+      "x x x x",
+      "x x x x",
+      "iti x x",
+      "mu x x x",
+      "x x x ba-hul"
+    ]
+  },
+  "cost_usd": 0.132152,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:45.645196+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T972d0993dff7--2026-12-08T08-31-45.645196+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718705-8yUA0x5F8tXpRrzXClB6",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11159,
+    "completion_tokens": 1072
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"3(u) gurusz u4 1(disz)-sze3\",\n    \"ka i7-da a-sza3 la2-mah-ka gub-ba\",\n    \"kab2-ku5 x x\",\n    \"a-sza3 x x gub-ba\",\n    \"ugula lugal-ku3-zu\",\n    \"kiszib3 lu2-{d}szara2\"\n  ],\n  \"reverse\": [\n    \"x x x\",\n    \"x x x x\",\n    \"x x x x\",\n    \"iti x x\",\n    \"mu x x x\",\n    \"x x x ba-hul\"\n  ]\n}\n```\n\nThis reading is tentative: the signs are hard to make out in the photographs. The obverse follows the pattern of an Ur III labour record (workers for a number of days, a work location, an overseer and a sealing party), but the names and place terms are best guesses. The reverse is largely unread apart from a likely month and year formula at the end.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 15.96709058387205
+}

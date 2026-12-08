@@ -1,0 +1,50 @@
+{
+  "id": "Tfa71aafdc5bd",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "56e806b323693a7bc3f0bf2e6b5aa3dd170617000826a4e9c1a0464fe2100b08",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "6(disz) gur sze-bar ina sze-bar",
+      "sza2 {disz}{d}ag-x x x",
+      "a-na {disz}x x x",
+      "x x x sum-in",
+      "4(disz) gur x x x",
+      "x x x x"
+    ],
+    "reverse": [
+      "x x x x",
+      "x x x x",
+      "x x x x",
+      "iti x u4 x-kam",
+      "mu x-kam {d}ag-i",
+      "lugal tin-tir{ki}"
+    ]
+  },
+  "cost_usd": 0.06788,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:38:14.668275+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tfa71aafdc5bd--2026-12-08T08-38-14.668275+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719094-mNXpcnVajZ0OeIVGGqkk",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3975,
+    "completion_tokens": 902
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"6(disz) gur sze-bar ina sze-bar\",\n    \"sza2 {disz}{d}ag-x x x\",\n    \"a-na {disz}x x x\",\n    \"x x x sum-in\",\n    \"4(disz) gur x x x\",\n    \"x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x\",\n    \"x x x x\",\n    \"x x x x\",\n    \"iti x u4 x-kam\",\n    \"mu x-kam {d}ag-i\",\n    \"lugal tin-tir{ki}\"\n  ]\n}\n```\n\nThis is a low-confidence reading: the signs are small and worn in the photograph, and most of the lines are marked x where I could not resolve them. The parts I did transliterate (the grain quantity in line 1, the personal-name openings, and the date formula at the end of the reverse) are tentative and rest partly on the expected pattern of a Neo-Babylonian grain receipt, which is what the tablet's shape and script suggest.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.24873908283189
+}

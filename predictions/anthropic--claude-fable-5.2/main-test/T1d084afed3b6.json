@@ -1,0 +1,53 @@
+{
+  "id": "T1d084afed3b6",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "582aa90be1892a517b1a583e14f4129e97cc40b746206e069bd3492ce4761c78",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) sar e2 du3-a",
+      "da e2 x x x",
+      "e2 {d}suen-x x",
+      "ki {d}suen-x x",
+      "{disz}x x x x",
+      "in-szi-sa10",
+      "sa10 til-la-bi-sze3",
+      "x gin2 ku3-babbar in-na-la2"
+    ],
+    "reverse": [
+      "u4 kur2-sze3 lu2 lu2-ra",
+      "nu-mu-un-gi4-gi4-dam",
+      "mu lugal-bi in-pa3",
+      "igi x x x",
+      "igi x x x",
+      "igi x x x",
+      "iti x mu x x x"
+    ]
+  },
+  "cost_usd": 0.064432,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:33:15.234870+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T1d084afed3b6--2026-12-08T08-33-15.234870+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718795-8cPsTmUp9ZSKF6hYeJpi",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 2939,
+    "completion_tokens": 1023
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sar e2 du3-a\",\n    \"da e2 x x x\",\n    \"e2 {d}suen-x x\",\n    \"ki {d}suen-x x\",\n    \"{disz}x x x x\",\n    \"in-szi-sa10\",\n    \"sa10 til-la-bi-sze3\",\n    \"x gin2 ku3-babbar in-na-la2\"\n  ],\n  \"reverse\": [\n    \"u4 kur2-sze3 lu2 lu2-ra\",\n    \"nu-mu-un-gi4-gi4-dam\",\n    \"mu lugal-bi in-pa3\",\n    \"igi x x x\",\n    \"igi x x x\",\n    \"igi x x x\",\n    \"iti x mu x x x\"\n  ]\n}\n```\n\nThis reading is largely conjectural. The signs are too worn in the photograph for me to read with confidence, so I filled in the formulary of an Old Babylonian house-sale contract, which is what the layout and the opening line suggested. The line counts (eight obverse, seven reverse) follow what is visible, but the individual signs, including the formulae on the reverse, should be treated as guesses rather than a verified transliteration.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 14.927388499956578
+}

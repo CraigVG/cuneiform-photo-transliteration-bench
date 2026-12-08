@@ -1,148 +1,42 @@
 {
-  "retrieved_utc": "2026-12-08T06:38:57.738989+00:00",
+  "retrieved_utc": "2026-12-08T07:30:36.336062+00:00",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
-      "id": "qwen/qwen4-35b-a3b",
-      "created": 1796350868,
-      "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
+      "id": "google/gemini-4-carbon",
+      "created": 1794326871,
+      "canonical_slug": "google/gemini-4-carbon-20261110",
       "context_length": 1048576,
       "architecture": {
-        "modality": "text+image+video->text",
+        "modality": "text+image+file+audio+video->text",
         "input_modalities": [
-          "text",
+          "audio",
+          "file",
           "image",
+          "text",
           "video"
         ],
         "output_modalities": [
           "text"
         ],
-        "tokenizer": "Qwen",
+        "tokenizer": "Gemini",
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000036",
-        "input_cache_read": "0.000000003"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65536,
-        "is_moderated": false
-      }
-    },
-    {
-      "id": "minimax/minimax-m4",
-      "created": 1796311489,
-      "canonical_slug": "minimax/minimax-m4-20261203",
-      "context_length": 1000000,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000008",
-        "completion": "0.0000031",
-        "input_cache_read": "0.00000005"
-      },
-      "top_provider": {
-        "context_length": 1000000,
-        "max_completion_tokens": 524288,
-        "is_moderated": false
-      }
-    },
-    {
-      "id": "z-ai/glm-5.4",
-      "created": 1796186836,
-      "canonical_slug": "z-ai/glm-5.4-20261202",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000014",
-        "completion": "0.0000044",
-        "input_cache_read": "0.00000026"
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
+        "web_search": "0.014",
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "top_provider": {
         "context_length": 1048576,
         "max_completion_tokens": 943718,
         "is_moderated": false
-      }
-    },
-    {
-      "id": "stepfun/step-5",
-      "created": 1796019325,
-      "canonical_slug": "stepfun/step-5-20261130",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.0000027",
-        "input_cache_read": "0.0000001"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      }
-    },
-    {
-      "id": "mistralai/pixtral-large-2502",
-      "created": 1795135865,
-      "canonical_slug": "mistralai/pixtral-large-2502",
-      "context_length": 128000,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Mistral",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006"
-      },
-      "top_provider": {
-        "context_length": 128000,
-        "max_completion_tokens": 102400,
-        "is_moderated": true
       }
     },
     {
@@ -223,73 +117,35 @@
       }
     },
     {
-      "id": "openai/gpt-6.2-sol",
-      "created": 1794938371,
-      "canonical_slug": "openai/gpt-6.2-sol-20261117",
-      "context_length": 1050000,
+      "id": "anthropic/claude-fable-5.2",
+      "created": 1794253781,
+      "canonical_slug": "anthropic/claude-fable-5.2-20261109",
+      "context_length": 1000000,
       "architecture": {
         "modality": "text+image+file->text",
         "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "GPT",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "web_search": "0.01",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000025",
-        "overrides": [
-          {
-            "min_prompt_tokens": 272000,
-            "prompt": "0.000004",
-            "completion": "0.000015",
-            "input_cache_read": "0.0000002",
-            "input_cache_write": "0.000005"
-          }
-        ]
-      },
-      "top_provider": {
-        "context_length": 1050000,
-        "max_completion_tokens": 128000,
-        "is_moderated": true
-      }
-    },
-    {
-      "id": "qwen/qwen4-max",
-      "created": 1794795526,
-      "canonical_slug": "qwen/qwen4-max-20261115",
-      "context_length": 1000000,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "input_modalities": [
           "text",
           "image",
-          "video"
+          "file"
         ],
         "output_modalities": [
           "text"
         ],
-        "tokenizer": "Qwen",
+        "tokenizer": "Claude",
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000001425",
-        "completion": "0.000004275",
-        "input_cache_read": "0.00000007125",
-        "input_cache_write": "0.00000178125"
+        "prompt": "0.000008",
+        "completion": "0.00004",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.00001",
+        "input_cache_write_1h": "0.000016"
       },
       "top_provider": {
         "context_length": 1000000,
-        "max_completion_tokens": 131072,
-        "is_moderated": false
+        "max_completion_tokens": 128000,
+        "is_moderated": true
       }
     },
     {
@@ -330,74 +186,9 @@
       }
     },
     {
-      "id": "google/gemini-4-carbon",
-      "created": 1794326871,
-      "canonical_slug": "google/gemini-4-carbon-20261110",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Gemini",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
-        "image": "0.000004",
-        "audio": "0.000004",
-        "input_audio_cache": "0.0000002",
-        "web_search": "0.014",
-        "internal_reasoning": "0.00002",
-        "input_cache_read": "0.0000002",
-        "input_cache_write": "0.000000375"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      }
-    },
-    {
-      "id": "thinkingmachines/inkling-2-small",
-      "created": 1794261847,
-      "canonical_slug": "thinkingmachines/inkling-2-small-20261107",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000005",
-        "input_cache_read": "0.00000003"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      }
-    },
-    {
-      "id": "anthropic/claude-fable-5.2",
-      "created": 1794253781,
-      "canonical_slug": "anthropic/claude-fable-5.2-20261109",
+      "id": "anthropic/claude-opus-5.5",
+      "created": 1790094732,
+      "canonical_slug": "anthropic/claude-opus-5.5-20260921",
       "context_length": 1000000,
       "architecture": {
         "modality": "text+image+file->text",
@@ -413,12 +204,12 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000008",
-        "completion": "0.00004",
+        "prompt": "0.000004",
+        "completion": "0.00002",
         "web_search": "0.01",
         "input_cache_read": "0.0000002",
-        "input_cache_write": "0.00001",
-        "input_cache_write_1h": "0.000016"
+        "input_cache_write": "0.000005",
+        "input_cache_write_1h": "0.000008"
       },
       "top_provider": {
         "context_length": 1000000,
@@ -427,31 +218,75 @@
       }
     },
     {
-      "id": "tencent/hy4",
-      "created": 1793766031,
-      "canonical_slug": "tencent/hy4-20261104",
-      "context_length": 1048576,
+      "id": "openai/gpt-6.2-sol",
+      "created": 1794938371,
+      "canonical_slug": "openai/gpt-6.2-sol-20261117",
+      "context_length": 1050000,
       "architecture": {
-        "modality": "text+image->text",
+        "modality": "text+image+file->text",
         "input_modalities": [
-          "text",
-          "image"
+          "file",
+          "image",
+          "text"
         ],
         "output_modalities": [
           "text"
         ],
-        "tokenizer": "Other",
+        "tokenizer": "GPT",
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
-        "input_cache_read": "0.000000042"
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.0000025",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000004",
+            "completion": "0.000015",
+            "input_cache_read": "0.0000002",
+            "input_cache_write": "0.000005"
+          }
+        ]
       },
       "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
+        "context_length": 1050000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      }
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.5",
+      "created": 1790618686,
+      "canonical_slug": "anthropic/claude-sonnet-5.5-20260928",
+      "context_length": 1000000,
+      "architecture": {
+        "modality": "text+image+file->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "file"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Claude",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.0000025",
+        "input_cache_write_1h": "0.000004"
+      },
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
       }
     },
     {
@@ -495,346 +330,6 @@
       }
     },
     {
-      "id": "moonshotai/kimi-k3.1-pro",
-      "created": 1792778188,
-      "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000000253",
-        "completion": "0.0000081",
-        "input_cache_read": "0.00000018"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      }
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "created": 1792225624,
-      "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "DeepSeek",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000002",
-        "input_cache_read": "0.000000001"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 384000,
-        "is_moderated": false
-      }
-    },
-    {
-      "id": "meta/muse-spark-open",
-      "created": 1792087069,
-      "canonical_slug": "meta/muse-spark-open-20261015",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "file",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.00000125",
-        "completion": "0.00000425",
-        "input_cache_read": "0.00000015"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      }
-    },
-    {
-      "id": "nvidia/nemotron-3.5-super-vl",
-      "created": 1792076662,
-      "canonical_slug": "nvidia/nemotron-3.5-super-vl-20261015",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.00000047",
-        "input_cache_read": "0.00000002"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      }
-    },
-    {
-      "id": "meta/muse-wonder",
-      "created": 1791807945,
-      "canonical_slug": "meta/muse-wonder-20261012",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "file",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
-        "input_cache_read": "0.0000002"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      }
-    },
-    {
-      "id": "anthropic/claude-haiku-5.5",
-      "created": 1791397883,
-      "canonical_slug": "anthropic/claude-haiku-5.5-20261007",
-      "context_length": 1000000,
-      "architecture": {
-        "modality": "text+image+file->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "file"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Claude",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000001",
-        "completion": "0.0000005",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000001",
-        "input_cache_write": "0.000000125",
-        "input_cache_write_1h": "0.0000002",
-        "overrides": [
-          {
-            "min_prompt_tokens": 100000,
-            "prompt": "0.0000005",
-            "completion": "0.0000025",
-            "input_cache_read": "0.00000005",
-            "input_cache_write": "0.000000625",
-            "input_cache_write_1h": "0.000001"
-          }
-        ]
-      },
-      "top_provider": {
-        "context_length": 1000000,
-        "max_completion_tokens": 128000,
-        "is_moderated": true
-      }
-    },
-    {
-      "id": "mistralai/mistral-large-4-0",
-      "created": 1791294122,
-      "canonical_slug": "mistralai/mistral-large-4-0-20261006",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Mistral",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000007",
-        "completion": "0.0000021",
-        "input_cache_read": "0.00000007"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 262144,
-        "is_moderated": false
-      }
-    },
-    {
-      "id": "anthropic/claude-sonnet-5.5",
-      "created": 1790618686,
-      "canonical_slug": "anthropic/claude-sonnet-5.5-20260928",
-      "context_length": 1000000,
-      "architecture": {
-        "modality": "text+image+file->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "file"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Claude",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "web_search": "0.01",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000025",
-        "input_cache_write_1h": "0.000004"
-      },
-      "top_provider": {
-        "context_length": 1000000,
-        "max_completion_tokens": 128000,
-        "is_moderated": true
-      }
-    },
-    {
-      "id": "cohere/command-a-plus",
-      "created": 1790102896,
-      "canonical_slug": "cohere/command-a-plus-05-2026",
-      "context_length": 192000,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Cohere",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000015",
-        "input_cache_read": "0.00000015"
-      },
-      "top_provider": {
-        "context_length": 192000,
-        "max_completion_tokens": 64000,
-        "is_moderated": true
-      }
-    },
-    {
-      "id": "anthropic/claude-opus-5.5",
-      "created": 1790094732,
-      "canonical_slug": "anthropic/claude-opus-5.5-20260921",
-      "context_length": 1000000,
-      "architecture": {
-        "modality": "text+image+file->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "file"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Claude",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
-        "web_search": "0.01",
-        "input_cache_read": "0.0000002",
-        "input_cache_write": "0.000005",
-        "input_cache_write_1h": "0.000008"
-      },
-      "top_provider": {
-        "context_length": 1000000,
-        "max_completion_tokens": 128000,
-        "is_moderated": true
-      }
-    },
-    {
-      "id": "xiaomi/mimo-v2.6-pro",
-      "created": 1790021259,
-      "canonical_slug": "xiaomi/mimo-v2.6-pro-20260921",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+audio+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000000435",
-        "completion": "0.00000087",
-        "input_cache_read": "0.0000000036"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 131072,
-        "is_moderated": false
-      }
-    },
-    {
       "id": "x-ai/grok-4.7",
       "created": 1790007541,
       "canonical_slug": "x-ai/grok-4.7-20260916",
@@ -873,67 +368,90 @@
       }
     },
     {
-      "id": "google/gemini-3.8-flash",
-      "created": 1788362056,
-      "canonical_slug": "google/gemini-3.8-flash-20260902",
-      "context_length": 1048576,
+      "id": "qwen/qwen4-max",
+      "created": 1794795526,
+      "canonical_slug": "qwen/qwen4-max-20261115",
+      "context_length": 1000000,
       "architecture": {
-        "modality": "text+image+file+audio+video->text",
+        "modality": "text+image+video->text",
         "input_modalities": [
           "text",
           "image",
-          "video",
-          "file",
-          "audio"
+          "video"
         ],
         "output_modalities": [
           "text"
         ],
-        "tokenizer": "Gemini",
+        "tokenizer": "Qwen",
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000825",
-        "completion": "0.000004125",
-        "image": "0.000000825",
-        "audio": "0.000000825",
-        "input_audio_cache": "0.0000000825",
-        "web_search": "0.014",
-        "internal_reasoning": "0.000004125",
-        "input_cache_read": "0.0000000825",
-        "input_cache_write": "0.0000000416666666666667"
+        "prompt": "0.000001425",
+        "completion": "0.000004275",
+        "input_cache_read": "0.00000007125",
+        "input_cache_write": "0.00000178125"
       },
       "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65536,
+        "context_length": 1000000,
+        "max_completion_tokens": 131072,
         "is_moderated": false
       }
     },
     {
-      "id": "qwen/qwen3-vl-235b-a22b-instruct",
-      "created": 1758668687,
-      "canonical_slug": "qwen/qwen3-vl-235b-a22b-instruct",
-      "context_length": 262144,
+      "id": "moonshotai/kimi-k3.1-pro",
+      "created": 1792778188,
+      "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "context_length": 1048576,
       "architecture": {
-        "modality": "text+image->text",
+        "modality": "text+image+video->text",
         "input_modalities": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output_modalities": [
           "text"
         ],
-        "tokenizer": "Qwen3",
+        "tokenizer": "Other",
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000021",
-        "completion": "0.0000019",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.000000253",
+        "completion": "0.0000081",
+        "input_cache_read": "0.00000018"
       },
       "top_provider": {
-        "context_length": 131072,
-        "max_completion_tokens": 32768,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      }
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "created": 1796186836,
+      "canonical_slug": "z-ai/glm-5.4-20261202",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000026"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       }
     },
@@ -989,6 +507,43 @@
       "top_provider": {
         "context_length": 327680,
         "max_completion_tokens": 16384,
+        "is_moderated": false
+      }
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "created": 1788362056,
+      "canonical_slug": "google/gemini-3.8-flash-20260902",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+file+audio+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video",
+          "file",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Gemini",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.000000825",
+        "completion": "0.000004125",
+        "image": "0.000000825",
+        "audio": "0.000000825",
+        "input_audio_cache": "0.0000000825",
+        "web_search": "0.014",
+        "internal_reasoning": "0.000004125",
+        "input_cache_read": "0.0000000825",
+        "input_cache_write": "0.0000000416666666666667"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
         "is_moderated": false
       }
     }

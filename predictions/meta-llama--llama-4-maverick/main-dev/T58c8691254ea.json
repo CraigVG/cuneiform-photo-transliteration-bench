@@ -3,30 +3,52 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "6de0787181864e7059d65295156fff2964fcb28320b7cc6d8739762318df384f",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1(u) 1(disz) sila3 sze gur",
-      "sza3-bi-ta",
-      "1(u) 1(disz) 1/2(disz) sila3 sze gur",
-      "nig2-gal2-la",
-      "1(u) 4(disz) 1/2(disz) sila3 sze gur",
-      "sze-bi 2(u) 6(disz) 2/2(disz) sila3 gur"
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 ninda",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 ninda",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 ninda",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 ninda",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 ninda",
+      "1(disz) sila3 kasz",
+      "1(disz) sila3 ninda"
     ],
     "reverse": [
-      "mu en {d}inanna masz-e",
-      "i3-pad3"
+      "szu-nigin2 6(disz) sila3 kasz",
+      "szu-nigin2 6(disz) sila3 ninda",
+      "x x x x"
     ],
     "unplaced": []
   },
-  "cost_usd": 0.00099403,
+  "cost_usd": 0.00104803,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:33:45.911747+00:00",
-  "generation": "gen-1796711626-HL5EUpSZ0LOor7xfkkFP",
+  "started_utc": "2026-12-08T07:42:20.804537+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-dev/T58c8691254ea--2026-12-08T07-42-20.804537+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715740-aqar92RmGWVNQ1DaYO6K",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 147
+    "completion_tokens": 201
   },
-  "latency_s": 3.3575530839152634
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda\",\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda\",\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda\",\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda\",\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda\",\n    \"1(disz) sila3 kasz\",\n    \"1(disz) sila3 ninda\"\n  ],\n  \"reverse\": [\n    \"szu-nigin2 6(disz) sila3 kasz\",\n    \"szu-nigin2 6(disz) sila3 ninda\",\n    \"x x x x\"\n  ],\n  \"unplaced\": []\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 4.049162125214934
 }

@@ -1,0 +1,50 @@
+{
+  "id": "T0c80536d50c8",
+  "system": "openai/gpt-6.2-sol",
+  "input_hash": "31e25d819edb67257f31f2e49fce8870c4b08c4776d7086725905dcdd2b9df07",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x [...] x x x",
+      "x x x x x x",
+      "x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x",
+      "x x x x x",
+      "x [...] x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x x x x"
+    ]
+  },
+  "cost_usd": 0.0186885,
+  "reserved_usd": "0.451200",
+  "started_utc": "2026-12-08T08:54:03.143646+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/openai--gpt-6.2-sol/main-test/T0c80536d50c8--2026-12-08T08-54-03.143646+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 2.0,
+    "completion": 10.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796720043-mkJ3SWEMgVXOfbrHtnl8",
+  "served_model": "openai/gpt-6.2-sol",
+  "usage": {
+    "prompt_tokens": 3432,
+    "completion_tokens": 1011
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x x\",\n    \"x [...] x x x\",\n    \"x x x x x x\",\n    \"x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x\",\n    \"x x x x x\",\n    \"x [...] x x x\",\n    \"x x x x x x\",\n    \"x x x x x\",\n    \"x x x x x x x\"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 21.930226875003427
+}

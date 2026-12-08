@@ -3,11 +3,55 @@
   "system": "openai/gpt-6.2-astra",
   "input_hash": "7f2451e679e241a8f932452c517d4ad3f6c373f4890c9dc61f6c08bfdd9153d4",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.58192",
-  "started_utc": "2026-12-08T06:32:46.779284+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.2065338329412043
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "5(disz) x x x",
+      "1(disz) x x x",
+      "2(disz) x x x",
+      "1(u) x x x",
+      "1(disz) x x x",
+      "3(u) x x x",
+      "1(disz) x x x x",
+      "1(u) x x x",
+      "2(disz) x x x x",
+      "x x x x",
+      "3(u) x x x",
+      "2(disz) x x x x"
+    ],
+    "reverse": [
+      "x x x",
+      "1(disz) x x x",
+      "x x",
+      "x x",
+      "x x x",
+      "iti x x x",
+      "mu x x x"
+    ]
+  },
+  "cost_usd": 0.073854,
+  "reserved_usd": "21.12288",
+  "started_utc": "2026-12-08T08:22:44.225431+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/openai--gpt-6.2-astra/main-dev/T41bc76374ba7--2026-12-08T08-22-44.225431+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718164-sbNzQ8HGMpf6CV0UH0uL",
+  "served_model": "openai/gpt-6.2-astra",
+  "usage": {
+    "prompt_tokens": 2818,
+    "completion_tokens": 1142
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"5(disz) x x x\",\n    \"1(disz) x x x\",\n    \"2(disz) x x x\",\n    \"1(u) x x x\",\n    \"1(disz) x x x\",\n    \"3(u) x x x\",\n    \"1(disz) x x x x\",\n    \"1(u) x x x\",\n    \"2(disz) x x x x\",\n    \"x x x x\",\n    \"3(u) x x x\",\n    \"2(disz) x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x\",\n    \"1(disz) x x x\",\n    \"x x\",\n    \"x x\",\n    \"x x x\",\n    \"iti x x x\",\n    \"mu x x x\"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 51.92865595826879
 }

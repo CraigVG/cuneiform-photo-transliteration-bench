@@ -3,43 +3,58 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "2824b5231f38e26384210f528ac4d5e39eae025b61003c73cea749a45e25197a",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "mu u4 1(u) en [...]",
-      "iti be-er [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[PN] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]"
+      "mu us-sa ki en-lil2-la2",
+      "iti 6(u) ud 1(u) 5(disz) nita-sze3-sze3",
+      "[sze] gur 1(u) 2(disz) sila4 1(u) 2(disz) nita-sze3-sze3",
+      "1(u) 2(disz) gur [...]",
+      "[x x x] x [...]",
+      "[x x x] x [...]",
+      "u4 1(u) 8(disz)-am3 [...]",
+      "[x x x] x [...]",
+      "[x x x] x [...]",
+      "[x x x] x [...]",
+      "mu en-me3-li2 [...]"
     ],
     "reverse": [
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]"
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]"
     ]
   },
-  "cost_usd": 0.0005264,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:35.064216+00:00",
-  "generation": "gen-1796713115-mKittFfnLUIpnsHhpncg",
+  "cost_usd": 0.0005438,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:30.578408+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T40e67176350d--2026-12-08T09-18-30.578408+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721510-takDrM3cyVJOfqBczQXl",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 4775,
-    "completion_tokens": 163
+    "completion_tokens": 221
   },
   "finish_reason": "stop",
-  "raw_output": "{\n  \"obverse\": [\n    \"mu u4 1(u) en [...]\",\n    \"iti be-er [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[PN] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ],\n  \"reverse\": [\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ]\n}",
-  "latency_s": 2.6510283341631293
+  "raw_output": "{\n  \"obverse\": [\n    \"mu us-sa ki en-lil2-la2\",\n    \"iti 6(u) ud 1(u) 5(diš) nita-sze3-sze3\",\n    \"[sze] gur 1(u) 2(diš) sila4 1(u) 2(diš) nita-sze3-sze3\",\n    \"1(u) 2(diš) gur [...]\",\n    \"[x x x] x [...]\",\n    \"[x x x] x [...]\",\n    \"u4 1(u) 8(diš)-am3 [...]\",\n    \"[x x x] x [...]\",\n    \"[x x x] x [...]\",\n    \"[x x x] x [...]\",\n    \"mu en-me3-li2 [...]\"\n  ],\n  \"reverse\": [\n    \"[...]\",\n    \"[...]\",\n    \"[...]\",\n    \"[...]\",\n    \"[...]\",\n    \"[...]\",\n    \"[...]\",\n    \"[...]\",\n    \"[...]\",\n    \"[...]\",\n    \"[...]\"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.537270249798894
 }

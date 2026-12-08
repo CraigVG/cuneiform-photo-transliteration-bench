@@ -1,0 +1,13 @@
+{
+  "id": "T244eeb4122c8",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "d2db163185f06c0bf66809f4ef89786f44bf884436164cb09c97216faa8bf32a",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:18:15.109302+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721495-C98ATvTEHwr7piAkYPf7\",\"object\":\"chat.completion\",\"created\":1796721495,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"obverse\\\": [\\n    \\\"lu2 u3 ensi2\\\",\\n    \\\"Ninurta-sina\\\",\\n    \\\"ensi2 An-sze-an-na\\\",\\n    \\\"Urukagina lugal\\\",\\n    \\\"e2 dumu Nanna\\\",\\n    \\\"1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze\\\",\\n    \\\"1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze\\\",\\n    \\\"1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze\\\",\\n    \\\"1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze\\\",\\n    \\\"1(u) 1(gesz) 6(gesz) 1(u) 1(gesz) 4(u) sze\\\"\\n  ],\\n  \\\"reverse\\\": []\\n}\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7097,\"completion_tokens\":226,\"total_tokens\":7323,\"cost\":0.0007775,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0007775,\"upstream_inference_prompt_cost\":0.0007097,\"upstream_inference_completions_cost\":0.0000678},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721495-C98ATvTEHwr7piAkYPf7",
+  "parse_status": "parsed",
+  "note": null
+}

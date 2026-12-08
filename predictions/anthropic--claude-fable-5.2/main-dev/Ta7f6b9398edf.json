@@ -3,11 +3,45 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "734fa64ab9b77baaca8ccb001147f0b39c532de609d541e9ca00a201a670a92d",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:35:07.862254+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.5940959160216153
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "ki-su7 x x gub-ba",
+      "sze bala-a x x",
+      "a-sza3 x x",
+      "ugula lugal-x-x"
+    ],
+    "reverse": [
+      "kiszib3 lu2-x-x",
+      "iti x x",
+      "mu x x x",
+      "x x ba-hul"
+    ]
+  },
+  "cost_usd": 0.127856,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T08:09:40.413556+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/Ta7f6b9398edf--2026-12-08T08-09-40.413556+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796717380-aFhHj3iyt1vSoLUQNhP1",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11307,
+    "completion_tokens": 935
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"ki-su7 x x gub-ba\",\n    \"sze bala-a x x\",\n    \"a-sza3 x x\",\n    \"ugula lugal-x-x\"\n  ],\n  \"reverse\": [\n    \"kiszib3 lu2-x-x\",\n    \"iti x x\",\n    \"mu x x x\",\n    \"x x ba-hul\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the surface is worn and stained, and most signs cannot be made out with confidence from the photographs. The shape and layout suggest a small Ur III administrative tablet. The line count (five on the obverse, four on the reverse around a blank space) is the most reliable part. The specific words — the worker count, \"ki-su7 … gub-ba\", \"sze bala-a\", \"ugula\", \"kiszib3\", and the closing \"ba-hul\" — are guesses based on what such tablets usually say, not secure readings.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 15.55632737511769
 }

@@ -1,0 +1,13 @@
+{
+  "id": "Tdf546b9ef398",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "fa0ebc522c3ac8f713bc726b68bb58734ebd3ca2de3acefac4cefabd4aa27110",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:20:38.164970+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721638-x8a1gFQdc80p5tyDqh0p\",\"object\":\"chat.completion\",\"created\":1796721638,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```\\n{\\n  \\\"obverse\\\": [\\n    \\\"urugal-kur-saĝ-šeš-eb-ne-a\\\",\\n    \\\"ki-áĝ šu-gí šaššurum-ma\\\",\\n    \\\"iti še-eb-ibar-[sag-uš]\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(u) bán šà še-giš-ì\\\",\\n    \\\"ki áĝ šu-gí šaššurum-[ma]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7097,\"completion_tokens\":99,\"total_tokens\":7196,\"cost\":0.0007394,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0007394,\"upstream_inference_prompt_cost\":0.0007097,\"upstream_inference_completions_cost\":0.0000297},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721638-x8a1gFQdc80p5tyDqh0p",
+  "parse_status": "parsed",
+  "note": null
+}

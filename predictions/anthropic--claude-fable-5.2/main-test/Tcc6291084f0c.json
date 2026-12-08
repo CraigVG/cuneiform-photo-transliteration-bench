@@ -1,0 +1,45 @@
+{
+  "id": "Tcc6291084f0c",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "9be117ef2e89845e667b737fa96d1e0d95ecd30c610c9f995cc969078e0c24eb",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "3(gesz2) sa gi",
+      "gu-nigin2-ba 1(u) sa-ta",
+      "ki lugal-e2-mah-e-ta",
+      "kiszib3 lu2-kal-la"
+    ],
+    "reverse": [
+      "sza3 bala-a",
+      "iti sze-kar-ra-gal2-la",
+      "mu en {d}nanna masz-e i3-pa3"
+    ]
+  },
+  "cost_usd": 0.069064,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:37:10.831955+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tcc6291084f0c--2026-12-08T08-37-10.831955+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719030-EUjqzFJtlvPCaFVhvl5f",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4493,
+    "completion_tokens": 828
+  },
+  "finish_reason": "stop",
+  "raw_output": "This reading is largely conjectural: the photographs are too worn for me to read most signs with confidence, so I have filled the lines from the usual formula of a small sealed Ur III receipt. The layout (four obverse lines, one reverse line, a blank sealed space, then month and year) is what I can see; the specific commodity, names, month and year are best guesses.\n\n```json\n{\n  \"obverse\": [\n    \"3(gesz2) sa gi\",\n    \"gu-nigin2-ba 1(u) sa-ta\",\n    \"ki lugal-e2-mah-e-ta\",\n    \"kiszib3 lu2-kal-la\"\n  ],\n  \"reverse\": [\n    \"sza3 bala-a\",\n    \"iti sze-kar-ra-gal2-la\",\n    \"mu en {d}nanna masz-e i3-pa3\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.024964250158519
+}

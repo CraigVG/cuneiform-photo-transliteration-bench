@@ -3,33 +3,52 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "c2255d281f6c973ee72e5b8944360995da716e975c0fe87d77e4066bd761a8a1",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "x x x x x x x x x x x x x x x x x x x x x x",
-      "x x x x [...] x x x x x x x x x x x x x x x",
-      "x x x x x x x x x x x x x x x x x x x x x",
-      "x x x x x x x x x x x x x x x x x x x x x",
-      "x x x x x x x x x x x x x x x x x x x x x"
+      "mu-sag-as-sà u3 sag-nitah2",
+      "en ku-asz2 LUGAL u3 be-la-at-s[u]-i",
+      "ki a-sza-lim u3 a-pil-sin",
+      "it-ta-na-ap-pa-ah2 [...",
+      "u3 1(la) ma-na 10(la) gin2 [...",
+      "u3 1(la) sila4 1(la) [...",
+      "[...] x x x [...",
+      "[...] x x [..."
     ],
     "reverse": [
-      "x x x x x x x x x x x x x x x x x x x x x",
-      "x x x x x x x x x x x x x x x x x x x x x",
-      "x x x x x x x x x x x x x x x x x x x x x",
-      "x x x x x x x x x x x x x x x x x x x x x",
-      "x x x x x x x x x x x x x x x x x x x x x"
+      "u3 1(la) ma-na 10(la) gin2 [...",
+      "[...] x x [...",
+      "[...] x [...",
+      "u3 1(en) li-im 2(la) [...",
+      "[...] x x [...",
+      "u3 1(la) ma-na [...",
+      "[...] x [...",
+      "[...] [..."
     ]
   },
-  "cost_usd": 0.0005561,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:59:29.931883+00:00",
-  "generation": "gen-1796713170-CKlIQGJRcBkadOOdSaMY",
+  "cost_usd": 0.0005453,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:20:43.659335+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/Te4196ef9150b--2026-12-08T09-20-43.659335+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721644-bmPaJS78EXSyOUuLMafi",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 4775,
-    "completion_tokens": 262
+    "completion_tokens": 226
   },
   "finish_reason": "stop",
-  "raw_output": "```json\n{\n  \"obverse\": [\n    \"x x x x x x x x x x x x x x x x x x x x x x\",\n    \"x x x x [...] x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x x x x x x x\",\n    \"x x x x x x x x x x x x x x x x x x x x x\"\n  ]\n}\n```",
-  "latency_s": 5.255944542121142
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"mu-sag-as-sà u3 sag-nitah2\",\n    \"en ku-aš2 LUGAL u3 be-la-at-s[u]-i\",\n    \"ki a-sza-lim u3 a-pil-sin\",\n    \"it-ta-na-ap-pa-ah2 [...\",\n    \"u3 1(la) ma-na 10(la) gin2 [...\",\n    \"u3 1(la) sila4 1(la) [...\",\n    \"[...] x x x [...\",\n    \"[...] x x [...\"\n  ],\n  \"reverse\": [\n    \"u3 1(la) ma-na 10(la) gin2 [...\",\n    \"[...] x x [...\",\n    \"[...] x [...\",\n    \"u3 1(en) li-im 2(la) [...\",\n    \"[...] x x [...\",\n    \"u3 1(la) ma-na [...\",\n    \"[...] x [...\",\n    \"[...] [...\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 4.972941083367914
 }

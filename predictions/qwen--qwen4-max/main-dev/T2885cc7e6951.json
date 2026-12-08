@@ -3,59 +3,34 @@
   "system": "qwen/qwen4-max",
   "input_hash": "c1f1c5fee855b579bf69df2ceb0927eef328fed8a19d41d66f2517ffc867d3a4",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
-    "obverse": [
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x"
-    ],
-    "reverse": [
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x"
-    ]
+    "obverse": [],
+    "reverse": []
   },
-  "cost_usd": 0.009474825,
+  "cost_usd": 0.0062985,
   "reserved_usd": "1.79000520000",
-  "started_utc": "2026-12-08T06:31:00.525359+00:00",
-  "generation": "gen-1796711460-8B1fulsJ8G9y53WqbrzO",
+  "started_utc": "2026-12-08T07:37:20.548115+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/qwen--qwen4-max/main-dev/T2885cc7e6951--2026-12-08T07-37-20.548115+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.425,
+    "completion": 4.275,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715440-GBOdYAGXXYcYiNFpPPFw",
   "served_model": "qwen/qwen4-max",
   "usage": {
     "prompt_tokens": 2386,
-    "completion_tokens": 1421
+    "completion_tokens": 678
   },
-  "latency_s": 17.957342583220452
+  "finish_reason": "stop",
+  "raw_output": "{\"obverse\": [], \"reverse\": []}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 11.9688003747724
 }

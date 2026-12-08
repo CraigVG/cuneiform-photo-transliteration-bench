@@ -3,35 +3,44 @@
   "system": "qwen/qwen4-max",
   "input_hash": "8663cc4d9dbcaf832bb39909ac712a4c697bc21c003be9b6b46d932e4b72c9e1",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "x x x x x x x",
       "x x x x x x x x",
-      "x x x x x x x",
+      "x x x x x x x x x",
       "x x x x x x x x",
-      "x x x x x x x",
+      "x x x x x x x x x",
       "x x x x x x x x",
-      "x x x x x x x",
+      "x x x x x x x x x",
       "x x x x x x x x",
-      "[...] x x x x"
+      "x x x x x x x x x",
+      "x x x x x x x"
     ],
-    "reverse": [
-      "[...] x x",
-      "[...] x x x",
-      "[...]",
-      "[...] x x",
-      "[...] x x x"
-    ]
+    "reverse": []
   },
-  "cost_usd": 0.00786885,
+  "cost_usd": 0.0082707,
   "reserved_usd": "1.79000520000",
-  "started_utc": "2026-12-08T06:31:34.144952+00:00",
-  "generation": "gen-1796711494-6p07ECuXJWyk0w8rIafI",
+  "started_utc": "2026-12-08T07:37:36.920777+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/qwen--qwen4-max/main-dev/T28d2898ae181--2026-12-08T07-37-36.920777+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.425,
+    "completion": 4.275,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715457-UWzesjUblkGfVhSTYRrL",
   "served_model": "qwen/qwen4-max",
   "usage": {
     "prompt_tokens": 2834,
-    "completion_tokens": 896
+    "completion_tokens": 990
   },
-  "latency_s": 30.6837540413253
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x\"\n  ],\n  \"reverse\": []\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.757099041715264
 }

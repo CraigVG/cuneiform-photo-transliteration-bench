@@ -1,0 +1,49 @@
+{
+  "id": "T2037b246128a",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "b2a00a9566ba3241786f523a96ddf1e9a50ee887b3342203e7a6c7fa46b51c20",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) gin2 ku3-babbar",
+      "a-na e-s,e-di",
+      "ki {d}suen-i-di2-nam",
+      "{disz}a-hu-wa-qar",
+      "dumu i-pi2-iq-esz18-dar",
+      "szu ba-an-ti",
+      "u4 buru14-sze3",
+      "e-s,e-du i-il-la-ak"
+    ],
+    "reverse": [
+      "u2-ul i-il-la-ak-ma",
+      "s,i-im-da-at szar-ri",
+      "igi {d}utu igi {d}marduk"
+    ]
+  },
+  "cost_usd": 0.092608,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:25.392070+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T2037b246128a--2026-12-08T08-32-25.392070+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718745-jC0lzZ5RuVBBzLKbQmeD",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 6716,
+    "completion_tokens": 972
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) gin2 ku3-babbar\",\n    \"a-na e-s,e-di\",\n    \"ki {d}suen-i-di2-nam\",\n    \"{disz}a-hu-wa-qar\",\n    \"dumu i-pi2-iq-esz18-dar\",\n    \"szu ba-an-ti\",\n    \"u4 buru14-sze3\",\n    \"e-s,e-du i-il-la-ak\"\n  ],\n  \"reverse\": [\n    \"u2-ul i-il-la-ak-ma\",\n    \"s,i-im-da-at szar-ri\",\n    \"igi {d}utu igi {d}marduk\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the signs are too small and worn in the photographs for me to read with confidence. I reconstructed the text from the standard formula of an Old Babylonian harvest-labour contract, which the tablet's shape and layout suggest. The personal names in particular are guesses, and the line on the bottom edge is included as the last obverse line.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 14.51369741698727
+}

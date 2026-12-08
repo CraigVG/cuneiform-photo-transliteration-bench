@@ -1,0 +1,33 @@
+{
+  "id": "T2b06492c7407",
+  "system": "qwen/qwen4-max",
+  "input_hash": "e694e57f652b7a992bdfd0b908251f3a391d96ecdbc1dcde72ec5c7ed9a37e57",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "unparseable",
+  "lines": {},
+  "cost_usd": 0.01343205,
+  "reserved_usd": "1.79000520000",
+  "started_utc": "2026-12-08T09:24:17.623127+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/qwen--qwen4-max/main-test/T2b06492c7407--2026-12-08T09-24-17.623127+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.425,
+    "completion": 4.275,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721857-dL9aBN7x3Yz7CtLXQEVH",
+  "served_model": "qwen/qwen4-max",
+  "usage": {
+    "prompt_tokens": 3282,
+    "completion_tokens": 2048
+  },
+  "finish_reason": "length",
+  "raw_output": null,
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": null,
+  "unicode_signs": false,
+  "parse_status": "unparseable",
+  "latency_s": 30.08736770786345
+}

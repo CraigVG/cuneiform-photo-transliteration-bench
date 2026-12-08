@@ -3,11 +3,54 @@
   "system": "anthropic/claude-opus-5.5",
   "input_hash": "2904228ed9f29d2d9326ef7d7d77426a07ee2104ff1eb71e22d855ec658d8f4c",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "5.040960",
-  "started_utc": "2026-12-08T06:34:21.979939+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.3959404588676989
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] x x x [...]",
+      "x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "[...] x x x x x",
+      "[...] x x x x x",
+      "x x x x x x x",
+      "x x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x x",
+      "x x x x x x [...]",
+      "x x x [...] x x",
+      "[...] x x x",
+      "[...] x x x",
+      "x x x [...] x x",
+      "x x x x [...]",
+      "[...] x x [...]"
+    ]
+  },
+  "cost_usd": 0.035552,
+  "reserved_usd": "8.040960",
+  "started_utc": "2026-12-08T07:46:40.423012+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-opus-5.5/main-dev/T7a8beb1dac20--2026-12-08T07-46-40.423012+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 4.0,
+    "completion": 20.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716000-9SGRcmeWsCrtQUzhcszx",
+  "served_model": "anthropic/claude-opus-5.5",
+  "usage": {
+    "prompt_tokens": 6198,
+    "completion_tokens": 538
+  },
+  "finish_reason": "stop",
+  "raw_output": "I can't securely identify any individual signs at this resolution, so this is a structural transcription only. It records the approximate number of lines on each face, with x for traces and [...] for lost stretches. The line counts and the sign counts within each line are estimates.\n\n```json\n{\n  \"obverse\": [\n    \"[...] x x x [...]\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"[...] x x x x x\",\n    \"[...] x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x\",\n    \"x x x x x x [...]\",\n    \"x x x [...] x x\",\n    \"[...] x x x\",\n    \"[...] x x x\",\n    \"x x x [...] x x\",\n    \"x x x x [...]\",\n    \"[...] x x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 17.5991149591282
 }

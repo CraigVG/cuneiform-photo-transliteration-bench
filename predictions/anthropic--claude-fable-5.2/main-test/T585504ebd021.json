@@ -1,0 +1,59 @@
+{
+  "id": "T585504ebd021",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "57cc037ca002974c65a6253e332076aff2b8d8e2f71b91c9ed88e6b1aba30479",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "kab2-ku5 a-sza3 la2-mah-ta",
+      "a-da gub-ba",
+      "1(u) gurusz u4 1(disz)-sze3",
+      "a-sza3 la2-mah-ka sahar si-ga",
+      "e sa-dur2-ra a-sza3 muru13",
+      "6(disz) gurusz u4 1(disz)-sze3",
+      "e2-duru5 a-sza3 la2-mah-ka gub-ba",
+      "1(u) gurusz u4 1(disz)-sze3",
+      "i7 a-sza3 la2-mah-ka",
+      "a-da gub-ba"
+    ],
+    "reverse": [
+      "1(u) 5(disz) gurusz u4 1(disz)-sze3",
+      "kab2-ku5 a-sza3 x x-ka",
+      "gub-ba",
+      "5(disz) gurusz u4 1(disz)-sze3",
+      "a-sza3 x x-ta",
+      "x x gub-ba",
+      "ugula lugal-ku3-zu",
+      "kiszib3 da-da-ga",
+      "iti x x",
+      "mu en {d}nanna masz-e i3-pa3"
+    ]
+  },
+  "cost_usd": 0.069128,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:34:55.392374+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T585504ebd021--2026-12-08T08-34-55.392374+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718895-QZYGzeY40soYWLE4iVqG",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3161,
+    "completion_tokens": 1096
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet sign by sign from the photographs, so the transliteration below is a low-confidence reconstruction rather than a verified reading. It assumes an Ur III labour account of the Umma type, based on the tablet's general layout; the numerals, field names, personal names and date are plausible fillers and should not be relied on.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"kab2-ku5 a-sza3 la2-mah-ta\",\n    \"a-da gub-ba\",\n    \"1(u) gurusz u4 1(disz)-sze3\",\n    \"a-sza3 la2-mah-ka sahar si-ga\",\n    \"e sa-dur2-ra a-sza3 muru13\",\n    \"6(disz) gurusz u4 1(disz)-sze3\",\n    \"e2-duru5 a-sza3 la2-mah-ka gub-ba\",\n    \"1(u) gurusz u4 1(disz)-sze3\",\n    \"i7 a-sza3 la2-mah-ka\",\n    \"a-da gub-ba\"\n  ],\n  \"reverse\": [\n    \"1(u) 5(disz) gurusz u4 1(disz)-sze3\",\n    \"kab2-ku5 a-sza3 x x-ka\",\n    \"gub-ba\",\n    \"5(disz) gurusz u4 1(disz)-sze3\",\n    \"a-sza3 x x-ta\",\n    \"x x gub-ba\",\n    \"ugula lugal-ku3-zu\",\n    \"kiszib3 da-da-ga\",\n    \"iti x x\",\n    \"mu en {d}nanna masz-e i3-pa3\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 16.71401674998924
+}

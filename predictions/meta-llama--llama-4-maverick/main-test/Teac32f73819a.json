@@ -3,13 +3,20 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "7bb802aacdcf35f4db6ac6d0bf90c4c835ddf8a41aad22eee7f6e2dbe3338af3",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "input_rejected",
+  "status": "rejected",
   "lines": {},
   "cost_usd": 0,
-  "reserved_usd": "0.21626880",
-  "started_utc": "2026-12-08T07:09:30.454582+00:00",
-  "note": "HTTP 400: explicit model/provider input limit",
-  "api_error_message": "Provider returned error | At most 10 image(s) may be provided in one prompt. (parameter=image)",
-  "latency_s": 11.326607832685113,
-  "original_status": "rejected"
+  "reserved_usd": "0.18554880",
+  "started_utc": "2026-12-08T09:15:57.553244+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-test/Teac32f73819a--2026-12-08T09-15-57.553244+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "note": "HTTP 429",
+  "api_error_message": "Provider returned error",
+  "latency_s": 7.420949500054121
 }

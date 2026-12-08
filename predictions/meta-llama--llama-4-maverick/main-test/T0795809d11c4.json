@@ -3,39 +3,55 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "0a9aae620cfbe404fa8ed5f58e6f487e59525327b7c2b3582d5f87d699a1997b",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
       "1(u) 1(disz) sila3 kasz",
       "1(u) 1(disz) sila3 ninda",
-      "1(u) 1(disz) sila3 szum2",
-      "1(u) 1(disz) sila3 szum2 sikil",
-      "1(u) 1(disz) sila3 kasz x x x x x",
-      "1(u) 1(disz) sila3 ninda x x x x",
-      "1(u) 1(disz) sila3 szum2 x x x x",
-      "1(u) 1(disz) sila3 szum2 sikil x x x x x"
+      "1(disz) dug kasz",
+      "1(disz) sila3 i3",
+      "szumun2",
+      "1(disz) ma-na szah2",
+      "1(disz) sila3 ninda x x",
+      "1(disz) sila3 kasz x x x",
+      "x x x x x x"
     ],
     "reverse": [
       "1(u) 1(disz) sila3 kasz",
       "1(u) 1(disz) sila3 ninda",
-      "1(u) 1(disz) sila3 szum2",
-      "1(u) 1(disz) sila3 szum2 sikil",
-      "1(u) 1(disz) sila3 kasz x x x x x",
-      "1(u) 1(disz) sila3 ninda x x x x",
-      "1(u) 1(disz) sila3 szum2 x x x x",
-      "1(u) 1(disz) sila3 szum2 sikil x x x x x"
+      "1(disz) dug kasz",
+      "1(disz) sila3 i3",
+      "szumun2",
+      "1(disz) ma-na szah2",
+      "1(disz) sila3 ninda x [...]",
+      "1(disz) sila3 kasz x x x",
+      "x x x x x x x"
     ],
     "unplaced": []
   },
-  "cost_usd": 0.00279243,
+  "cost_usd": 0.00271343,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:44:35.674114+00:00",
-  "generation": "gen-1796712275-39nueBKFYzECH3083yxz",
+  "started_utc": "2026-12-08T09:09:00.443498+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-test/T0795809d11c4--2026-12-08T09-09-00.443498+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796720940-DiAmhuWcwhQzxxWZxEnr",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 320
+    "completion_tokens": 241
   },
   "finish_reason": "stop",
-  "latency_s": 8.704026082996279
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 1(disz) sila3 kasz\",\n    \"1(u) 1(disz) sila3 ninda\",\n    \"1(disz) dug kasz\",\n    \"1(disz) sila3 i3\",\n    \"szumun2\",\n    \"1(disz) ma-na szah2\",\n    \"1(disz) sila3 ninda x x\",\n    \"1(disz) sila3 kasz x x x\",\n    \"x x x x x x\"\n  ],\n  \"reverse\": [\n    \"1(u) 1(disz) sila3 kasz\",\n    \"1(u) 1(disz) sila3 ninda\",\n    \"1(disz) dug kasz\",\n    \"1(disz) sila3 i3\",\n    \"szumun2\",\n    \"1(disz) ma-na szah2\",\n    \"1(disz) sila3 ninda x [...]\",\n    \"1(disz) sila3 kasz x x x\",\n    \"x x x x x x x\"\n  ],\n  \"unplaced\": []\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 8.528946209233254
 }

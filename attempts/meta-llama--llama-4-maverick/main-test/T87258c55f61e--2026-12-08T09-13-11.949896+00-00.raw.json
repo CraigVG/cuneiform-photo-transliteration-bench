@@ -1,0 +1,13 @@
+{
+  "id": "T87258c55f61e",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "a1b6e03ae577cab2b224e645472e92ef9b8ca750a1d44296f25dac42cf4ca86c",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:13:11.949896+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n\n         \n{\"id\":\"gen-1796721192-mWkDKTKGo3xtJ8wLy4JT\",\"object\":\"chat.completion\",\"created\":1796721192,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1. [...] x [...] x [...]\\\",\\n    \\\"2. x x x x x x x x\\\",\\n    \\\"3. [...] x x x x x x x x\\\",\\n    \\\"4. x x x x x x x x x x\\\",\\n    \\\"5. x x x x x x x x x x\\\",\\n    \\\"6. x x x x x x x x x x\\\",\\n    \\\"7. x x x x x x x x x x\\\",\\n    \\\"8. x x x x x x x x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1. x x x x x x x x x x\\\",\\n    \\\"2. x x x x x x x x x x\\\",\\n    \\\"3. x x x x x x x x x x\\\",\\n    \\\"4. x x x x x x x x x x\\\",\\n    \\\"5. x x x x x x x x x x\\\",\\n    \\\"6. x x x x x x x x x x\\\",\\n    \\\"7. x x x x x x x x x x\\\",\\n    \\\"8. x x x x x x x x x [...]\\\"\\n  ],\\n  \\\"unplaced\\\": []\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4775,\"completion_tokens\":260,\"total_tokens\":5035,\"cost\":0.00191973,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00191973,\"upstream_inference_prompt_cost\":0.00165973,\"upstream_inference_completions_cost\":0.00026},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721192-mWkDKTKGo3xtJ8wLy4JT",
+  "parse_status": "parsed",
+  "note": null
+}

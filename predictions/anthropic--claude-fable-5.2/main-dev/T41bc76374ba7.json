@@ -3,11 +3,52 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "7f2451e679e241a8f932452c517d4ad3f6c373f4890c9dc61f6c08bfdd9153d4",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:32:46.987830+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.1436739582568407
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 2(disz)-sze3",
+      "ka i7-da a-sza3 la2-mah-ta",
+      "gu2 i7-da-sze3 gi ga6-ga2",
+      "1(u) gurusz u4 1(disz)-sze3",
+      "i7 sal4-la{ki}-ka gub-ba",
+      "1(u) 5(disz) gurusz u4 1(disz)-sze3",
+      "kab2-ku5 a-sza3 la2-mah-ka gub-ba",
+      "1(u) gurusz u4 2(disz)-sze3",
+      "a-sza3 la2-mah-ta e2-masz-sze3",
+      "sze ga6-ga2 u3 sze bala-a",
+      "ugula lugal-ku3-zu"
+    ],
+    "reverse": [
+      "kiszib3 lu2-{d}szara2 dumu ur-{gesz}gigir",
+      "x x",
+      "x x",
+      "iti e2-iti-6(disz)",
+      "mu {d}szu-{d}suen lugal-e na-ru2-a mah mu-du3"
+    ]
+  },
+  "cost_usd": 0.071528,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T07:53:34.055536+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/T41bc76374ba7--2026-12-08T07-53-34.055536+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716414-Xy4w6DFMNozfeikVNsXd",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3161,
+    "completion_tokens": 1156
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet sign by sign from the photographs, so the transliteration below is a low-confidence reconstruction. It is based on the visible layout (about eleven obverse lines, a seal space and closing date lines on the reverse) and on typical Ur III labour-receipt formulae. Treat the specific names, numerals and date as unverified.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 2(disz)-sze3\",\n    \"ka i7-da a-sza3 la2-mah-ta\",\n    \"gu2 i7-da-sze3 gi ga6-ga2\",\n    \"1(u) gurusz u4 1(disz)-sze3\",\n    \"i7 sal4-la{ki}-ka gub-ba\",\n    \"1(u) 5(disz) gurusz u4 1(disz)-sze3\",\n    \"kab2-ku5 a-sza3 la2-mah-ka gub-ba\",\n    \"1(u) gurusz u4 2(disz)-sze3\",\n    \"a-sza3 la2-mah-ta e2-masz-sze3\",\n    \"sze ga6-ga2 u3 sze bala-a\",\n    \"ugula lugal-ku3-zu\"\n  ],\n  \"reverse\": [\n    \"kiszib3 lu2-{d}szara2 dumu ur-{gesz}gigir\",\n    \"x x\",\n    \"x x\",\n    \"iti e2-iti-6(disz)\",\n    \"mu {d}szu-{d}suen lugal-e na-ru2-a mah mu-du3\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 16.729335957672447
 }

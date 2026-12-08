@@ -1,0 +1,60 @@
+{
+  "id": "T1b594cc45191",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "640bae05ee1a5d96f45e5962a0ca7733c4ae768e76e27daec2411d880ac028e8",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "a-na a-wi-il-{d}iszkur",
+      "qi2-bi2-ma",
+      "um-ma {d}suen-i-din-nam-ma",
+      "{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka",
+      "asz-szum sze-e-em sza ta-asz-pu-ra-am",
+      "a-na i-din-{d}suen",
+      "aq-bi-ma um-ma szu-u2-ma",
+      "sze-um i-na na-asz-pa-ki-im",
+      "u2-ul i-ba-asz-szi",
+      "i-na-an-na a-nu-um-ma",
+      "t,up-pi2 usz-ta-bi-la-ak-kum",
+      "ki-ma t,up-pi2 ta-am-ma-ru",
+      "1(u) gur sze a-na x x [...]"
+    ],
+    "reverse": [
+      "i-di-in-ma",
+      "ka-ni-ik-szu le-qe2",
+      "u3 asz-szum ku3-babbar sza x x",
+      "a-na ma-ah-ri-ia",
+      "szu-bi-lam",
+      "la tu-usz-ta-ha",
+      "ap-pu-tum la te-eg-gi",
+      "sze-a-am szu-a-ti",
+      "ar-hi-isz szu-bi-lam"
+    ]
+  },
+  "cost_usd": 0.092096,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:20.866081+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T1b594cc45191--2026-12-08T08-32-20.866081+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718740-iKTP89eEutHbbCW5wvWz",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 5902,
+    "completion_tokens": 1122
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet sign by sign with confidence from the photographs, so the transliteration below is largely a conjectural reconstruction, not a verified reading. The layout (about 13 lines on the obverse, about 9 on the reverse followed by blank space) suggests an Old Babylonian letter, and I have filled the lines with typical letter formulae on that assumption. Personal names, numerals and most of the wording are guesses.\n\n```json\n{\n  \"obverse\": [\n    \"a-na a-wi-il-{d}iszkur\",\n    \"qi2-bi2-ma\",\n    \"um-ma {d}suen-i-din-nam-ma\",\n    \"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\",\n    \"asz-szum sze-e-em sza ta-asz-pu-ra-am\",\n    \"a-na i-din-{d}suen\",\n    \"aq-bi-ma um-ma szu-u2-ma\",\n    \"sze-um i-na na-asz-pa-ki-im\",\n    \"u2-ul i-ba-asz-szi\",\n    \"i-na-an-na a-nu-um-ma\",\n    \"t,up-pi2 usz-ta-bi-la-ak-kum\",\n    \"ki-ma t,up-pi2 ta-am-ma-ru\",\n    \"1(u) gur sze a-na x x [...]\"\n  ],\n  \"reverse\": [\n    \"i-di-in-ma\",\n    \"ka-ni-ik-szu le-qe2\",\n    \"u3 asz-szum ku3-babbar sza x x\",\n    \"a-na ma-ah-ri-ia\",\n    \"szu-bi-lam\",\n    \"la tu-usz-ta-ha\",\n    \"ap-pu-tum la te-eg-gi\",\n    \"sze-a-am szu-a-ti\",\n    \"ar-hi-isz szu-bi-lam\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 15.656295457854867
+}

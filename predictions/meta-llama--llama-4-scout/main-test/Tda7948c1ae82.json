@@ -3,45 +3,44 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "3391f109736b49bb0bc620feae17f895305d1d912d7bf1a5d0294992a9b43d78",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "mu-sag ninnazi-im sag-ninnazi-im",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "u4 1(u) 1(bur3) e-sir2 [...]",
-      "1(bur3) [...]",
-      "1(bur3) [...]",
-      "1(bur3) [...]",
-      "1(bur3) [...]",
-      "1(bur3) [...]",
-      "1(bur3) [...]"
+      "uzu [...]",
+      "x x x [...]",
+      "[...] x x [...]",
+      "[...] x x [...]",
+      "[...] x x [...]"
     ],
     "reverse": [
-      "mu-sag ninnazi-im sag-ninnazi-im",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "u4 1(u) 1(bur3) e-sir2 [...]",
-      "1(bur3) [...]",
-      "1(bur3) [...]",
-      "1(bur3) [...]",
-      "1(bur3) [...]",
-      "1(bur3) [...]",
-      "1(bur3) [...]"
+      "[...]",
+      "[...]",
+      "[...]"
     ]
   },
-  "cost_usd": 0.0003173,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:59:26.666410+00:00",
-  "generation": "gen-1796713166-NVL6NOkcTecQR7uIjZaV",
+  "cost_usd": 0.0002657,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:20:36.105969+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/Tda7948c1ae82--2026-12-08T09-20-36.105969+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721636-HFiI96mP5hdrS7JzDcmf",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 240
+    "completion_tokens": 68
   },
   "finish_reason": "stop",
-  "raw_output": "```\n{\n  \"obverse\": [\n    \"mu-sag ninnazi-im sag-ninnazi-im\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"u4 1(u) 1(bur3) e-sir2 [...]\",\n    \"1(bur3) [...]\",\n    \"1(bur3) [...]\",\n    \"1(bur3) [...]\",\n    \"1(bur3) [...]\",\n    \"1(bur3) [...]\",\n    \"1(bur3) [...]\"\n  ],\n  \"reverse\": [\n    \"mu-sag ninnazi-im sag-ninnazi-im\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"u4 1(u) 1(bur3) e-sir2 [...]\",\n    \"1(bur3) [...]\",\n    \"1(bur3) [...]\",\n    \"1(bur3) [...]\",\n    \"1(bur3) [...]\",\n    \"1(bur3) [...]\",\n    \"1(bur3) [...]\"\n  ]\n}\n```",
-  "latency_s": 4.322895832825452
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"uzu [...]\",\n    \"x x x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x x [...]\"\n  ],\n  \"reverse\": [\n    \"[...]\",\n    \"[...]\",\n    \"[...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.0084635000675917
 }

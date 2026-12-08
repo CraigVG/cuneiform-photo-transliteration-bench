@@ -1,0 +1,55 @@
+{
+  "id": "Tdc1c90adab80",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "b98cce429fddcbc509562e2a7689c8a4fdb053dd948dfbda1ce2e406c7de66dd",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1/2 ma-na ku3-babbar sza2 {m}{d}ag-szesz-mesz-mu",
+      "a-szu2 sza2 {m}x-x-x a {m}x-x",
+      "ina muh-hi {m}{d}en-su a-szu2 sza2",
+      "{m}x-x-x a {m}x-x-x",
+      "ina {iti}x ku3-babbar a4 1/2 ma-na",
+      "ina sag-du-szu2 i-nam-din",
+      "x x x x x x",
+      "x x x x masz-ka-nu",
+      "[...] x x x"
+    ],
+    "reverse": [
+      "{lu2}mu-kin-nu {m}x-x-x",
+      "a-szu2 sza2 {m}x-x-x a {m}x-x",
+      "{m}{d}ag-x-x a-szu2 sza2 {m}x-x-x",
+      "a {m}x-x-x",
+      "u3 {lu2}umbisag {m}x-x-x a-szu2 sza2",
+      "{m}x-x-x unug{ki} {iti}x",
+      "u4 x-kam mu x-kam",
+      "{d}ag-i lugal tin-tir{ki}"
+    ]
+  },
+  "cost_usd": 0.064488,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:37:23.909313+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tdc1c90adab80--2026-12-08T08-37-23.909313+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719044-f5QwKZSsUr2oWJ1utdqt",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3531,
+    "completion_tokens": 906
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photograph: the signs are too worn and small at this resolution. The lines below are a reconstruction based on the usual shape of a Neo-Babylonian promissory note with witnesses, scribe and date, not a sign-by-sign reading. Line counts are approximate, and every name, numeral and date element should be treated as unverified.\n\n```json\n{\n  \"obverse\": [\n    \"1/2 ma-na ku3-babbar sza2 {m}{d}ag-szesz-mesz-mu\",\n    \"a-szu2 sza2 {m}x-x-x a {m}x-x\",\n    \"ina muh-hi {m}{d}en-su a-szu2 sza2\",\n    \"{m}x-x-x a {m}x-x-x\",\n    \"ina {iti}x ku3-babbar a4 1/2 ma-na\",\n    \"ina sag-du-szu2 i-nam-din\",\n    \"x x x x x x\",\n    \"x x x x masz-ka-nu\",\n    \"[...] x x x\"\n  ],\n  \"reverse\": [\n    \"{lu2}mu-kin-nu {m}x-x-x\",\n    \"a-szu2 sza2 {m}x-x-x a {m}x-x\",\n    \"{m}{d}ag-x-x a-szu2 sza2 {m}x-x-x\",\n    \"a {m}x-x-x\",\n    \"u3 {lu2}umbisag {m}x-x-x a-szu2 sza2\",\n    \"{m}x-x-x unug{ki} {iti}x\",\n    \"u4 x-kam mu x-kam\",\n    \"{d}ag-i lugal tin-tir{ki}\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.551724375225604
+}

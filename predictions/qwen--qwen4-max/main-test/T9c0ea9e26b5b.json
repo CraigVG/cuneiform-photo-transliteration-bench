@@ -1,0 +1,50 @@
+{
+  "id": "T9c0ea9e26b5b",
+  "system": "qwen/qwen4-max",
+  "input_hash": "94766273c43455e7988453d0446c16cfa2156eec6aa76ae7b69fcaff430e1667",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) lu2 x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x"
+    ],
+    "reverse": [
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x"
+    ]
+  },
+  "cost_usd": 0.016750875,
+  "reserved_usd": "1.79000520000",
+  "started_utc": "2026-12-08T09:29:49.602261+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/qwen--qwen4-max/main-test/T9c0ea9e26b5b--2026-12-08T09-29-49.602261+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.425,
+    "completion": 4.275,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796722189-3DyEeXkVt6I1meQH8o1X",
+  "served_model": "qwen/qwen4-max",
+  "usage": {
+    "prompt_tokens": 8662,
+    "completion_tokens": 1031
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) lu2 x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 17.671549709048122
+}

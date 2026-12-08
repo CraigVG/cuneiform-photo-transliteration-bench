@@ -1,0 +1,100 @@
+{
+  "protocol": "v1.2",
+  "route": "OpenRouter",
+  "probe_models": [
+    {
+      "model": "google/gemini-4-carbon",
+      "dev_screen": true,
+      "reason": "At least one valid nonempty reading in two probes"
+    },
+    {
+      "model": "google/gemini-4-neon",
+      "dev_screen": false,
+      "reason": "Neither probe returned a nonempty parseable reading; no demonstrated path to placement under the fixed protocol."
+    },
+    {
+      "model": "openai/gpt-6.2-astra",
+      "dev_screen": true,
+      "reason": "At least one valid nonempty reading in two probes"
+    },
+    {
+      "model": "anthropic/claude-fable-5.2",
+      "dev_screen": true,
+      "reason": "At least one valid nonempty reading in two probes"
+    },
+    {
+      "model": "google/gemini-4-hydrogen",
+      "dev_screen": false,
+      "reason": "Neither probe returned a nonempty parseable reading; no demonstrated path to placement under the fixed protocol."
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "dev_screen": true,
+      "reason": "At least one valid nonempty reading in two probes"
+    },
+    {
+      "model": "openai/gpt-6.2-sol",
+      "dev_screen": true,
+      "reason": "At least one valid nonempty reading in two probes"
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "dev_screen": true,
+      "reason": "At least one valid nonempty reading in two probes"
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "dev_screen": false,
+      "reason": "Neither probe returned a nonempty parseable reading; no demonstrated path to placement under the fixed protocol."
+    },
+    {
+      "model": "x-ai/grok-4.7",
+      "dev_screen": true,
+      "reason": "At least one valid nonempty reading in two probes"
+    },
+    {
+      "model": "qwen/qwen4-max",
+      "dev_screen": true,
+      "reason": "At least one valid nonempty reading in two probes"
+    },
+    {
+      "model": "moonshotai/kimi-k3.1-pro",
+      "dev_screen": true,
+      "reason": "At least one valid nonempty reading in two probes"
+    },
+    {
+      "model": "z-ai/glm-5.4",
+      "dev_screen": false,
+      "reason": "Neither probe returned a nonempty parseable reading; no demonstrated path to placement under the fixed protocol."
+    },
+    {
+      "model": "meta-llama/llama-4-maverick",
+      "dev_screen": true,
+      "reason": "At least one valid nonempty reading in two probes"
+    },
+    {
+      "model": "meta-llama/llama-4-scout",
+      "dev_screen": true,
+      "reason": "At least one valid nonempty reading in two probes"
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "dev_screen": false,
+      "reason": "Neither probe returned a nonempty parseable reading; no demonstrated path to placement under the fixed protocol."
+    }
+  ],
+  "dev_screen": [
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-astra",
+    "anthropic/claude-fable-5.2",
+    "anthropic/claude-opus-5.5",
+    "openai/gpt-6.2-sol",
+    "anthropic/claude-sonnet-5.5",
+    "x-ai/grok-4.7",
+    "qwen/qwen4-max",
+    "moonshotai/kimi-k3.1-pro",
+    "meta-llama/llama-4-maverick",
+    "meta-llama/llama-4-scout"
+  ],
+  "max_test_models": 8
+}

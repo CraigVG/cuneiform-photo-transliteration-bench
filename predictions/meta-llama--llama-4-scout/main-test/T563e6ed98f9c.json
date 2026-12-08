@@ -3,27 +3,48 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "ba14c25e9e0c94bcf39309383e3bd9d9b10f2bc3707c85d66197eeb9f04a4453",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "dingir-en-me-li2-as",
-      "en-me-li2-as dingir-en-me-li2-as",
-      "lu2 saĝ-ḫal2-la2 šu i3-e3",
-      "iti še-eri-zi u4 1-kam",
-      "mu us-sa giš-gim u4 1-kam",
-      "[...]"
+      "e 2(dumu)-asz-szur ur- d[...] [...]",
+      "[...] x [...] x [...]",
+      "[...] x [...] x [...]",
+      "[...] x [...] x [...]",
+      "[...] x [...] x [...]",
+      "[...] x [...] x [...]"
+    ],
+    "reverse": [
+      "[...] x [...] x [...]",
+      "[...] x [...] x [...]",
+      "[...] x [...] x [...]",
+      "[...] x [...] x [...]",
+      "[...] x [...] x [...]",
+      "[...] x [...] x [...]"
     ]
   },
-  "cost_usd": 0.0005054,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:50.513518+00:00",
-  "generation": "gen-1796713130-BYuNCh6pwWNIi9SRKqIM",
+  "cost_usd": 0.0005195,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:43.145664+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T563e6ed98f9c--2026-12-08T09-18-43.145664+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721523-a7aWwfEBHCZtBGWLcyXZ",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 4775,
-    "completion_tokens": 93
+    "completion_tokens": 140
   },
   "finish_reason": "stop",
-  "raw_output": "```\n{\n  \"obverse\": [\n    \"dingir-en-me-li2-as\",\n    \"en-me-li2-as dingir-en-me-li2-as\",\n    \"lu2 saĝ-ḫal2-la2 šu i3-e3\",\n    \"iti še-eri-zi u4 1-kam\",\n    \"mu us-sa giš-gim u4 1-kam\",\n    \"[...]\"\n  ]\n}\n```",
-  "latency_s": 2.1268647499382496
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"e 2(dumu)-aš-šur ur- d[...] [...]\",\n    \"[...] x [...] x [...]\",\n    \"[...] x [...] x [...]\",\n    \"[...] x [...] x [...]\",\n    \"[...] x [...] x [...]\",\n    \"[...] x [...] x [...]\"\n  ],\n  \"reverse\": [\n    \"[...] x [...] x [...]\",\n    \"[...] x [...] x [...]\",\n    \"[...] x [...] x [...]\",\n    \"[...] x [...] x [...]\",\n    \"[...] x [...] x [...]\",\n    \"[...] x [...] x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.0454980828799307
 }

@@ -1,0 +1,13 @@
+{
+  "id": "T927146e90b04",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "eb1a98b0d87492893fdd477cd2f5f6ed13cedc57fec208ca648086f86f63f1c7",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T08:29:29.414078+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796718569-SGCAzO9PWOwZhpwPXTOJ\",\"object\":\"chat.completion\",\"created\":1796718569,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"mu-sar-ru-um\\\",\\n    \\\"i-na ba-šarr-ra\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[EN: 1 (barig) 4 (ban2) 3 (sze) 1 (gin2) x [x] zaba3 [...]\\\",\\n    \\\"[x] x [...]\\\",\\n    \\\"[x] x [...]\\\",\\n    \\\"[...]\\\"\\n  ],\\n  \\\"reverse\\\": []\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4775,\"completion_tokens\":112,\"total_tokens\":4887,\"cost\":0.0005111,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0005111,\"upstream_inference_prompt_cost\":0.0004775,\"upstream_inference_completions_cost\":0.0000336},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796718569-SGCAzO9PWOwZhpwPXTOJ",
+  "parse_status": "parsed",
+  "note": null
+}

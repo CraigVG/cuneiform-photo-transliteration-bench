@@ -1,0 +1,44 @@
+{
+  "id": "Tdfe789c5b8ca",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "b824bfbfde0c6cae5c2d85adc207e290ff4b1674d8b57592b94ea9aae2c565ea",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 3(disz) gurusz u4 1(disz)-sze3",
+      "sze bala-a ki-su7",
+      "a-sza3 la2-mah gub-ba",
+      "ugula lu2-dingir-ra"
+    ],
+    "reverse": [
+      "kiszib3 x x x",
+      "mu en {d}nanna kar-zi-da ba-hun"
+    ]
+  },
+  "cost_usd": 0.149928,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:32:06.551084+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tdfe789c5b8ca--2026-12-08T08-32-06.551084+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718726-IOofyjEDPVwtzYA8nIRd",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11381,
+    "completion_tokens": 1472
+  },
+  "finish_reason": "stop",
+  "raw_output": "This is a best-effort reading of a small Ur III-style administrative tablet. The signs are worn and I could not read most of them with confidence. The numeral and \"guruš\" in the first line are the firmest part; the rest of the obverse and both reverse lines are largely conjectural, restored from common formulae of this text type. The reverse carries a seal impression above two lines of text.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) 3(diš) guruš u4 1(diš)-še3\",\n    \"še bala-a ki-su7\",\n    \"a-ša3 la2-mah gub-ba\",\n    \"ugula lu2-dingir-ra\"\n  ],\n  \"reverse\": [\n    \"kišib3 x x x\",\n    \"mu en {d}nanna kar-zi-da ba-hun\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 21.81466787494719
+}

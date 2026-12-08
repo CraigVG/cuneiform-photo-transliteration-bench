@@ -3,11 +3,53 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "94212bef5396e2fb495e823689a78b4bd30b557c0909bf04910fe78462cf368e",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:35:24.237182+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.13151062466204166
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x ZU2.LUM.MA sza2 {m}x x",
+      "A-szu2 sza2 {m}x x [...] x x",
+      "ina UGU {m}x x [...] x",
+      "A-szu2 sza2 {m}x [...] x x",
+      "x x x [...] x x",
+      "ina {iti}x [...] x x",
+      "x x x [...] x",
+      "x x [...] x x",
+      "i-nam-din x [...]",
+      "{lu2}mu-kin-nu {m}x x x",
+      "A-szu2 sza2 {m}x x x x"
+    ],
+    "reverse": [
+      "[...] x x [...]",
+      "[...] x x x [...]",
+      "[...] x x [...]",
+      "[...]",
+      "[...] x [...]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.06424,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T08:06:36.138528+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/Tbdf13b00c74b--2026-12-08T08-06-36.138528+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796717196-PQCYt0J8Wc2J4ngGIMew",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3605,
+    "completion_tokens": 885
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"x x x ZU2.LUM.MA ša2 {m}x x\",\n    \"A-šu2 ša2 {m}x x [...] x x\",\n    \"ina UGU {m}x x [...] x\",\n    \"A-šu2 ša2 {m}x [...] x x\",\n    \"x x x [...] x x\",\n    \"ina {iti}x [...] x x\",\n    \"x x x [...] x\",\n    \"x x [...] x x\",\n    \"i-nam-din x [...]\",\n    \"{lu2}mu-kin-nu {m}x x x\",\n    \"A-šu2 ša2 {m}x x x x\"\n  ],\n  \"reverse\": [\n    \"[...] x x [...]\",\n    \"[...] x x x [...]\",\n    \"[...] x x [...]\",\n    \"[...]\",\n    \"[...] x [...]\",\n    \"[...]\"\n  ]\n}\n```\n\nThis reading is largely tentative. The surface is abraded and the signs are too small in the photographs to read with confidence. The obverse appears to be a Neo-Babylonian promissory note, and its overall shape (a commodity owed, patronymics, a due month, witnesses) is inferred from that format rather than read sign by sign. The reverse is almost entirely effaced.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.852160457987338
 }

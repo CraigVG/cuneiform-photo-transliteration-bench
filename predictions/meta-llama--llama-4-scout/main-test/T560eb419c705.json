@@ -3,19 +3,48 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "c2c3f00ebeffe236df9250dba08a9af2c41fb750a6845ca2d41b394de49c8ed5",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "invalid",
-  "lines": {},
-  "cost_usd": 0.0005036,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:49.301456+00:00",
-  "generation": "gen-1796713129-38hYrFLPVMp71iN1i3LD",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "e2 u4 1(ikkar) [...]",
+      "[...] u4 [...]",
+      "[...] u4 [...]",
+      "[...] u4 [...]",
+      "[...] u4 [...]",
+      "[...]"
+    ],
+    "reverse": [
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...] x [...]",
+      "[...]"
+    ]
+  },
+  "cost_usd": 0.0005099,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:41.254068+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T560eb419c705--2026-12-08T09-18-41.254068+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721521-E6kU022A8imQOqzazMxd",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 4775,
-    "completion_tokens": 87
+    "completion_tokens": 108
   },
   "finish_reason": "stop",
-  "raw_output": "{\n  \"obverse\": [\n    \"e2 u4 1(ik) 1(u) 6(barig) 2(ban2) 1/2 sila3 gesztin\",\n    \"[x x x] x x x x x x x x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"unplaced\": [\n      \"[...]\"\n    ]\n  ]\n}",
-  "note": "Refusal, malformed, or missing JSON face arrays",
-  "latency_s": 2.18730254098773
+  "raw_output": "{\n  \"obverse\": [\n    \"e2 u4 1(ikkar) [...]\",\n    \"[...] u4 [...]\",\n    \"[...] u4 [...]\",\n    \"[...] u4 [...]\",\n    \"[...] u4 [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] \"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 1.8296131249517202
 }

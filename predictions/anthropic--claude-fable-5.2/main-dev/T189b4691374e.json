@@ -3,17 +3,46 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "a3ae120d7d38e115b05e05c04aab3b7d549752e8701e67d8b4060279a18ff9c9",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "invalid",
-  "lines": {},
-  "cost_usd": 0.068536,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:30:00.321727+00:00",
-  "generation": "gen-1796711401-tFDjzOHBltYIuqKzrjmO",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) gin2 ku3-babbar",
+      "masz2 {d}utu u2-s,a-ab",
+      "ki {d}suen-x-x",
+      "{disz}x-x-i3-li2-szu",
+      "szu ba-an-ti"
+    ],
+    "reverse": [
+      "u4 buru14-sze3 i3-la2-e",
+      "igi x-x-{d}utu",
+      "igi a-hu-wa-qar",
+      "igi i3-li2-x-x",
+      "iti x mu x [...]"
+    ]
+  },
+  "cost_usd": 0.068456,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T07:37:06.355289+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/T189b4691374e--2026-12-08T07-37-06.355289+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715426-6fMoKl5dXaJEkzCMgKvW",
   "served_model": "anthropic/claude-fable-5.2",
   "usage": {
     "prompt_tokens": 4197,
-    "completion_tokens": 874
+    "completion_tokens": 872
   },
-  "note": "Refusal, malformed, or missing JSON face arrays",
-  "latency_s": 15.072523707989603
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photographs, so the transliteration below is a tentative reconstruction, not a secure reading. The layout (five lines on each face, with three reverse lines that appear to open with the witness marker \"igi\") suggests a short Old Babylonian loan record, and I have filled in the standard formula on that basis. Personal names and the date are left as unread or lost.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) gin2 ku3-babbar\",\n    \"masz2 {d}utu u2-s,a-ab\",\n    \"ki {d}suen-x-x\",\n    \"{disz}x-x-i3-li2-szu\",\n    \"szu ba-an-ti\"\n  ],\n  \"reverse\": [\n    \"u4 buru14-sze3 i3-la2-e\",\n    \"igi x-x-{d}utu\",\n    \"igi a-hu-wa-qar\",\n    \"igi i3-li2-x-x\",\n    \"iti x mu x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.963755416683853
 }

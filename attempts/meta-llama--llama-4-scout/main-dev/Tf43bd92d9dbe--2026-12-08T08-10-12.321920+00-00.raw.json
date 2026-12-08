@@ -1,0 +1,13 @@
+{
+  "id": "Tf43bd92d9dbe",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "617f101765120a76f0ebae2c1171a9cff08ec46bb41352833daa5dbf18b2e247",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T08:10:12.321920+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796717412-y4rIxA4VmcSpG7rw6qZW\",\"object\":\"chat.completion\",\"created\":1796717412,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```\\n{\\n  \\\"obverse\\\": [\\n    \\\"mu en-me-li-li en-den-ki-bi\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"ki ba-ug7 ki ba-ug7\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":2598,\"completion_tokens\":46,\"total_tokens\":2644,\"cost\":0.0002736,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0002736,\"upstream_inference_prompt_cost\":0.0002598,\"upstream_inference_completions_cost\":0.0000138},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796717412-y4rIxA4VmcSpG7rw6qZW",
+  "parse_status": "parsed",
+  "note": null
+}

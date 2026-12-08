@@ -1,0 +1,13 @@
+{
+  "id": "Tab4206d31045",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "3ea73997b461167507e1c44a91ec0717e83ca98e082d61c37b133ded853a819c",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:14:43.001386+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796721283-8ZwtGvinedFzlmcrKMHK\",\"object\":\"chat.completion\",\"created\":1796721283,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) 1/2(disz) sila3 sze gur lugal\\\",\\n    \\\"sza3-bi-ta\\\",\\n    \\\"1(disz) sila3 sze gur\\\",\\n    \\\"nig2-gal2-la i3-dub-ta\\\",\\n    \\\"ba-zi\\\",\\n    \\\"nig2-ka9 ak\\\",\\n    \\\"szu-nigin2 1(disz) 1/2(disz) sila3 sze gur lugal\\\",\\n    \\\"szu-nigin2 1(disz) sila3 sze gur\\\",\\n    \\\"zi-ga-am3\\\",\\n    \\\"nig2-ka9 ak\\\",\\n    \\\"1(u) 4(disz) 1/2(disz) sila3 sze gur lugal\\\",\\n    \\\"sza3-bi-ta\\\",\\n    \\\"1(u) 2(disz) 1/2(disz) sila3 sze gur lugal\\\",\\n    \\\"nig2-gal2-la i3-dub-ta\\\",\\n    \\\"ba-zi\\\",\\n    \\\"nig2-ka9 ak\\\",\\n    \\\"szu-nigin2 1(u) 4(disz) 1/2(disz) sila3 sze gur lugal\\\",\\n    \\\"szu-nigin2 1(u) 2(disz) 1/2(disz) sila3 sze gur lugal\\\",\\n    \\\"zi-ga-am3\\\",\\n    \\\"nig2-ka9 ak\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(u) gin2 ku3-babbar\\\",\\n    \\\"nig2-gal2-la i3-dub-ta\\\",\\n    \\\"ba-zi\\\",\\n    \\\"nig2-ka9 ak\\\",\\n    \\\"szu-nigin2 1(u) gin2 ku3-babbar\\\",\\n    \\\"zi-ga-am3\\\",\\n    \\\"nig2-ka9 ak\\\",\\n    \\\"la2-ia3 1(disz) ma-na 5(disz) gin2 ku3-babbar\\\",\\n    \\\"nig2-ka9 ak\\\",\\n    \\\"[...]\\\",\\n    \\\"[...]\\\",\\n    \\\"[...]\\\",\\n    \\\"[...]\\\"\\n  ],\\n  \\\"unplaced\\\": []\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7097,\"completion_tokens\":435,\"total_tokens\":7532,\"cost\":0.00290743,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00290743,\"upstream_inference_prompt_cost\":0.00247243,\"upstream_inference_completions_cost\":0.000435},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721283-8ZwtGvinedFzlmcrKMHK",
+  "parse_status": "parsed",
+  "note": null
+}

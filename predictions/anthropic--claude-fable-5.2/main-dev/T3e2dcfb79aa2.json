@@ -3,11 +3,66 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "978efb8c220155e6e423ea799df2be8c83792511083dd9e3160aeb84364d0536",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:32:13.778597+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.5273968330584466
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] gurusz u4 1(disz)-sze3",
+      "gi zi-ga a-sza3 la2-mah",
+      "1(u) 5(disz) gurusz u4 1(disz)-sze3",
+      "a-sza3 a-u2-da",
+      "1(u) gurusz u4 1(disz)-sze3",
+      "u2 ku5-a a-sza3 la2-tur",
+      "2(u) gurusz u4 1(disz)-sze3",
+      "ki-su7 a-sza3 la2-mah gub-ba",
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "sze bala-a ki-su7 gu-la",
+      "1(u) gurusz u4 1(disz)-sze3",
+      "e sa-dur2-ra a-sza3 muru13",
+      "1(u) 5(disz) gurusz u4 1(disz)-sze3",
+      "i7 sal4-la{ki} gub-ba"
+    ],
+    "reverse": [
+      "1(u) gurusz u4 2(disz)-sze3",
+      "ka i7-da-ta gub-ba",
+      "2(u) gurusz u4 1(disz)-sze3",
+      "kab2-ku5 a-sza3 la2-mah gub-ba",
+      "1(u) 5(disz) gurusz u4 1(disz)-sze3",
+      "sahar zi-ga i7 x",
+      "1(u) gurusz u4 1(disz)-sze3",
+      "a-da gub-ba a-sza3 x",
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "gi-zi ga6-ga2",
+      "e2-masz-ta gurum2 ak",
+      "x [...]",
+      "ugula lugal-ku3-zu",
+      "kiszib3 lugal-e2-mah-e",
+      "iti [...]",
+      "mu en {d}nanna masz-e i3-pa3"
+    ]
+  },
+  "cost_usd": 0.150888,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T07:52:24.837643+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/T3e2dcfb79aa2--2026-12-08T07-52-24.837643+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716345-Zq2AreVPrt99tor19w8Q",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 10271,
+    "completion_tokens": 1718
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet's signs with confidence from the photographs, so the transcription below is a tentative reconstruction, not a verified reading. The layout suggests an Ur III administrative account, probably a labour record, with numerals at the left and entries at the right. The specific signs, names and numbers are my best guess at a text of that type and should be checked against the tablet.\n\n```json\n{\n  \"obverse\": [\n    \"[...] gurusz u4 1(disz)-sze3\",\n    \"gi zi-ga a-sza3 la2-mah\",\n    \"1(u) 5(disz) gurusz u4 1(disz)-sze3\",\n    \"a-sza3 a-u2-da\",\n    \"1(u) gurusz u4 1(disz)-sze3\",\n    \"u2 ku5-a a-sza3 la2-tur\",\n    \"2(u) gurusz u4 1(disz)-sze3\",\n    \"ki-su7 a-sza3 la2-mah gub-ba\",\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"sze bala-a ki-su7 gu-la\",\n    \"1(u) gurusz u4 1(disz)-sze3\",\n    \"e sa-dur2-ra a-sza3 muru13\",\n    \"1(u) 5(disz) gurusz u4 1(disz)-sze3\",\n    \"i7 sal4-la{ki} gub-ba\"\n  ],\n  \"reverse\": [\n    \"1(u) gurusz u4 2(disz)-sze3\",\n    \"ka i7-da-ta gub-ba\",\n    \"2(u) gurusz u4 1(disz)-sze3\",\n    \"kab2-ku5 a-sza3 la2-mah gub-ba\",\n    \"1(u) 5(disz) gurusz u4 1(disz)-sze3\",\n    \"sahar zi-ga i7 x\",\n    \"1(u) gurusz u4 1(disz)-sze3\",\n    \"a-da gub-ba a-sza3 x\",\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"gi-zi ga6-ga2\",\n    \"e2-masz-ta gurum2 ak\",\n    \"x [...]\",\n    \"ugula lugal-ku3-zu\",\n    \"kiszib3 lugal-e2-mah-e\",\n    \"iti [...]\",\n    \"mu en {d}nanna masz-e i3-pa3\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 24.57744454080239
 }

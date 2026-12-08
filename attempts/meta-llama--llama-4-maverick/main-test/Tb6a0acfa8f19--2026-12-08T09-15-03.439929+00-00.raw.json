@@ -1,0 +1,13 @@
+{
+  "id": "Tb6a0acfa8f19",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "c7aa3214c83e1efa9c7b29581f8e1ead2ace322b2cc9af6b09e8f503adc5173b",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:15:03.439929+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796721303-Gah0SS99V0PvaNSF3gR2\",\"object\":\"chat.completion\",\"created\":1796721303,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 1(disz) sila gurusz [...]\\\",\\n    \\\"1(u) 1(disz) sila gurusz x [...]\\\",\\n    \\\"1(u) 1(disz) sila gurusz x [...]\\\",\\n    \\\"1(u) 1(disz) sila gurusz x [...]\\\",\\n    \\\"1(u) 1(disz) sila gurusz x [...]\\\",\\n    \\\"1(u) 1(disz) sila gurusz x [...]\\\",\\n    \\\"[...]\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(u) 1(disz) sila gurusz x [...]\\\",\\n    \\\"1(u) 1(disz) sila gurusz x [...]\\\",\\n    \\\"1(u) 1(disz) sila gurusz x [...]\\\",\\n    \\\"1(u) 1(disz) sila gurusz x [...]\\\",\\n    \\\"1(u) 1(disz) sila gurusz x [...]\\\",\\n    \\\"[...]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7242,\"completion_tokens\":205,\"total_tokens\":7447,\"cost\":0.00272818,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00272818,\"upstream_inference_prompt_cost\":0.00252318,\"upstream_inference_completions_cost\":0.000205},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721303-Gah0SS99V0PvaNSF3gR2",
+  "parse_status": "parsed",
+  "note": null
+}

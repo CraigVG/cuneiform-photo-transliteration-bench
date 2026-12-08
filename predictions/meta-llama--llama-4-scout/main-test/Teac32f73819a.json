@@ -6,8 +6,10 @@
   "status": "rejected",
   "lines": {},
   "cost_usd": 0,
-  "reserved_usd": "0.32931840",
-  "started_utc": "2026-12-08T07:10:48.781255+00:00",
+  "reserved_usd": "0.19752960",
+  "started_utc": "2026-12-08T09:37:10.400284+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/Teac32f73819a--2026-12-08T09-37-10.400284+00-00.raw.json",
   "price_ceiling": {
     "prompt": 0.15,
     "completion": 0.45,
@@ -16,5 +18,5 @@
   },
   "note": "HTTP 404",
   "api_error_message": "No endpoints found that satisfy the max price for this request",
-  "latency_s": 3.9533664998598397
+  "latency_s": 3.6543156658299267
 }

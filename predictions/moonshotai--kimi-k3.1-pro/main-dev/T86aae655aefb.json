@@ -7,7 +7,16 @@
   "lines": {},
   "cost_usd": 0,
   "reserved_usd": "0.281878528",
-  "started_utc": "2026-12-08T06:34:54.859059+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.2745535420253873
+  "started_utc": "2026-12-08T08:30:36.847163+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/moonshotai--kimi-k3.1-pro/main-dev/T86aae655aefb--2026-12-08T08-30-36.847163+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.253,
+    "completion": 8.1,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "note": "HTTP 429",
+  "api_error_message": "Provider returned error",
+  "latency_s": 0.41564837470650673
 }

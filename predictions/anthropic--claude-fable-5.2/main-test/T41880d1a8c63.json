@@ -1,0 +1,45 @@
+{
+  "id": "T41880d1a8c63",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "03e9fe643ec07164a402a5b6dd5951af58583470b796174b047a0e8969cf2542",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) udu-nita2 x x",
+      "x x x x",
+      "ki x x x",
+      "szu ti-a x x"
+    ],
+    "reverse": [
+      "iti x x u4 x-kam",
+      "mu x x x x",
+      "x x x x"
+    ]
+  },
+  "cost_usd": 0.057912,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:34:26.363335+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T41880d1a8c63--2026-12-08T08-34-26.363335+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718866-pMZ7Z4rJ7BHtoD5o6VJB",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4419,
+    "completion_tokens": 564
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) udu-nita2 x x\",\n    \"x x x x\",\n    \"ki x x x\",\n    \"szu ti-a x x\"\n  ],\n  \"reverse\": [\n    \"iti x x u4 x-kam\",\n    \"mu x x x x\",\n    \"x x x x\"\n  ]\n}\n```\n\nThis reading is largely tentative: the surface is too worn in the photograph for most signs to be identified. The line counts (four on the obverse, three on the reverse after a blank space) are what I can see. The few signs given are guesses from the tablet's format, a small receipt-type text ending in a date; they are not clear readings.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 9.926831042394042
+}

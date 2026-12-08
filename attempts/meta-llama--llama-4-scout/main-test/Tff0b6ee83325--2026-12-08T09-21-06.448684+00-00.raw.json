@@ -1,0 +1,13 @@
+{
+  "id": "Tff0b6ee83325",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "3adaa8b872d04d5f5e8a59cbaeea6d0479fcaf125e782d518ce052757c0dbfc5",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:21:06.448684+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796721666-e3WgP3KGr9GFbICDIgmm\",\"object\":\"chat.completion\",\"created\":1796721666,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"ri-ib-ni-su 1(u) 1(barig) 3(ban2) 1/2(ban2) 1/4(ban2)\\\",\\n    \\\"kaspu 1/2 1/4 1/8 1/8 1/8 1/8\\\",\\n    \\\"[...] x x x x x x\\\",\\n    \\\"x 1/2 sila3 1/2 1/4 1/4 1/4 1/4 1/4\\\",\\n    \\\"i-gi 1(u) 1/2(u) 1/2(barig) 1(ban2) 1/2(ban2) 1/4(ban2)\\\",\\n    \\\"i-gi 2(u) 1/2(u) 1/2(barig) 1(ban2) 1/2(ban2) 1/4(ban2)\\\",\\n    \\\"3(u) 1/2(u) 1/2(barig) 2(ban2) 1/2(ban2) 1/4(ban2)\\\",\\n    \\\"3(u) 1/2(u) 1/2(barig) 2(ban2) 1/2(ban2) 1/4(ban2)\\\",\\n    \\\"3(u) 1/2(u) 1/2(barig) 1(ban2) 1/2(ban2) 1/4(ban2)\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"x x x x x x\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"x x x x x x\\\",\\n    \\\"x x 1/2(barig) 1(ban2) 1/2(ban2) 1/4(ban2)\\\",\\n    \\\"x 3(ban2) 1/2(ban2) 1/4(ban2) [...]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4775,\"completion_tokens\":454,\"total_tokens\":5229,\"cost\":0.0006137,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0006137,\"upstream_inference_prompt_cost\":0.0004775,\"upstream_inference_completions_cost\":0.0001362},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721666-e3WgP3KGr9GFbICDIgmm",
+  "parse_status": "parsed",
+  "note": null
+}

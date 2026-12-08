@@ -1,0 +1,48 @@
+{
+  "id": "T9518fa8b30f9",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "26886f729b0e62bfbdbc4d760908d22baf337e21de145b6480d22d359220eee4",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "2(disz) gurusz u4 1(disz)-sze3",
+      "ki-su7 x x gub-ba",
+      "x x x",
+      "ki a-kal-la-ta",
+      "ugula x x"
+    ],
+    "reverse": [
+      "kiszib3 x x",
+      "x x x x",
+      "x x x",
+      "iti sze-sag11-ku5",
+      "mu x x x ba-hul"
+    ]
+  },
+  "cost_usd": 0.1416,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:42.182072+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T9518fa8b30f9--2026-12-08T08-31-42.182072+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718702-BuVXZ9TDFV4UcaY3XaDP",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11455,
+    "completion_tokens": 1249
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"2(disz) gurusz u4 1(disz)-sze3\",\n    \"ki-su7 x x gub-ba\",\n    \"x x x\",\n    \"ki a-kal-la-ta\",\n    \"ugula x x\"\n  ],\n  \"reverse\": [\n    \"kiszib3 x x\",\n    \"x x x x\",\n    \"x x x\",\n    \"iti sze-sag11-ku5\",\n    \"mu x x x ba-hul\"\n  ]\n}\n```\n\nThis is a tentative reading: the tablet looks like a small Ur III administrative record, but most signs are not clear enough in the photographs to read with confidence. The numeral 2(disz) at the start of the obverse, the month name on the reverse and the \"mu … ba-hul\" year formula are the parts I am most sure of. The rest of the obverse follows the usual pattern of a worker text and is partly guessed. Signs marked x are ones I could not read.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 18.55101420916617
+}

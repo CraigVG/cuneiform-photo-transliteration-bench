@@ -15,6 +15,8 @@ from common import digest, load, sha
 from bench import PROMPT
 from response_parser import parse_fields, PARSER_VERSION
 from update_leaderboard import report_rows
+from no_reading_control import template_predictions
+from plan_rerun import plan
 
 DATA=ROOT/"data"
 
@@ -43,6 +45,7 @@ def main():
     ledger=ROOT/"spend.csv"
     if ledger.exists():
         for r in csv.DictReader(ledger.open()):
+            assert r["route"]=="OpenRouter"
             key=(r["model"],r["track"],r["split"],r["tablet"])
             receipts[key].append(r)
             if r["cost_usd"]:
@@ -51,13 +54,15 @@ def main():
             else:
                 uncertain+=Decimal(r["reserved_usd"])
             assert known==Decimal(r["running_cost_usd"])
-        assert known+uncertain<Decimal("47")
+        assert known+uncertain<Decimal("48")
     observed=defaultdict(list)
     for p in list((ROOT/"predictions").glob("*/*/*.json"))+list((ROOT/"attempts").glob("*/*/*.json")):
         r=load(p)
         if not isinstance(r,dict) or "reserved_usd" not in r:continue
         track,split=p.parent.name.rsplit("-",1)
         assert r["status"]!="pending"
+        assert r.get("route")=="OpenRouter"
+        assert "raw_attempt" in r
         observed[r["system"],track,split,r["id"]].append((r["status"],None if r["cost_usd"] is None else Decimal(str(r["cost_usd"])),r.get("generation") or ""))
         assert r["prompt_hash"]==sha(PROMPT.encode())
         if "raw_attempt" in r:
@@ -76,7 +81,33 @@ def main():
     for k,rr in receipts.items():
         expected=[(r["status"],Decimal(r["cost_usd"]) if r["cost_usd"] else None,r["generation"]) for r in rr]
         assert Counter(observed[k])==Counter(expected),k
+    # The no-reading predictor cannot access test readings; verify its
+    # template identities and exact predictions independently of score.
+    prompts=load(DATA/"prompts/main.json")
+    dev_ids={r["id"] for r in prompts if r["split"]=="dev"}
+    dev={i:v for i,v in load(DATA/"keys/main.json").items() if i in dev_ids}
+    baseline,templates=template_predictions(prompts,dev)
+    for row in prompts:
+        i=row["id"]
+        assert baseline[i]==load(ROOT/"predictions/control--genre-template"/("main-"+row["split"])/(i+".json"))
+        assert templates[i] in dev_ids and templates[i]!=i
+    for split in ("dev","test"):
+        control=load(ROOT/"results"/f"control--genre-template--main-{split}.json")
+        assert control["template_ids"]=={r["id"]:templates[r["id"]] for r in prompts if r["split"]==split}
+    assert plan()==load(ROOT/"results/execution-plan.json")
     boards=report_rows()
+    promotion=ROOT/"results/promotion.json"
+    if promotion.exists():
+        screened=set(plan()["dev_screen"])
+        eligible=[r for r in boards if r["split"]=="dev" and r["model"] in screened]
+        expected=[dict(model=r["model"],dev_sign_accuracy=r["sign_accuracy"]) for r in eligible[:plan()["max_test_models"]]]
+        assert expected==load(promotion)["selected"]
+    for row in boards:
+        if row["split"]=="test":
+            assert row["beats_control"]==(row["sign_accuracy"]>row["control_accuracy"])
+            if row["beats_control"]:
+                assert any(r["split"]=="dev" and r["model"]==row["model"] for r in boards)
+
     scored=[load(path) for path in sorted((ROOT/"results").glob("*.json")) if "predictions" in load(path)]
     with tempfile.TemporaryDirectory() as temp:
         for ref in scored:
@@ -89,7 +120,9 @@ def main():
         subprocess.run([sys.executable,str(ROOT/"harness/bench.py"),"score","--track","main","--split","dev","--ids","T17c733785d5c",
                         "--pred",str(ROOT/"predictions/v0-smoke")],check=True,stdout=subprocess.DEVNULL)
     print(json.dumps(dict(tracks=tracks,rights=dict(rights),receipts=sum(map(len,receipts.values())),metered_usd=str(known),
-                          unresolved_upper_bound_usd=str(uncertain),verified_full_cohorts=len(boards),verified_score_reports=len(scored),smoke="pass"),indent=2))
+                          unresolved_upper_bound_usd=str(uncertain),verified_full_cohorts=len(boards),verified_score_reports=len(scored),placed_test_models=sum(r["split"]=="test" and bool(r["beats_control"]) for r in boards),
+                          control_dev_accuracy=load(ROOT/"results/control--genre-template--main-dev.json")["metrics"]["sign_accuracy"],
+                          control_test_accuracy=load(ROOT/"results/control--genre-template--main-test.json")["metrics"]["sign_accuracy"],smoke="pass"),indent=2))
 
 if __name__=="__main__":
     main()

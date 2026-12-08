@@ -3,31 +3,20 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "0260a9ae7a46dd50428bc34afd0178e172c07f8aff00bec08a2331327527adf8",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
-  "lines": {
-    "obverse": [
-      "1(disz) sila3 kasz#",
-      "1(disz) sila3 ninda#",
-      "1(disz) gin2 kasz#",
-      "1(disz) gin2 ninda#",
-      "szu-nigin2 2(disz) sila3 kasz#",
-      "szu-nigin2 2(disz) sila3 ninda#"
-    ],
-    "reverse": [
-      "u4 2(disz)-kam",
-      "iti sze-sag11-ku5",
-      "mu en-mah-gal-an-na en {d}utu ba-hun"
-    ]
-  },
-  "cost_usd": 0.00104278,
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:45:39.583705+00:00",
-  "generation": "gen-1796712339-uGZBM2H7vzqZ2k69LDEW",
-  "served_model": "meta-llama/llama-4-maverick",
-  "usage": {
-    "prompt_tokens": 2598,
-    "completion_tokens": 145
+  "started_utc": "2026-12-08T09:10:36.937312+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-test/T2e73e5b92947--2026-12-08T09-10-36.937312+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
   },
-  "finish_reason": "stop",
-  "latency_s": 3.38875687494874
+  "note": "HTTP 429",
+  "api_error_message": "Provider returned error",
+  "latency_s": 0.36784949991852045
 }

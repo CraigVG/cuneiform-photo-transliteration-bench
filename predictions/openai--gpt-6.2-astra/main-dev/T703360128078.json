@@ -3,11 +3,44 @@
   "system": "openai/gpt-6.2-astra",
   "input_hash": "819da5c00e2fb4b8108c8530bba1296051d1c797329d9fcabd8148a59e8c601e",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.58192",
-  "started_utc": "2026-12-08T06:34:06.469543+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.23595383297652006
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "3(asz) x x",
+      "ki x x-ta",
+      "x x x",
+      "x x x x"
+    ],
+    "reverse": [
+      "x x x",
+      "mu x x",
+      "x x x",
+      "ba-x"
+    ]
+  },
+  "cost_usd": 0.076564,
+  "reserved_usd": "21.12288",
+  "started_utc": "2026-12-08T08:14:13.373997+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/openai--gpt-6.2-astra/main-dev/T703360128078--2026-12-08T08-14-13.373997+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796717653-3WRiXfwilEr3UPj2FL29",
+  "served_model": "openai/gpt-6.2-astra",
+  "usage": {
+    "prompt_tokens": 4277,
+    "completion_tokens": 845
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"3(asz) x x\",\n    \"ki x x-ta\",\n    \"x x x\",\n    \"x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x\",\n    \"mu x x\",\n    \"x x x\",\n    \"ba-x\"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 44.591104874853045
 }

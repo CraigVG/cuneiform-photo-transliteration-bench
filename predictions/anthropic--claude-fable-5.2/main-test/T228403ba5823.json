@@ -1,0 +1,44 @@
+{
+  "id": "T228403ba5823",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "6cb94ee009014aa19b9b6c42d831f038dcee56ad97a5ef1e055e15c0810ff592",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) gurusz u4 1(disz)-sze3",
+      "ki-su7 x x gub-ba",
+      "ugula lugal-x-x",
+      "kiszib3 x-x-x"
+    ],
+    "reverse": [
+      "iti x-x-x",
+      "mu sza-asz-ru{ki} ba-hul"
+    ]
+  },
+  "cost_usd": 0.071688,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:33:15.442956+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T228403ba5823--2026-12-08T08-33-15.442956+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718795-Et2AlPEXVfjZi9NCH4j0",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4271,
+    "completion_tokens": 938
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) gurusz u4 1(disz)-sze3\",\n    \"ki-su7 x x gub-ba\",\n    \"ugula lugal-x-x\",\n    \"kiszib3 x-x-x\"\n  ],\n  \"reverse\": [\n    \"iti x-x-x\",\n    \"mu sza-asz-ru{ki} ba-hul\"\n  ]\n}\n```\n\nThis reading is tentative: the signs are hard to make out at this resolution, and much of it is reconstructed from the usual formula of a short work-assignment receipt rather than read sign by sign. The numeral and the year name are the least secure parts. The blank stretch on the reverse appears to be a seal space and is omitted.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 15.033836374990642
+}

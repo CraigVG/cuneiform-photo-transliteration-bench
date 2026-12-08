@@ -1,0 +1,13 @@
+{
+  "id": "T87258c55f61e",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "a1b6e03ae577cab2b224e645472e92ef9b8ca750a1d44296f25dac42cf4ca86c",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:19:35.699669+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n\n         \n{\"id\":\"gen-1796721575-E75SCCSD2CmY4k8txSH0\",\"object\":\"chat.completion\",\"created\":1796721575,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"PISAN.DU.AM 1(UL) 2(NU) 3(ŠU) ŠÀ 1(UL) 1(NU) 4(ŠU) GIBIL\\\",\\n    \\\"[ŠE] 1(UL) 1(NU) 4(ŠU) 1(U) 2(NU) 2(ŠU) GIBIL\\\",\\n    \\\"1(U) 4(NU) 1(ŠU) SUHUR 1(U) 2(NU) 3(ŠU) SUHUR\\\",\\n    \\\"[SU]HUR 1(U) 2(NU) 1(ŠU) KAB 1(U) 4(NU) 1(ŠU) KAB\\\",\\n    \\\"1(U) 4(NU) 2(ŠU) GIBIL 1(U) 2(NU) 3(ŠU) GIBIL\\\",\\n    \\\"[1(U) 4(NU] 1(ŠU) SUHUR 1(U) 1(NU) 2(ŠU) SUHUR\\\",\\n    \\\"1(U) 1(NU) 4(ŠU) KAB 1(U) 3(NU) 3(ŠU) KAB\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"[K]IŠ 1(U) 1(NU) 1(ŠU) ŠÀ 1(U) 1(NU) 3(ŠU) ŠÀ\\\",\\n    \\\"KIŠ 1(U) 1(NU) 3(ŠU) ŠÀ 1(U) 3(NU) 2(ŠU) ŠÀ\\\",\\n    \\\"1(U) 3(NU) ŠÀ KIŠ 1(U) 4(NU) 1(ŠU) ŠÀ\\\",\\n    \\\"KIŠ 1(U) 4(NU) 1(ŠU) ŠÀ 1(U) 4(NU) 2(ŠU) ŠÀ\\\",\\n    \\\"1(U) 4(NU) 2(ŠU) ŠÀ KIŠ 1(U) 1(NU) 4(ŠU) ŠÀ\\\",\\n    \\\"KIŠ 1(U) 1(NU) 4(ŠU) ŠÀ 1(U) 1(NU) 1(ŠU) ŠÀ\\\",\\n    \\\"KIŠ 1(U) 1(NU) 1(ŠU) ŠÀ\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4775,\"completion_tokens\":546,\"total_tokens\":5321,\"cost\":0.0006413,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0006413,\"upstream_inference_prompt_cost\":0.0004775,\"upstream_inference_completions_cost\":0.0001638},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721575-E75SCCSD2CmY4k8txSH0",
+  "parse_status": "parsed",
+  "note": null
+}

@@ -1,0 +1,13 @@
+{
+  "id": "Tc5c067018a57",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "7d6a42bd80daa55bc16832b0cc59a89b8dd5cf37b052dc058897cfc57d11aa8b",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:20:29.026918+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721629-EaPOKcqX2uQTmXTTc0Im\",\"object\":\"chat.completion\",\"created\":1796721629,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```\\n{\\n  \\\"obverse\\\": [\\n    \\\"u2 u2 u2 u2 u2 u2 u2 u2\\\",\\n    \\\"3(ULU) 1(ULU) lu-ur [...]\\\",\\n    \\\"[...] lu-ur [...]\\\",\\n    \\\"[...] [...]\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7097,\"completion_tokens\":102,\"total_tokens\":7199,\"cost\":0.0007403,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0007403,\"upstream_inference_prompt_cost\":0.0007097,\"upstream_inference_completions_cost\":0.0000306},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721629-EaPOKcqX2uQTmXTTc0Im",
+  "parse_status": "parsed",
+  "note": null
+}

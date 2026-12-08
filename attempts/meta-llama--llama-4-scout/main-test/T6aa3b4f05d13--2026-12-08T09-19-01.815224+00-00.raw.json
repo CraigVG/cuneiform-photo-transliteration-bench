@@ -1,0 +1,13 @@
+{
+  "id": "T6aa3b4f05d13",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "a0e9320663cc6d40b8a39bfaaf8ad1c4b321aa0b09afd50e3693e61bcc44ae17",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:19:01.815224+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721542-QMDUkGggZW56vdQ7NUKw\",\"object\":\"chat.completion\",\"created\":1796721542,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"e2 u4 3(ik) e2 1(ik) 2(barig) 2(ban2)\\\",\\n    \\\"e2 u4 1(ik) 1(u) 4(barig) 1(ban2) 4(shekel)\\\",\\n    \\\"e2 u4 3(ik) e2 1(ik) 2(barig) 2(ban2)\\\",\\n    \\\"e2 u4 1(ik) 1(u) 4(barig) 1(ban2) 4(shekel)\\\"\\n  ],\\n  \\\"reverse\\\": []\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7097,\"completion_tokens\":142,\"total_tokens\":7239,\"cost\":0.0007523,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0007523,\"upstream_inference_prompt_cost\":0.0007097,\"upstream_inference_completions_cost\":0.0000426},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721542-QMDUkGggZW56vdQ7NUKw",
+  "parse_status": "parsed",
+  "note": null
+}

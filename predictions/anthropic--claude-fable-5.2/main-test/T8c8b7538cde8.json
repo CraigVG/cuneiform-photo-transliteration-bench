@@ -1,0 +1,45 @@
+{
+  "id": "T8c8b7538cde8",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "9811c87b5ab78ee01c43496703b81817f1581e9effe1919cb65556ae8017fe69",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "2(u) gurusz u4 1(disz)-sze3",
+      "x x x gub-ba",
+      "ugula x-x",
+      "[...]"
+    ],
+    "reverse": [
+      "kiszib3 x-x",
+      "iti x",
+      "mu en {d}nanna kar-zi-da ba-hun"
+    ]
+  },
+  "cost_usd": 0.117632,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:40.329655+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T8c8b7538cde8--2026-12-08T08-31-40.329655+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718700-PF2kdCxFA0A6RgAcsqvX",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11159,
+    "completion_tokens": 709
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"2(u) gurusz u4 1(disz)-sze3\",\n    \"x x x gub-ba\",\n    \"ugula x-x\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"kiszib3 x-x\",\n    \"iti x\",\n    \"mu en {d}nanna kar-zi-da ba-hun\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the text is overrolled with seal impressions and most signs are not legible in the photographs. It appears to be a small sealed Ur III receipt. The numeral, the names and the year formula are best guesses from the usual formulary rather than secure readings.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 11.717256124597043
+}

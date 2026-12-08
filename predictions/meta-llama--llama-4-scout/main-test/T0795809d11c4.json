@@ -3,27 +3,38 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "0a9aae620cfbe404fa8ed5f58e6f487e59525327b7c2b3582d5f87d699a1997b",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1(ik) 10(gur) 1(PI) 5(ban2) 2(sze) 1(u) 4(barig) 2(ban2) 4(sze)",
-      "3(asz) 3(u) 4(barig) 2(ban2) 4(sze) 2(u) 4(barig) 2(ban2) 4(sze)",
-      "[x] 3(barig) 2(ban2) 4(sze) 1(u) 2(barig) 2(ban2) 4(sze)"
+      "urux 1(disz) 2(u) 1(asz) 2(barbar) szà 1(barbar) 1(u) 2(asz)"
     ],
     "reverse": [
-      "[...]"
+      "x x x x x x"
     ]
   },
-  "cost_usd": 0.0007568,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:12.857289+00:00",
-  "generation": "gen-1796713093-HsqmijfkuTyVRysF984r",
+  "cost_usd": 0.0007301,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:17:55.059868+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T0795809d11c4--2026-12-08T09-17-55.059868+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721475-M0QbKCrog1ksIh8CQfuw",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 157
+    "completion_tokens": 68
   },
   "finish_reason": "stop",
-  "raw_output": "```\n{\n  \"obverse\": [\n    \"1(ik) 10(gur) 1(PI) 5(ban2) 2(sze) 1(u) 4(barig) 2(ban2) 4(sze)\",\n    \"3(asz) 3(u) 4(barig) 2(ban2) 4(sze) 2(u) 4(barig) 2(ban2) 4(sze)\",\n    \"[x] 3(barig) 2(ban2) 4(sze) 1(u) 2(barig) 2(ban2) 4(sze)\"\n  ],\n  \"reverse\": [\n    \"[...]\"\n  ]\n}\n```",
-  "latency_s": 3.6238162498921156
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"urux 1(diš) 2(u) 1(asz) 2(barbar) šà 1(barbar) 1(u) 2(asz)\"\n  ],\n  \"reverse\": [\n    \"x x x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 1.5385002088733017
 }

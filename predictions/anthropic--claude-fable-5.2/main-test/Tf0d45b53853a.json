@@ -1,0 +1,49 @@
+{
+  "id": "Tf0d45b53853a",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "6f595adb03ff9a44a78ec4ea97d2aea25c025799d1731d0705472e9bad7abd5f",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 4(disz) gurusz u4 1(disz)-sze3",
+      "ka i7-da x x gub-ba",
+      "u4 2(disz)-sze3 sahar zi-ga",
+      "kab2-ku5 x x x",
+      "u4 1(disz)-sze3 x x x gub-ba"
+    ],
+    "reverse": [
+      "ugula x x x",
+      "kiszib3 x x x",
+      "x x x x",
+      "iti x x",
+      "mu x x x x",
+      "x x x"
+    ]
+  },
+  "cost_usd": 0.126192,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:32:11.512338+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tf0d45b53853a--2026-12-08T08-32-11.512338+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718732-IzR0bROvgSW2LY7tZSlH",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11529,
+    "completion_tokens": 849
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 4(disz) gurusz u4 1(disz)-sze3\",\n    \"ka i7-da x x gub-ba\",\n    \"u4 2(disz)-sze3 sahar zi-ga\",\n    \"kab2-ku5 x x x\",\n    \"u4 1(disz)-sze3 x x x gub-ba\"\n  ],\n  \"reverse\": [\n    \"ugula x x x\",\n    \"kiszib3 x x x\",\n    \"x x x x\",\n    \"iti x x\",\n    \"mu x x x x\",\n    \"x x x\"\n  ]\n}\n```\n\nThis reading is largely tentative: the signs are hard to resolve in these photographs, so the line count and the opening of the obverse are the most reliable parts. It looks like a sealed Ur III work-assignment text, and I have marked with x every sign I could not read.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.74236808391288
+}

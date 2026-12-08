@@ -3,32 +3,44 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "956b4fe6dae9fc3003e6c5a698474410087ef89b71ce0b1160b2b57fe61742ad",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1(disz) 1/2(disz) gin2 ku3-babbar",
-      "nig2-szu lu2-{d}iszkur",
-      "szu ba-ti",
-      "iti sze-sag11-ku5 u4 2(disz)-kam",
-      "mu en {d}inanna masz-e in-pad3"
+      "1(disz) 1/2(disz) ninda 5(disz) kusz3 gid2",
+      "1(disz) 1/2(disz) ninda 5(disz) kusz3 gid2",
+      "1(disz) ninda 3(disz) kusz3 gid2",
+      "1(disz) ninda 3(disz) kusz3 gid2"
     ],
     "reverse": [
-      "1(disz) 1/2(disz) gin2 ku3-babbar",
-      "nig2-szu lu2-{d}iszkur",
-      "szu ba-ti",
-      "iti sze-sag11-ku5 u4 2(disz)-kam",
-      "mu en {d}inanna masz-e in-pad3"
+      "1(disz) ninda 3(disz) kusz3 gid2",
+      "1(disz) ninda 3(disz) kusz3 gid2",
+      "1(disz) 1/2(disz) ninda 5(disz) kusz3 gid2",
+      "1(disz) 1/2(disz) ninda 5(disz) kusz3 gid2"
     ]
   },
-  "cost_usd": 0.00264643,
+  "cost_usd": 0.00267443,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:47:45.000320+00:00",
-  "generation": "gen-1796712465-Jg410guOmYxHPhpIugOp",
+  "started_utc": "2026-12-08T09:14:39.000633+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-test/Ta54c65e07d1d--2026-12-08T09-14-39.000633+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721279-jEqp4J8Q3OTcTm7W57oR",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 174
+    "completion_tokens": 202
   },
   "finish_reason": "stop",
-  "latency_s": 3.745591000188142
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) 1/2(disz) ninda 5(disz) kusz3 gid2\",\n    \"1(disz) 1/2(disz) ninda 5(disz) kusz3 gid2\",\n    \"1(disz) ninda 3(disz) kusz3 gid2\",\n    \"1(disz) ninda 3(disz) kusz3 gid2\"\n  ],\n  \"reverse\": [\n    \"1(disz) ninda 3(disz) kusz3 gid2\",\n    \"1(disz) ninda 3(disz) kusz3 gid2\",\n    \"1(disz) 1/2(disz) ninda 5(disz) kusz3 gid2\",\n    \"1(disz) 1/2(disz) ninda 5(disz) kusz3 gid2\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 5.259328540880233
 }

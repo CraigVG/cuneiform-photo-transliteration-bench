@@ -3,11 +3,59 @@
   "system": "qwen/qwen4-max",
   "input_hash": "7f2451e679e241a8f932452c517d4ad3f6c373f4890c9dc61f6c08bfdd9153d4",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x x",
+      "x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x"
+    ]
+  },
+  "cost_usd": 0.007448475,
   "reserved_usd": "1.79000520000",
-  "started_utc": "2026-12-08T06:32:47.520496+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.12516933400183916
+  "started_utc": "2026-12-08T07:40:04.548337+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/qwen--qwen4-max/main-dev/T41bc76374ba7--2026-12-08T07-40-04.548337+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.425,
+    "completion": 4.275,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715604-rF8t9zEjZobppeMIcYmu",
+  "served_model": "qwen/qwen4-max",
+  "usage": {
+    "prompt_tokens": 2386,
+    "completion_tokens": 947
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\"obverse\":[\"x x x x x x\",\"x x x x x x x\",\"x x x x x x x\",\"x x x x x x x x\",\"x x x x x x x\",\"x x x x x x x\",\"x x x x x x x x\",\"x x x x x x x\",\"x x x x x x x\",\"x x x x x x x x\",\"x x x x x x x\",\"x x x x x x x x\",\"x x x x x x x\"],\"reverse\":[\"x x x x x x x\",\"x x x x x x\",\"x x x x x x x\",\"x x x x x x x\",\"x x x x x x x\",\"x x x x x x\",\"x x x x x x x\",\"x x x x x x x\",\"x x x x x x x\",\"x x x x x x x\"]}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.13275270909071
 }

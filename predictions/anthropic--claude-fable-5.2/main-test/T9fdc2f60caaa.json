@@ -1,0 +1,56 @@
+{
+  "id": "T9fdc2f60caaa",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "0b608b90fb062bda2e9be4894ed9ec35351446f7147904f1774f9d0d155155c4",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "a-na a-wi-il-{d}iszkur",
+      "qi2-bi2-ma",
+      "um-ma {d}suen-i-din-nam-ma",
+      "{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka",
+      "asz-szum sze-e sza x x x",
+      "sza ta-asz-pu-ra-am",
+      "x x x x x x x",
+      "a-na x x x x x",
+      "x x x x x [...]",
+      "x x x x [...]"
+    ],
+    "reverse": [
+      "x x x x x x",
+      "x x x x x x x",
+      "a-na x x x x x",
+      "x x x i-na-ad-di-in",
+      "x x x x x x x",
+      "x x x x x x",
+      "la ta-ka-al-la-a",
+      "x x x x"
+    ]
+  },
+  "cost_usd": 0.114696,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:52.117832+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T9fdc2f60caaa--2026-12-08T08-31-52.117832+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718712-oQanY12xuqezctmEEObU",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 9827,
+    "completion_tokens": 902
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photographs, so the transliteration below is a tentative reconstruction, not a verified reading. It appears to be an Old Babylonian letter, and the opening formula lines are inferred from that format; most of the body is left as unreadable signs.\n\n```json\n{\n  \"obverse\": [\n    \"a-na a-wi-il-{d}iszkur\",\n    \"qi2-bi2-ma\",\n    \"um-ma {d}suen-i-din-nam-ma\",\n    \"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\",\n    \"asz-szum sze-e sza x x x\",\n    \"sza ta-asz-pu-ra-am\",\n    \"x x x x x x x\",\n    \"a-na x x x x x\",\n    \"x x x x x [...]\",\n    \"x x x x [...]\"\n  ],\n  \"reverse\": [\n    \"x x x x x x\",\n    \"x x x x x x x\",\n    \"a-na x x x x x\",\n    \"x x x i-na-ad-di-in\",\n    \"x x x x x x x\",\n    \"x x x x x x\",\n    \"la ta-ka-al-la-a\",\n    \"x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 14.290308417286724
+}

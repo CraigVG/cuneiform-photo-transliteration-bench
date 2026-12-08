@@ -42,8 +42,20 @@ DEFAULT = [
     "tencent/hy4", "thinkingmachines/inkling-2-small",
 ]
 TOKENS = 2048
+# The request's max_tokens is an explicit generation ceiling. Only use that
+# ceiling for families whose previous same-protocol receipts and the fresh
+# probes obeyed it. Others retain the full advertised completion maximum
+# (notably Grok, which billed 13,840 on a 2,048-token request).
+# https://openrouter.ai/docs/api/api-reference/chat/send-chat-completion-request
+CAPPED_COMPLETION = {
+    "openai/gpt-6.2-astra", "openai/gpt-6.2-sol", "openai/gpt-6.1-terra",
+    "anthropic/claude-fable-5.2", "anthropic/claude-opus-5.5", "anthropic/claude-sonnet-5.5",
+    "google/gemini-4-carbon", "google/gemini-4-neon", "google/gemini-4-hydrogen",
+    "google/gemini-3.8-flash", "qwen/qwen4-max", "z-ai/glm-5.4",
+    "moonshotai/kimi-k3.1-pro", "meta-llama/llama-4-maverick", "meta-llama/llama-4-scout",
+}
 LEDGER = ROOT / "spend.csv"
-FIELDS = ["timestamp_utc", "model", "track", "split", "tablet", "generation", "status",
+FIELDS = ["timestamp_utc", "route", "model", "track", "split", "tablet", "generation", "status",
           "prompt_tokens", "completion_tokens", "cost_usd", "reserved_usd", "running_cost_usd"]
 
 
@@ -60,22 +72,36 @@ def rate(model, key):
 
 
 def upper(model, row):
-    # The entire advertised context, not a probe extrapolation, bounds token charges.
+    # Reserve the entire advertised context unless published vendor image
+    # limits provide a narrower bound (not an empirical cost extrapolation).
+    # OpenAI patch-based inputs: max 30,000 patches per image, largest
+    # documented multiplier 2.46; reserve 80,000 tokens per image.
+    # https://developers.openai.com/api/docs/guides/images-vision
+    # Claude high-resolution image ceiling 4,784 tokens; reserve 16,384/image.
+    # https://platform.claude.com/docs/en/build-with-claude/vision
+    # The fixed text prompt and message framing get another 4,096 tokens.
+    model_id = model["id"]
+    prompt_bound = model["context_length"]
+    if model_id in {"openai/gpt-6.2-astra","openai/gpt-6.2-sol","openai/gpt-6.1-terra"}:
+        prompt_bound = min(prompt_bound, 4096 + 80000*len(row["images"]))
+    elif model_id in {"anthropic/claude-fable-5.2","anthropic/claude-opus-5.5","anthropic/claude-sonnet-5.5"}:
+        prompt_bound = min(prompt_bound, 4096 + 16384*len(row["images"]))
     price_layers=[model["pricing"]]+model["pricing"].get("overrides",[])
     def maxrate(*keys):
         return max(D(str(layer.get(k) or 0)) for layer in price_layers for k in keys)
     prompt=maxrate("prompt","input_cache_read","input_cache_write","input_cache_write_1h")
     # Some reasoning models report more total completion tokens than the
     # requested visible-output limit. Use the advertised maximum for reservation.
-    completion_bound=max(TOKENS,model.get("top_provider",{}).get("max_completion_tokens") or model["context_length"])
-    return (prompt * model["context_length"] +
+    completion_bound = TOKENS if model["id"] in CAPPED_COMPLETION else max(TOKENS,model.get("top_provider",{}).get("max_completion_tokens") or model["context_length"])
+    return (prompt * prompt_bound +
             completion_bound * (maxrate("completion")+maxrate("internal_reasoning")) +
             maxrate("request") + maxrate("image") * len(row["images"]))
 
 
 class Budget:
     def __init__(self, cap):
-        self.cap = min(D("47"), cap)
+        self.cap = min(D("48"), cap)
+        self.credit_headers = None
         self.cv = threading.Condition()
         self.spent = D(0)
         self.uncertain = D(0)
@@ -107,11 +133,12 @@ class Budget:
             if rec.get("cost_usd") is not None and D(str(rec["cost_usd"]))!=D(receipt["cost_usd"]):
                 raise RuntimeError("Prediction checkpoint differs from ledger.")
 
-    def restrict_credit(self, credit):
-        # Do not reserve the last $0.20 of the observed shared account balance.
-        if credit is None or credit < D("0.20"):
-            raise ValueError("No paid run: credit unavailable or below $0.20")
-        self.cap = min(self.cap, self.spent + self.uncertain + credit - D("0.20"))
+    def restrict_credit(self, credit, headers=None):
+        # Leave at least $2 in the shared account. Check live credit before every dispatch.
+        if credit is None or credit < D("2"):
+            raise ValueError("No paid run: credit unavailable or below $2")
+        self.credit_headers = headers
+        self.cap = min(self.cap, self.spent + self.uncertain + credit - D("2"))
 
     def reserve(self, ceiling):
         with self.cv:
@@ -121,6 +148,17 @@ class Budget:
                 self.cv.wait()
             if self.halted or self.spent + self.uncertain + self.reserved + ceiling >= self.cap:
                 return False
+            if self.credit_headers is not None:
+                try:
+                    credit = available_credit(self.credit_headers)
+                except Exception:
+                    credit = None
+                if credit is None or credit < D("2"):
+                    self.halted = True
+                    self.cv.notify_all()
+                    return False
+                if credit - D("2") <= self.reserved + ceiling:
+                    return False
             self.reserved += ceiling
             return True
 
@@ -141,7 +179,7 @@ class Budget:
                 if new:
                     writer.writeheader()
                 usage = meta.get("usage", {})
-                writer.writerow(dict(timestamp_utc=now(), model=model, track=track, split=split, tablet=row["id"],
+                writer.writerow(dict(timestamp_utc=now(), route="OpenRouter", model=model, track=track, split=split, tablet=row["id"],
                                      generation=meta.get("generation"), status=meta["status"],
                                      prompt_tokens=usage.get("prompt_tokens"), completion_tokens=usage.get("completion_tokens"),
                                      cost_usd=cost, reserved_usd=str(ceiling), running_cost_usd=str(self.spent)))
@@ -192,7 +230,7 @@ def call(model, track, split, row, budget, headers, retry_rejected=False, retry_
     if archive is not None:
         dest.replace(archive)
     result = dict(id=row["id"], system=mid, input_hash=digest(row["images"]), prompt_hash=sha(PROMPT.encode()),
-                  status="pending", lines={}, cost_usd=None, reserved_usd=str(ceiling), started_utc=now())
+                  status="pending", lines={}, cost_usd=None, reserved_usd=str(ceiling), started_utc=now(), route="OpenRouter")
     save(dest, result)
     # A separate raw artifact is evidence, not an additional billing receipt.
     # Checkpoint it before dispatch and immediately on response, before any
@@ -345,7 +383,7 @@ def run_extension(args, models, headers):
         raise ValueError("Hittite model is not an available image-input model")
     model=models[mid]
     budget=Budget(args.budget)
-    budget.restrict_credit(available_credit(headers))
+    budget.restrict_credit(available_credit(headers),headers)
     rows=load(DATA/"prompts/converted.json")
     probes=rows[:2]
     with cf.ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -429,7 +467,7 @@ def run_sweep(args):
     save(snapshot,catalog)
     budget = Budget(args.budget)
     credit = available_credit(headers)
-    budget.restrict_credit(credit)
+    budget.restrict_credit(credit,headers)
     print("Available credits before run",credit,flush=True)
     by_split = {split:[r for r in load(DATA/"prompts"/"main.json") if r["split"]==split] for split in ("dev","test")}
     # Checkpoint predictions after each call; one pool and shared reservation lock.
@@ -437,15 +475,20 @@ def run_sweep(args):
         probes = probe_rows(by_split["dev"])
         prep = {m["id"]: [pool.submit(call,m,"main","dev",r,budget,headers,args.retry_rejected,args.retry_input_rejected) for r in probes] for m in available}
         accepted = []
+        probe_report = []
         projected = D(0)
         for m in available:
             results = [f.result() for f in prep[m["id"]]]
             remaining = outstanding(m["id"],"main","dev",by_split["dev"],args.retry_rejected,args.retry_input_rejected)
             e = D(0) if not remaining else estimate(results, remaining)
-            if e is not None and not budget.halted and budget.spent + budget.uncertain + projected + e < budget.cap and (credit is None or projected + e < credit):
+            if e is not None and all(r is not None and r.get("status") in ("parsed","refused","unparseable","input_rejected") for r in results) and not budget.halted and budget.spent + budget.uncertain + projected + e < budget.cap and (credit is None or projected + e < credit):
                 accepted.append(m)
                 projected += e
-            print("probe",m["id"],"estimate",e,"accepted",m in accepted,flush=True)
+            probe_report.append(dict(model=m["id"],statuses=[r and r.get("status") for r in results],costs_usd=[r and r.get("cost_usd") for r in results],estimate_usd=str(e),accepted=m in accepted))
+            print("probe",m["id"],"statuses",[r and r.get("status") for r in results],"costs",[r and r.get("cost_usd") for r in results],"estimate",e,"accepted",m in accepted,flush=True)
+        save(ROOT/"results"/("probe-summary.json" if args.probe_only else "stage-probes.json"),probe_report)
+        if args.probe_only:
+            return
         probe_ids = {r["id"] for r in probes}
         # Round-robin interleave families; dev screen completes before test promotion.
         future = {m["id"]:[] for m in accepted}
@@ -459,10 +502,14 @@ def run_sweep(args):
             for f in future[m["id"]]:
                 f.result()
             report = score(m,"main","dev")
-            if report and not report["status"].get("rejected") and not report["status"].get("billing_unknown"):
+            if report and all(k in ("parsed","refused","unparseable","input_rejected") for k in report["status"]):
                 dev.append((report["metrics"]["sign_accuracy"],m))
                 print("dev",m["id"],report["metrics"]["sign_accuracy"],"spent",budget.spent,flush=True)
-        for accuracy,m in ([] if args.dev_only else sorted(dev,key=lambda z:(-z[0],z[1]["id"]))[:args.max_test_models]):
+        promoted = ([] if args.dev_only else sorted(dev,key=lambda z:(-z[0],z[1]["id"])))[:args.max_test_models]
+        if not args.dev_only:
+            save(ROOT/"results"/"promotion.json",dict(selected=[dict(model=m["id"],dev_sign_accuracy=a) for a,m in promoted]))
+        test_decisions=[]
+        for accuracy,m in promoted:
             if budget.halted:
                 break
             # Test probe is separate, reusing those two predictions in the test cohort.
@@ -470,15 +517,30 @@ def run_sweep(args):
             probes = probe_rows(rows)
             receipts = [f.result() for f in [pool.submit(call,m,"main","test",r,budget,headers,args.retry_rejected,args.retry_input_rejected) for r in probes]]
             remaining = outstanding(m["id"],"main","test",rows,args.retry_rejected,args.retry_input_rejected)
-            e = D(0) if not remaining else estimate(receipts, remaining)
+            if not remaining:
+                e=D(0)
+            else:
+                test_costs=[D(str(r["cost_usd"])) for r in receipts if r is not None and r.get("cost_usd") is not None]
+                dev_report=score(m,"main","dev")
+                dev_mean=dev_report.get("cost_usd_per_tablet") if dev_report else None
+                # A complete 45-item cohort is a better planning basis than
+                # maximum of two probes. The reserve enforces the actual cap.
+                e=(max(D(str(dev_mean)),sum(test_costs)/len(test_costs))*D(remaining)*D("1.25")
+                   if dev_mean is not None and test_costs else None)
             remaining_credit = available_credit(headers)
-            if e is None or budget.spent + budget.uncertain + e >= budget.cap or (remaining_credit is not None and e >= remaining_credit):
+            if e is None or not all(r is not None and r.get("status") in ("parsed","refused","unparseable","input_rejected") for r in receipts) or budget.spent + budget.uncertain + e >= budget.cap or (remaining_credit is not None and e >= remaining_credit-D("2")):
+                test_decisions.append(dict(model=m["id"],status="skipped",projected_usd=str(e),remaining_credit_usd=str(remaining_credit),reason="probe or budget gate"))
+                save(ROOT/"results/test-decisions.json",test_decisions)
                 print("skip test",m["id"],"estimated",e,flush=True)
                 continue
             ignore = {r["id"] for r in probes}
-            for f in [pool.submit(call,m,"main","test",r,budget,headers,args.retry_rejected,args.retry_input_rejected) for r in rows if r["id"] not in ignore]:
+            ordered=sorted((r for r in rows if r["id"] not in ignore),key=lambda r:-upper(m,r))
+            for f in [pool.submit(call,m,"main","test",r,budget,headers,args.retry_rejected,args.retry_input_rejected) for r in ordered]:
                 f.result()
             report = score(m,"main","test")
+            complete=bool(report and all(k in ("parsed","refused","unparseable","input_rejected") for k in report["status"]))
+            test_decisions.append(dict(model=m["id"],status="complete" if complete else "incomplete",projected_usd=str(e),remaining_credit_usd=str(remaining_credit)))
+            save(ROOT/"results/test-decisions.json",test_decisions)
             if report:
                 print("test",m["id"],report["metrics"]["sign_accuracy"],"spent",budget.spent,flush=True)
     print("Final metered spend",budget.spent,"unresolved upper bound",budget.uncertain,"halted",budget.halted,flush=True)
@@ -489,12 +551,13 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--list", action="store_true")
     p.add_argument("--model", action="append", help="Exact OpenRouter model ID; repeat to test more")
-    p.add_argument("--budget", type=D, default=D("47"), help="Cumulative metered spend cap (USD, at most 47)")
+    p.add_argument("--budget", type=D, default=D("48"), help="Cumulative metered spend cap (USD, at most 48)")
     p.add_argument("--workers", type=int, default=6)
     p.add_argument("--retry-rejected", action="store_true", help="Retry zero-charge HTTP 402/429 attempts; preserve their original artifacts")
     p.add_argument("--endpoint-price-ceiling",action="store_true",help="Explicit one-model retry with advertised max endpoint rates; still budget reserved")
     p.add_argument("--retry-input-rejected",action="store_true",help="Retry zero-charge input HTTP 400/404/413/422 for selected model IDs; retain receipts and classify confirmed input limits as zeros")
     p.add_argument("--dev-only", action="store_true")
+    p.add_argument("--probe-only", action="store_true")
     p.add_argument("--max-test-models",type=int,default=8)
     p.add_argument("--hittite-model",help="Run the 55-fragment extension only if two-probe cost and credits fit")
     args = p.parse_args()

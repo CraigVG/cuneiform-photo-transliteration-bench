@@ -1,0 +1,45 @@
+{
+  "id": "Tdf546b9ef398",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "fa0ebc522c3ac8f713bc726b68bb58734ebd3ca2de3acefac4cefabd4aa27110",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "3(disz) gurusz u4 2(disz)-sze3",
+      "ki-su7 x x gub-ba",
+      "a-sza3 x x x",
+      "ugula x x x"
+    ],
+    "reverse": [
+      "kiszib3 lu2-x x",
+      "iti x x x",
+      "mu x x x"
+    ]
+  },
+  "cost_usd": 0.134104,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:32:05.498405+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tdf546b9ef398--2026-12-08T08-32-05.498405+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718725-mWRKhncT3qL1ZKxxRVrx",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11233,
+    "completion_tokens": 1106
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"3(disz) gurusz u4 2(disz)-sze3\",\n    \"ki-su7 x x gub-ba\",\n    \"a-sza3 x x x\",\n    \"ugula x x x\"\n  ],\n  \"reverse\": [\n    \"kiszib3 lu2-x x\",\n    \"iti x x x\",\n    \"mu x x x\"\n  ]\n}\n```\n\nThis reading is low-confidence: the surface is worn and partly covered by the seal impression. Only the opening \"3(disz) gurusz\" is reasonably clear. The rest follows the usual layout of an Ur III sealed work-assignment tablet (workers and days, location, overseer, sealer, month, year), with uncertain signs marked x.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 16.801585082896054
+}

@@ -3,11 +3,31 @@
   "system": "google/gemini-4-carbon",
   "input_hash": "12f6b1651493addece772d69de8d7af577ccf9bfbcdc14a5180085c8fa0b0838",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
+  "status": "unparseable",
   "lines": {},
-  "cost_usd": 0,
+  "cost_usd": 0.05448,
   "reserved_usd": "4.276236",
-  "started_utc": "2026-12-08T06:32:38.559223+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.5175491250120103
+  "started_utc": "2026-12-08T07:39:32.508717+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/google--gemini-4-carbon/main-dev/T3f7df281e7f6--2026-12-08T07-39-32.508717+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 4.0,
+    "completion": 20.0,
+    "request": 0.0,
+    "image": 4e-06
+  },
+  "generation": "gen-1796715572-brHcIcOW3HCsDm03CfYA",
+  "served_model": "google/gemini-4-carbon",
+  "usage": {
+    "prompt_tokens": 3380,
+    "completion_tokens": 2048
+  },
+  "finish_reason": "length",
+  "raw_output": null,
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": null,
+  "unicode_signs": false,
+  "parse_status": "unparseable",
+  "latency_s": 47.12119562504813
 }

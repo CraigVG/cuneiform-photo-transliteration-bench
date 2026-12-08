@@ -1,0 +1,52 @@
+{
+  "id": "Tad84bc18e7d4",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "8bc374e6ce84caf729fdd09909f4ad743a3475665fa8ba63a0326d8fc69589a4",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) gin2 ku3-babbar",
+      "masz2 {d}utu u2-s,a-ab",
+      "ki {d}suen-x [...]",
+      "{disz}x x x [...]",
+      "dumu x x [...]",
+      "szu ba-an-ti",
+      "iti x x",
+      "ku3-babbar i3-la2-e"
+    ],
+    "reverse": [
+      "igi x x x [...]",
+      "dumu x x x",
+      "igi x x x [...]",
+      "iti x x u4 x-kam",
+      "mu x x x [...]",
+      "x x x [...]"
+    ]
+  },
+  "cost_usd": 0.053152,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:36:42.929719+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tad84bc18e7d4--2026-12-08T08-36-42.929719+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719003-oIsP10Hpxbp4d9L6ZRPZ",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3309,
+    "completion_tokens": 667
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photograph. The transliteration below is a largely conjectural reconstruction following the usual pattern of an Old Babylonian loan record, not a sign-by-sign reading. The numeral, the names and the date are not recovered.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) gin2 ku3-babbar\",\n    \"masz2 {d}utu u2-s,a-ab\",\n    \"ki {d}suen-x [...]\",\n    \"{disz}x x x [...]\",\n    \"dumu x x [...]\",\n    \"szu ba-an-ti\",\n    \"iti x x\",\n    \"ku3-babbar i3-la2-e\"\n  ],\n  \"reverse\": [\n    \"igi x x x [...]\",\n    \"dumu x x x\",\n    \"igi x x x [...]\",\n    \"iti x x u4 x-kam\",\n    \"mu x x x [...]\",\n    \"x x x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 10.136604249943048
+}

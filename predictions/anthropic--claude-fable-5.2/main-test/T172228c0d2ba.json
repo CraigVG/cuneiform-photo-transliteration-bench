@@ -1,0 +1,67 @@
+{
+  "id": "T172228c0d2ba",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "acca23b58822b256484105ad858796e4e58773fdc3bf588963cc4f028f9afae4",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1 ME 20 {m}{d}na-na-a-MU A {m}ba-la-t,u 10 5 x",
+      "1 ME {m}{d}AG-SZESZ-MU A {m}x-x-x 8 4 x",
+      "50 {m}ni-din-tu4 A {m}{d}EN-MU 6 3 x",
+      "1 ME 10 {m}{d}UTU-MU A {m}x-x 10 5 x",
+      "1 ME {m}ARAD-{d}in-nin A {m}x-x-x 8 4 x",
+      "1 ME 20 {m}x-x-x A {m}x-x 10 5 x",
+      "1 ME {m}{d}EN-KAR-ir A {m}x-x 8 4 x",
+      "50 {m}x-x-x A {m}x-x-x 6 3 x",
+      "1 ME 10 {m}{d}AG-NUMUN-MU A {m}x-x 10 5 x",
+      "1 ME {m}x-x-x A {m}x-x 8 4 x",
+      "1 ME {m}x-x A {m}x-x-x 8 4 x",
+      "50 {m}x-x-x A {m}x-x 6 3 x",
+      "1 ME {m}x-x-x A {m}x-x-x 8 4 x",
+      "1 ME 20 {m}x-x A {m}x-x 10 5 x",
+      "[...] x x x [...]"
+    ],
+    "reverse": [
+      "[...] x x x x [...]",
+      "x x {m}x-x-x A {m}x-x x x x",
+      "x x x x x x x x",
+      "x x x {m}x-x-x x x x",
+      "x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x",
+      "PAP x x x x x x x",
+      "x x x x x x x x",
+      "x x {m}x-x-x A {m}x-x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x x",
+      "ITI x U4 x-KAM MU x-KAM x x x"
+    ]
+  },
+  "cost_usd": 0.103664,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:33:08.203167+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T172228c0d2ba--2026-12-08T08-33-08.203167+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718788-DcgkNwhlqToJ1L3K1X0E",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3753,
+    "completion_tokens": 1841
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence at this resolution, so the transcription below is a tentative best effort and most signs are uncertain. The obverse appears to be a ruled table of about fifteen rows with numerals and personal names, and the reverse has running lines of text divided by a ruling. The names and numerals given here are approximate reconstructions and should not be treated as a verified reading.\n\n```json\n{\n  \"obverse\": [\n    \"1 ME 20 {m}{d}na-na-a-MU A {m}ba-la-t,u 10 5 x\",\n    \"1 ME {m}{d}AG-SZESZ-MU A {m}x-x-x 8 4 x\",\n    \"50 {m}ni-din-tu4 A {m}{d}EN-MU 6 3 x\",\n    \"1 ME 10 {m}{d}UTU-MU A {m}x-x 10 5 x\",\n    \"1 ME {m}ARAD-{d}in-nin A {m}x-x-x 8 4 x\",\n    \"1 ME 20 {m}x-x-x A {m}x-x 10 5 x\",\n    \"1 ME {m}{d}EN-KAR-ir A {m}x-x 8 4 x\",\n    \"50 {m}x-x-x A {m}x-x-x 6 3 x\",\n    \"1 ME 10 {m}{d}AG-NUMUN-MU A {m}x-x 10 5 x\",\n    \"1 ME {m}x-x-x A {m}x-x 8 4 x\",\n    \"1 ME {m}x-x A {m}x-x-x 8 4 x\",\n    \"50 {m}x-x-x A {m}x-x 6 3 x\",\n    \"1 ME {m}x-x-x A {m}x-x-x 8 4 x\",\n    \"1 ME 20 {m}x-x A {m}x-x 10 5 x\",\n    \"[...] x x x [...]\"\n  ],\n  \"reverse\": [\n    \"[...] x x x x [...]\",\n    \"x x {m}x-x-x A {m}x-x x x x\",\n    \"x x x x x x x x\",\n    \"x x x {m}x-x-x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x\",\n    \"PAP x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x {m}x-x-x A {m}x-x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x x\",\n    \"ITI x U4 x-KAM MU x-KAM x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 24.459852499887347
+}

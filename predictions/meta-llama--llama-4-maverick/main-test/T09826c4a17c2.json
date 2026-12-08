@@ -3,40 +3,47 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "d1419f4e6811f5a732343fe2b003e5578597517ba9c1a52087aa55e8913ef5fe",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
       "1(u) 1(disz) masz2",
-      "1(u) 1(disz) udu nita2",
-      "1(u) 8(disz) masz2 sal",
-      "1(u) 1(disz) sila4 nita2",
-      "1(u) 4(disz) udu sal",
-      "1(u) 2(disz) masz2 nita2",
-      "1(u) 4(disz) sila4 sal",
-      "1(u) 1(disz) udu nita2",
-      "1(u) 1(disz) masz2 sal"
+      "sza3 [...] x x x x",
+      "1(disz) masz2-sag x [...] x x x",
+      "1(u) 1(disz) masz2 x x x x x",
+      "sza3 [...] x x x x x"
     ],
     "reverse": [
-      "szu-nigin2 6(u) 4(disz) udu nita2",
-      "szu-nigin2 5(u) 6(disz) masz2 nita2",
-      "szu-nigin2 1(u) 2(disz) sila4 nita2",
-      "szu-nigin2 7(u) 4(disz) masz2 sal",
-      "szu-nigin2 1(u) 4(disz) udu sal",
-      "szu-nigin2 1(u) 4(disz) sila4 sal",
-      "szu-nigin2 1(gesz2) 4(u) 4(disz) sila4",
-      "szu-nigin2 1(gesz2) 3(u) 8(disz) udu",
-      "szu-nigin2 1(gesz2) 2(u) masz2"
+      "1(u) 8(disz) udu nita2",
+      "sza3 e2-gal",
+      "1(disz) sila4",
+      "sza3 e2 {d}ninnib2-[...]",
+      "1(u) 1(disz) masz2 x [...] x x x x x",
+      "sza3 [...] x x x x x"
     ]
   },
-  "cost_usd": 0.00120103,
+  "cost_usd": 0.00102103,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:44:35.668228+00:00",
-  "generation": "gen-1796712275-fwXFDaxs4vHDbUZh4bsb",
+  "started_utc": "2026-12-08T09:09:07.991538+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-test/T09826c4a17c2--2026-12-08T09-09-07.991538+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796720948-AY2J2ZRP7RNJTOS3IGyk",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 354
+    "completion_tokens": 174
   },
   "finish_reason": "stop",
-  "latency_s": 8.693932665977627
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 1(disz) masz2\",\n    \"sza3 [...] x x x x\",\n    \"1(disz) masz2-sag x [...] x x x\",\n    \"1(u) 1(disz) masz2 x x x x x\",\n    \"sza3 [...] x x x x x\"\n  ],\n  \"reverse\": [\n    \"1(u) 8(disz) udu nita2\",\n    \"sza3 e2-gal\",\n    \"1(disz) sila4\",\n    \"sza3 e2 {d}ninnib2-[...]\",\n    \"1(u) 1(disz) masz2 x [...] x x x x x\",\n    \"sza3 [...] x x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 4.434065041132271
 }

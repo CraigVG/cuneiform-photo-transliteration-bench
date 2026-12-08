@@ -1,0 +1,49 @@
+{
+  "id": "Tda7948c1ae82",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "3391f109736b49bb0bc620feae17f895305d1d912d7bf1a5d0294992a9b43d78",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1/2(disz) ma-na 5(disz) gin2 ku3-babbar",
+      "s,a-ru-pa2-am i-s,e-er",
+      "en-nam-a-szur dumu x x",
+      "a-szur-i-mi-ti2 i-szu",
+      "isz-tu ha-musz-tim",
+      "sza i-di2-a-bi4-im",
+      "a-na 1(u) ha-am-sza-tim",
+      "i-sza-qal szu-ma la2 isz-qu2-ul",
+      "1(disz) 1/2(disz) gin2-ta a-na 1(disz) ma-na-im",
+      "i-na iti 1(disz)-kam s,i2-ib-tam2 u2-s,a-ab",
+      "iti-kam x x x",
+      "li-mu-um x x x"
+    ],
+    "reverse": []
+  },
+  "cost_usd": 0.074048,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:37:20.127714+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tda7948c1ae82--2026-12-08T08-37-20.127714+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719040-I6FOIAYcg0sIG5M1W6Sc",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3901,
+    "completion_tokens": 1071
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet sign by sign from the photographs, so the transliteration below is a best guess rather than a confirmed reading. It assumes an Old Assyrian debt note, based on the pillow shape and the writing running onto the edges. The line count (about ten on the inscribed face) is from the photograph, but the wording, names and numerals are reconstructed from the usual formula. The other face appears blank, so the reverse array is empty.\n\n```json\n{\n  \"obverse\": [\n    \"1/2(disz) ma-na 5(disz) gin2 ku3-babbar\",\n    \"s,a-ru-pa2-am i-s,e-er\",\n    \"en-nam-a-szur dumu x x\",\n    \"a-szur-i-mi-ti2 i-szu\",\n    \"isz-tu ha-musz-tim\",\n    \"sza i-di2-a-bi4-im\",\n    \"a-na 1(u) ha-am-sza-tim\",\n    \"i-sza-qal szu-ma la2 isz-qu2-ul\",\n    \"1(disz) 1/2(disz) gin2-ta a-na 1(disz) ma-na-im\",\n    \"i-na iti 1(disz)-kam s,i2-ib-tam2 u2-s,a-ab\",\n    \"iti-kam x x x\",\n    \"li-mu-um x x x\"\n  ],\n  \"reverse\": []\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 15.341334042139351
+}

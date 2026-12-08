@@ -3,35 +3,47 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "0dfd6058abc20e4e94f9c6edbdc3cdbc6fc65f0a4752e3b4d5b0e3c22b878b8b",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "PISAN.DU 1(šá) NÍTA šu-ut KÍD.KÍD",
-      "[ŠÀ] NÍTA šu-ut KÍD.KÍD [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "mu-ṣa [...]"
+      "dingir AN",
+      "pa [...]",
+      "[x] x [...]",
+      "[x] x [...]",
+      "[x] x [...]",
+      "[x] x [...]",
+      "[...]"
     ],
     "reverse": [
-      "1(šá) NÍTA [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]"
+      "1(ikku) sze BARAG.SI",
+      "1(iku) GAN2 [...]",
+      "[x] x [...]",
+      "[...]"
     ]
   },
-  "cost_usd": 0.0007514,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:54.548125+00:00",
-  "generation": "gen-1796713134-ZBy7NggRGaQfX71hMO3X",
+  "cost_usd": 0.0007382,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:56.260839+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T5ffb186f42f3--2026-12-08T09-18-56.260839+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721536-9y9GyCKh7ta2jCSzkQeo",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 139
+    "completion_tokens": 95
   },
   "finish_reason": "stop",
-  "raw_output": "{\n  \"obverse\": [\n    \"PISAN.DU 1(šá) NÍTA šu-ut KÍD.KÍD\",\n    \"[ŠÀ] NÍTA šu-ut KÍD.KÍD [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"mu-ṣa [...]\"\n  ],\n  \"reverse\": [\n    \"1(šá) NÍTA [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ]\n}",
-  "latency_s": 2.530495749786496
+  "raw_output": "{\n  \"obverse\": [\n    \"dingir AN\",\n    \"pa [...]\",\n    \"[x] x [...]\",\n    \"[x] x [...]\",\n    \"[x] x [...]\",\n    \"[x] x [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"1(ikku) sze BARAG.SI\",\n    \"1(iku) GAN2 [...]\",\n    \"[x] x [...]\",\n    \"[...]\"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 1.8641034592874348
 }

@@ -1,0 +1,13 @@
+{
+  "id": "T8c8b7538cde8",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "9811c87b5ab78ee01c43496703b81817f1581e9effe1919cb65556ae8017fe69",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:13:19.084909+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1796721199-fOA4jQBM6A64cLZmZs9T\",\"object\":\"chat.completion\",\"created\":1796721199,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) 1/2(disz) gin2 ku3-babbar\\\",\\n    \\\"nig2-sam2 1(disz) sila3 i3-gesz\\\",\\n    \\\"szu-ti-a lugal-ezem\\\",\\n    \\\"mu lugal-bi in-padi3\\\",\\n    \\\"igi lugal-ezem dumu szesz-kal-la\\\",\\n    \\\"igi ur-{d}szul-gi-ra dumu ur-{d}nin-szubur\\\",\\n    \\\"igi lu2-{d}nin-szubur dumu ur-{d}szara2\\\",\\n    \\\"igi ur-{d}iszkur dumu lugal-nig2-lagar-e\\\",\\n    \\\"iti ezem-{d}li9-si4 u4 1(disz)-kam\\\",\\n    \\\"mu en {d}inanna ba-hun\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(disz) 1/2(disz) shekel silver\\\",\\n    \\\"price of 1 sila3 of sesame oil\\\",\\n    \\\"received by Lugal-ezem.\\\",\\n    \\\"He swore in the name of the king.\\\",\\n    \\\"Before Lugal-ezem, son of Szesz-kal-la;\\\",\\n    \\\"before Ur-{d}Szul-gi-ra, son of Ur-{d}Nin-szubur;\\\",\\n    \\\"before Lu2-{d}Nin-szubur, son of Ur-{d}Szara2;\\\",\\n    \\\"before Ur-{d}Iskur, son of Lugal-nig2-lagar-e.\\\",\\n    \\\"Month: ezem-{d}Li9-si4, day 1.\\\",\\n    \\\"Year: en-priestess of Inanna installed.\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7097,\"completion_tokens\":366,\"total_tokens\":7463,\"cost\":0.00283843,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00283843,\"upstream_inference_prompt_cost\":0.00247243,\"upstream_inference_completions_cost\":0.000366},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721199-fOA4jQBM6A64cLZmZs9T",
+  "parse_status": "parsed",
+  "note": null
+}

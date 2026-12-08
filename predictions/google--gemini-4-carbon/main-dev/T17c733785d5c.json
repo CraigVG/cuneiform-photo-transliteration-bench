@@ -3,17 +3,60 @@
   "system": "google/gemini-4-carbon",
   "input_hash": "979b4d14108dee5e18cd98b6378ec3c4aec92004bb670a923c2e82df98181426",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "invalid",
-  "lines": {},
-  "cost_usd": 0.045892,
-  "reserved_usd": "4.276228",
-  "started_utc": "2026-12-08T06:26:41.886448+00:00",
-  "generation": "gen-1796711202-yLMgoyoyhDuuFsaZSvqk",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) udu a-lum niga saga",
+      "1(disz) udu a-lum niga saga us2",
+      "2(u) 1(disz)",
+      "2(disz) udu niga 3(disz)-kam us2",
+      "1(disz) masz2-gal niga 3(disz)-kam us2",
+      "1(disz) masz2-gal niga 4(disz)-kam us2",
+      "4(disz) udu niga",
+      "1(disz) masz2-gal niga",
+      "1(disz) udu a-lum u2",
+      "6(disz) udu u2",
+      "1(disz) kir11",
+      "1(disz) ud5 u2",
+      "1(disz) masz2 ga"
+    ],
+    "reverse": [
+      "1(disz) {munus}asz2-gar3 ga",
+      "ba-usz2 u4 2(u) 3(disz)-kam",
+      "ki puzur4-{d}en-lil2-ta",
+      "{d}szul-gi-iri-mu",
+      "szu ba-ti",
+      "giri3 nu-ur2-{d}suen",
+      "sza3-tam",
+      "u3 pu-szu-ki-in dub-sar",
+      "iti ezem-{d}szu-{d}suen",
+      "mu {d}szu-{d}suen lugal uri5{ki}-ma-ke4",
+      "e2 {d}szara2 umma{ki}-ka mu-du3"
+    ]
+  },
+  "cost_usd": 0.014812,
+  "reserved_usd": "41.943028",
+  "started_utc": "2026-12-08T07:35:41.508377+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/google--gemini-4-carbon/main-dev/T17c733785d5c--2026-12-08T07-35-41.508377+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 4.0,
+    "completion": 20.0,
+    "request": 0.0,
+    "image": 4e-06
+  },
+  "generation": "gen-1796715341-bpbtVqY5oNdvguzNr595",
   "served_model": "google/gemini-4-carbon",
   "usage": {
     "prompt_tokens": 1233,
-    "completion_tokens": 2048
+    "completion_tokens": 494
   },
-  "note": "Refusal, malformed, or missing JSON face arrays",
-  "latency_s": 37.76855087513104
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) udu a-lum niga saga\",\n    \"1(disz) udu a-lum niga saga us2\",\n    \"2(u) 1(disz)\",\n    \"2(disz) udu niga 3(disz)-kam us2\",\n    \"1(disz) masz2-gal niga 3(disz)-kam us2\",\n    \"1(disz) masz2-gal niga 4(disz)-kam us2\",\n    \"4(disz) udu niga\",\n    \"1(disz) masz2-gal niga\",\n    \"1(disz) udu a-lum u2\",\n    \"6(disz) udu u2\",\n    \"1(disz) kir11\",\n    \"1(disz) ud5 u2\",\n    \"1(disz) masz2 ga\"\n  ],\n  \"reverse\": [\n    \"1(disz) {munus}asz2-gar3 ga\",\n    \"ba-usz2 u4 2(u) 3(disz)-kam\",\n    \"ki puzur4-{d}en-lil2-ta\",\n    \"{d}szul-gi-iri-mu\",\n    \"szu ba-ti\",\n    \"giri3 nu-ur2-{d}suen\",\n    \"sza3-tam\",\n    \"u3 pu-szu-ki-in dub-sar\",\n    \"iti ezem-{d}szu-{d}suen\",\n    \"mu {d}szu-{d}suen lugal uri5{ki}-ma-ke4\",\n    \"e2 {d}szara2 umma{ki}-ka mu-du3\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 17.315935750026256
 }

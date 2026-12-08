@@ -1,0 +1,13 @@
+{
+  "id": "Tec8953cb36b8",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "8a7bd227375bd2f09443cc4b05aeb62b2e06dbba912480a6b58f4ca225f8e558",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:20:51.602092+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721653-p27h1MKlNVw0vlwoMTcm\",\"object\":\"chat.completion\",\"created\":1796721653,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"obverse\\\": [\\n    \\\"lu2 sa12-rin2-na\\\",\\n    \\\"ensi2 masz-esz18-gal2 [...]\\\",\\n    \\\"[...] lu2 sa12-rin2-na [...]\\\",\\n    \\\"[...] lu2 sa12-rin2-na [...]\\\",\\n    \\\"[...] lu2 sa12-rin2-na [...]\\\",\\n    \\\"[...] lu2 sa12-rin2-na [...]\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(asz) [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[EN]\\\"\\n  ]\\n}\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4775,\"completion_tokens\":137,\"total_tokens\":4912,\"cost\":0.0005186,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0005186,\"upstream_inference_prompt_cost\":0.0004775,\"upstream_inference_completions_cost\":0.0000411},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721653-p27h1MKlNVw0vlwoMTcm",
+  "parse_status": "parsed",
+  "note": null
+}

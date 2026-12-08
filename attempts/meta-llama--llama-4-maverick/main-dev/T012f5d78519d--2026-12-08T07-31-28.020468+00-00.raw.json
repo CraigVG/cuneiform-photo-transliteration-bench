@@ -1,0 +1,13 @@
+{
+  "id": "T012f5d78519d",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "c69d9cc0939734c35af6d2495081b1b4e2b97540bb21448bf0cefbaad7d5ad87",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T07:31:28.020468+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796715088-wKPHN8EbAbGCPu4t8mUm\",\"object\":\"chat.completion\",\"created\":1796715088,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 1(disz) sila3 kasz#\\\",\\n    \\\"1(u) 1(disz) sila3 ninda\\\",\\n    \\\"1(u) 2(disz) sila3 ziz2 gur\\\",\\n    \\\"1(u) 4(disz) udu-nita2\\\",\\n    \\\"1(disz) masz2-gal\\\",\\n    \\\"1(u) 1(disz) sila3 kasz\\\",\\n    \\\"1(u) 1(disz) sila3 ninda\\\",\\n    \\\"1(u) 2(disz) sila3 ziz2 gur\\\",\\n    \\\"1(u) 4(disz) udu-nita2\\\",\\n    \\\"1(disz) masz2-gal\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"szu-nigin2 2(u) 2(disz) sila3 kasz\\\",\\n    \\\"szu-nigin2 2(u) 2(disz) sila3 ninda\\\",\\n    \\\"szu-nigin2 2(u) 4(disz) sila3 ziz2 gur\\\",\\n    \\\"szu-nigin2 2(u) 8(disz) udu-nita2\\\",\\n    \\\"2(disz) masz2-gal\\\",\\n    \\\"iti ezem-{d}szul-gi\\\",\\n    \\\"mu {d}szu-{d}suen lugal-e na#-ru2-a-mah {d}en-lil2-ra mu-ne-du3\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":2453,\"completion_tokens\":313,\"total_tokens\":2766,\"cost\":0.00116003,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00116003,\"upstream_inference_prompt_cost\":0.00084703,\"upstream_inference_completions_cost\":0.000313},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796715088-wKPHN8EbAbGCPu4t8mUm",
+  "parse_status": "parsed",
+  "note": null
+}

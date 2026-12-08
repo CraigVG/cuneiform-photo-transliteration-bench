@@ -3,7 +3,7 @@
   "system": "x-ai/grok-4.7",
   "input_hash": "979b4d14108dee5e18cd98b6378ec3c4aec92004bb670a923c2e82df98181426",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
       "[]"
@@ -12,14 +12,29 @@
       "[]"
     ]
   },
-  "cost_usd": 0.029174,
-  "reserved_usd": "1.012288",
-  "started_utc": "2026-12-08T06:26:48.517942+00:00",
-  "generation": "gen-1796711208-1TK7JF5ippflH7LrqOHf",
+  "cost_usd": 0.08816,
+  "reserved_usd": "7.400000",
+  "started_utc": "2026-12-08T07:31:08.621023+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/x-ai--grok-4.7/main-dev/T17c733785d5c--2026-12-08T07-31-08.621023+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 2.0,
+    "completion": 6.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715068-lmupt9HsHODXDX7MWxtf",
   "served_model": "x-ai/grok-4.7",
   "usage": {
     "prompt_tokens": 3424,
-    "completion_tokens": 4009
+    "completion_tokens": 13840
   },
-  "latency_s": 54.71808037534356
+  "finish_reason": "stop",
+  "raw_output": "{\"obverse\":[\"[]\"],\"reverse\":[\"[]\"]}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 232.45885945810005
 }

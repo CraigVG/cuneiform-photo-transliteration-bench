@@ -1,0 +1,13 @@
+{
+  "id": "T25edb9b13409",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "d88f844867b35942750ea76456a5f6b75dd4fd7a414934ed69bba8e87b25cf99",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:18:19.566405+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721499-Y3o2wnk0bH0ISceESUVG\",\"object\":\"chat.completion\",\"created\":1796721499,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```\\n{\\n  \\\"obverse\\\": [\\n    \\\"en.me.barr.sag.meš ĝeš-erin.na.[...]\\\",\\n    \\\"ki.a ĝeš-erin.na [...]\\\",\\n    \\\"[...] ĝeš-erin.na [...]\\\",\\n    \\\"[...] ĝeš-erin.na [...]\\\",\\n    \\\"[...] ĝeš-erin.na [...]\\\",\\n    \\\"[...] ĝeš-erin.na [...]\\\",\\n    \\\"[...] ĝeš-erin.na [...]\\\",\\n    \\\"[...] ĝeš-erin.na [...]\\\",\\n    \\\"[...] ĝeš-erin.na [...]\\\",\\n    \\\"[...] ĝeš-erin.na [...]\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4775,\"completion_tokens\":207,\"total_tokens\":4982,\"cost\":0.0005396,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0005396,\"upstream_inference_prompt_cost\":0.0004775,\"upstream_inference_completions_cost\":0.0000621},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721499-Y3o2wnk0bH0ISceESUVG",
+  "parse_status": "parsed",
+  "note": null
+}

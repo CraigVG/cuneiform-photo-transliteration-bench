@@ -1,0 +1,44 @@
+{
+  "id": "Tafe341ecfa1f",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "f5e278cb8f69e109a553ae33c8c060e064fb8086818af87809429fe579c5d4f3",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "a-na a-wi-il-{d}iszkur",
+      "qi2-bi2-ma",
+      "um-ma {d}suen-i-din-nam-ma",
+      "{d}utu li-ba-al-li-it,-ka",
+      "a-na sza asz-pu-ra-kum",
+      "la te-eg-gi",
+      "ar-hi-isz szu-bi-lam"
+    ],
+    "reverse": []
+  },
+  "cost_usd": 0.090304,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:49.345970+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tafe341ecfa1f--2026-12-08T08-32-49.345970+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718770-WUj8TkMxR423e9GK8TiQ",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 6568,
+    "completion_tokens": 944
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photographs, so the transliteration below is largely a conjecture. Only the layout is reasonably secure: seven lines on the obverse, a blank reverse, and what looks like an Old Babylonian letter opening (address, \"qi2-bi2-ma\", \"um-ma ...\").\n\n```json\n{\n  \"obverse\": [\n    \"a-na a-wi-il-{d}iszkur\",\n    \"qi2-bi2-ma\",\n    \"um-ma {d}suen-i-din-nam-ma\",\n    \"{d}utu li-ba-al-li-it,-ka\",\n    \"a-na sza asz-pu-ra-kum\",\n    \"la te-eg-gi\",\n    \"ar-hi-isz szu-bi-lam\"\n  ],\n  \"reverse\": []\n}\n```\n\nThe personal names and the wording of lines 4–7 are guesses fitted to the visible sign shapes and spacing, not secure readings.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 16.086300833150744
+}

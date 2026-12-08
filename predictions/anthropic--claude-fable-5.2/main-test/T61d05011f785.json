@@ -1,0 +1,42 @@
+{
+  "id": "T61d05011f785",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "5571e93786c328b26cd10f797779965d1045158bb97e15ffbd561c957d4d6138",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) udu ba-usz2",
+      "ki x-x-x",
+      "kiszib3 x-x-x",
+      "iti sze-sag11-ku5",
+      "u4 2(u)-kam"
+    ],
+    "reverse": []
+  },
+  "cost_usd": 0.087424,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:39.669038+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T61d05011f785--2026-12-08T08-32-39.669038+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718759-JDGSsEtJR8egTbEeB5yg",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 7308,
+    "completion_tokens": 724
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) udu ba-usz2\",\n    \"ki x-x-x\",\n    \"kiszib3 x-x-x\",\n    \"iti sze-sag11-ku5\",\n    \"u4 2(u)-kam\"\n  ],\n  \"reverse\": []\n}\n```\n\nThis reading is largely a guess: the signs are too small and worn in the photographs for me to read with confidence. The numerals, the month name and the formula in line 1 are my best fit to the visible wedge shapes and to the usual pattern of small tags of this kind, not secure readings. The reverse shows no visible text, only what look like impressions and damage, so I have left it empty.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 11.759917791932821
+}

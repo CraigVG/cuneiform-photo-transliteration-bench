@@ -3,31 +3,41 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "0f4ac7b27e2d154336f83079623e204f3734573666dbffdb87ee579387a59f05",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "x x x x x x",
-      "x x x x [...]",
-      "x x x x x x",
-      "x x x x x x"
+      "mu-us-su-si-in",
+      "ki lugal-ibila"
     ],
     "reverse": [
-      "[ ]",
-      "[ ]",
-      "[ ]",
-      "[ ]"
+      "[x] x x [...]",
+      "[...] x x [...]",
+      "[...] x [...]"
     ]
   },
-  "cost_usd": 0.0002666,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:59:04.149151+00:00",
-  "generation": "gen-1796713144-MGucURs0t8dx7vtzGSmP",
+  "cost_usd": 0.0002633,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:19:17.430923+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T7cf614a5ac89--2026-12-08T09-19-17.430923+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721557-ldOdMVJqFCdPTQmREmT7",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 71
+    "completion_tokens": 60
   },
   "finish_reason": "stop",
-  "raw_output": "```\n{\n  \"obverse\": [\n    \"x x x x x x\",\n    \"x x x x [...]\",\n    \"x x x x x x\",\n    \"x x x x x x\"\n  ],\n  \"reverse\": [\n    \"[ ]\",\n    \"[ ]\",\n    \"[ ]\",\n    \"[ ]\"\n  ]\n}\n```",
-  "latency_s": 1.5019773752428591
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"mu-us-su-si-in\",\n    \"ki lugal-ibila\"\n  ],\n  \"reverse\": [\n    \"[x] x x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 1.494298208039254
 }

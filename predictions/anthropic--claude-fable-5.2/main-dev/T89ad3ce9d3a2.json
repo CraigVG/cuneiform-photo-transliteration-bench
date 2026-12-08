@@ -3,11 +3,45 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "9fc638d8d1edfaff88ea6b656da05f86b71afe093788f7c407a4db776acde3f1",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:34:56.067833+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.42305520782247186
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "x x x x",
+      "x x x gub-ba",
+      "ugula x x x",
+      "kiszib3 x x x"
+    ],
+    "reverse": [
+      "x x x",
+      "iti x x",
+      "mu {d}szu-{d}suen lugal-e",
+      "x x x mu-du3"
+    ]
+  },
+  "cost_usd": 0.204256,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T07:52:49.462641+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/T89ad3ce9d3a2--2026-12-08T07-52-49.462641+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716369-j7dTyexHoOOswCz2DAqa",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 19527,
+    "completion_tokens": 1201
+  },
+  "finish_reason": "stop",
+  "raw_output": "This reading is largely a best guess: the photographs are too worn and low-contrast for me to read most signs with confidence. I made out the general layout (five dense lines on the obverse, a line at the top of the reverse, a blank space, then a month line and a two-line year formula) and filled in a plausible Ur III work-assignment text around it. Treat every line as tentative, especially the personal name and the year formula.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"x x x x\",\n    \"x x x gub-ba\",\n    \"ugula x x x\",\n    \"kiszib3 x x x\"\n  ],\n  \"reverse\": [\n    \"x x x\",\n    \"iti x x\",\n    \"mu {d}szu-{d}suen lugal-e\",\n    \"x x x mu-du3\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 19.523592540994287
 }

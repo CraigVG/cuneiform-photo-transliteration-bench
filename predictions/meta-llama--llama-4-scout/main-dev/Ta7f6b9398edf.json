@@ -3,32 +3,42 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "734fa64ab9b77baaca8ccb001147f0b39c532de609d541e9ca00a201a670a92d",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "lu-ga-[s]a 1(ban2) 2(disu) 3(asz) [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]"
+      "dingir-szcr2-me-BAR.[...]",
+      "3(c) u 3(d)? [...]",
+      "[x] u [x] [...]"
     ],
     "reverse": [
-      "[...] x [...]",
-      "[...] x [...]",
       "[...] x [...]",
       "[...] x [...]",
       "[...] x [...]"
     ]
   },
-  "cost_usd": 0.000743,
+  "cost_usd": 0.0007331,
   "reserved_usd": "0.1316864",
-  "started_utc": "2026-12-08T06:41:25.043508+00:00",
-  "generation": "gen-1796712085-LLJnimD4tr0ehB0piHBK",
+  "started_utc": "2026-12-08T07:55:04.099324+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-dev/Ta7f6b9398edf--2026-12-08T07-55-04.099324+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716504-ggkeyKktJu3FX3u26TSs",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 111
+    "completion_tokens": 78
   },
   "finish_reason": "stop",
-  "latency_s": 3.9241946251131594
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"dingir-szcr2-me-BAR.[...]\",\n    \"3(c) u 3(d)? [...]\",\n    \"[x] u [x] [...]\"\n  ],\n  \"reverse\": [\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.7590157091617584
 }

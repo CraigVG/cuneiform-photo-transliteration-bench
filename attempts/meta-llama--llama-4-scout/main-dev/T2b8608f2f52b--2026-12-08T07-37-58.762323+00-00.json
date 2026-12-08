@@ -1,0 +1,22 @@
+{
+  "id": "T2b8608f2f52b",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "57af49b3046db6733e1b82e4e9326acca88ddebc0df7a317ad7aece921a1f3b2",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "rejected",
+  "lines": {},
+  "cost_usd": 0,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T07:37:58.762323+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-dev/T2b8608f2f52b--2026-12-08T07-37-58.762323+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "note": "HTTP 429",
+  "api_error_message": "Provider returned error",
+  "latency_s": 0.2789987497963011
+}

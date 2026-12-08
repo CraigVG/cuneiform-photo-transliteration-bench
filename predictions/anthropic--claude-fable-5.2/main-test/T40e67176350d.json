@@ -1,0 +1,48 @@
+{
+  "id": "T40e67176350d",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "2824b5231f38e26384210f528ac4d5e39eae025b61003c73cea749a45e25197a",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(asz) sze gur",
+      "x x x x",
+      "ki x-x-x-ta",
+      "{disz}x-x-x",
+      "szu ba-an-ti",
+      "iti x x"
+    ],
+    "reverse": [
+      "igi x x x",
+      "iti x u4 1(u)-kam",
+      "mu x x x x",
+      "x x x"
+    ]
+  },
+  "cost_usd": 0.08164,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:32.412327+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T40e67176350d--2026-12-08T08-32-32.412327+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718752-eL6cDDiEf5n17c6E971s",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 7160,
+    "completion_tokens": 609
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photographs: the surface is worn and most signs are indistinct. The reading below is a tentative reconstruction, with only the general layout (six lines on the obverse, four on the reverse above a ruling) reasonably secure.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) 2(asz) sze gur\",\n    \"x x x x\",\n    \"ki x-x-x-ta\",\n    \"{disz}x-x-x\",\n    \"szu ba-an-ti\",\n    \"iti x x\"\n  ],\n  \"reverse\": [\n    \"igi x x x\",\n    \"iti x u4 1(u)-kam\",\n    \"mu x x x x\",\n    \"x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 9.5506396247074
+}

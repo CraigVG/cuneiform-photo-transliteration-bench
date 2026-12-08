@@ -3,35 +3,44 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "3384855135228c4fec09d853522175f7f240c036bba884530a613af0716db26c",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "mu-sag nita [...]",
-      "en [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...]"
+      "lu2-ut-ru / ensi2 / ki en-me-li-bar-zi",
+      "iti pa-ud-du [...] / 1(u) sila4 [...]",
+      "1(asz) [...] / 1(u) 4(asz) [...]",
+      "[...] / [...]"
     ],
     "reverse": [
-      "1(ikkar) 1(u) [...]",
-      "3(asz) sze [...]",
-      "3(asz) [...]",
-      "[...] x [...]",
-      "[...] x [...]",
+      "1(u) 2(asz) [...]",
+      "1(asz) [...]",
+      "[...] / [...]",
       "[...]"
     ]
   },
-  "cost_usd": 0.0007424,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:22.726306+00:00",
-  "generation": "gen-1796713102-vZno8JgaqB36oQFcAO8T",
+  "cost_usd": 0.0007442,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:18.468532+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T24e9088717b6--2026-12-08T09-18-18.468532+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721498-oEMNnKUIU9vNocgTRkhn",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 109
+    "completion_tokens": 115
   },
   "finish_reason": "stop",
-  "raw_output": "```json\n{\n  \"obverse\": [\n    \"mu-sag nita [...]\",\n    \"en [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"1(ikkar) 1(u) [...]\",\n    \"3(asz) sze [...]\",\n    \"3(asz) [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...]\"\n  ]\n}\n```",
-  "latency_s": 4.286008667200804
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"lu2-ut-ru / ensi2 / ki en-me-li-bar-zi\",\n    \"iti pa-ud-du [...] / 1(u) sila4 [...]\",\n    \"1(asz) [...] / 1(u) 4(asz) [...]\",\n    \"[...] / [...]\"\n  ],\n  \"reverse\": [\n    \"1(u) 2(asz) [...]\",\n    \"1(asz) [...]\",\n    \"[...] / [...]\",\n    \"[...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.0608409172855318
 }

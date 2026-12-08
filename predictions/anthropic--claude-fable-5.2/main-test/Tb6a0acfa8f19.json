@@ -1,0 +1,46 @@
+{
+  "id": "Tb6a0acfa8f19",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "c7aa3214c83e1efa9c7b29581f8e1ead2ace322b2cc9af6b09e8f503adc5173b",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) kusz udu",
+      "x x x",
+      "ki lu2-kal-la-ta",
+      "kiszib3 x x x"
+    ],
+    "reverse": [
+      "[...] x x",
+      "x [...] x",
+      "iti x x",
+      "mu x x x ba-hul"
+    ]
+  },
+  "cost_usd": 0.139944,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:57.622469+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tb6a0acfa8f19--2026-12-08T08-31-57.622469+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718717-4hDVj7lde9CbQq5A47HX",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11603,
+    "completion_tokens": 1178
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) kusz udu\",\n    \"x x x\",\n    \"ki lu2-kal-la-ta\",\n    \"kiszib3 x x x\"\n  ],\n  \"reverse\": [\n    \"[...] x x\",\n    \"x [...] x\",\n    \"iti x x\",\n    \"mu x x x ba-hul\"\n  ]\n}\n```\n\nThis reading is largely tentative: the signs are hard to make out in these photographs, and only the general layout (four lines per face, an Ur III administrative receipt format) is reasonably secure. The specific words given on the obverse and the month and year formula on the reverse are best guesses from sign shapes, not confident readings.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 18.069202334154397
+}

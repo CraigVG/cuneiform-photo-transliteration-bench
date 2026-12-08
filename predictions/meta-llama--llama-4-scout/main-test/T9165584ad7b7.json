@@ -3,35 +3,48 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "74f8b7a64e718a255c1e626426795de32574c4d40d20079b87f339ad48d08c24",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "mu-sag-kal u4 3(u) nita2 u4 1(u) 1(asz) nita2 u4 2(u) 5(u) sila3 [...]",
-      "1(asz) sila3 szeg8 1(u) 1(asz) nita2 [...]",
-      "[...] 1(u) 5(asz) nita2 [...]",
-      "[...] 5(u) nita2 [...]",
-      "[...] 5(u) nita2 [...]",
-      "[...]"
+      "PISIRIxNE",
+      "SU xNE UGU",
+      "7(BAR) 1(PI) 4(BAN2) LA2 1(UAS2) SESZAMxNE",
+      "[...]",
+      "[...]",
+      "x xNE [...]"
     ],
     "reverse": [
-      "mu-sag-kal u4 3(u) nita2 u4 1(u) 1(asz) nita2 u4 2(u) 5(u) sila3 [...]",
-      "1(asz) sila3 szeg8 1(u) 1(asz) nita2 [...]",
-      "[...] 1(u) 5(asz) nita2 [...]",
-      "[...] 5(u) nita2 [...]",
-      "[...] 5(u) nita2 [...]",
+      "KI [...]",
+      "x [...]",
+      "U [...]",
+      "x [...]",
+      "x [...]",
       "[...]"
     ]
   },
-  "cost_usd": 0.0005543,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:59:09.840674+00:00",
-  "generation": "gen-1796713149-dVIPLJ63EPSgh1oQwCAn",
+  "cost_usd": 0.0005114,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:19:41.354876+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T9165584ad7b7--2026-12-08T09-19-41.354876+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721581-MKbGImNr1euh3UElbfRr",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 4775,
-    "completion_tokens": 256
+    "completion_tokens": 113
   },
   "finish_reason": "stop",
-  "raw_output": "```json\n{\n  \"obverse\": [\n    \"mu-sag-kal u4 3(u) nita2 u4 1(u) 1(asz) nita2 u4 2(u) 5(u) sila3 [...]\",\n    \"1(asz) sila3 szeg8 1(u) 1(asz) nita2 [...]\",\n    \"[...] 1(u) 5(asz) nita2 [...]\",\n    \"[...] 5(u) nita2 [...]\",\n    \"[...] 5(u) nita2 [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"mu-sag-kal u4 3(u) nita2 u4 1(u) 1(asz) nita2 u4 2(u) 5(u) sila3 [...]\",\n    \"1(asz) sila3 szeg8 1(u) 1(asz) nita2 [...]\",\n    \"[...] 1(u) 5(asz) nita2 [...]\",\n    \"[...] 5(u) nita2 [...]\",\n    \"[...] 5(u) nita2 [...]\",\n    \"[...]\"\n  ]\n}\n```",
-  "latency_s": 6.097546374890953
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"PISIRIxNE\",\n    \"SU xNE UGU\",\n    \"7(BAR) 1(PI) 4(BAN2) LA2 1(UAS2) SESZAMxNE\",\n    \"[...]\",\n    \"[...]\",\n    \"x xNE [...]\"\n  ],\n  \"reverse\": [\n    \"KI [...]\",\n    \"x [...]\",\n    \"U [...]\",\n    \"x [...]\",\n    \"x [...]\",\n    \"[...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.5721370833925903
 }

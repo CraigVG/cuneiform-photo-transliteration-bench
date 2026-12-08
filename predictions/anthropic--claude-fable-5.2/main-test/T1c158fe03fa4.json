@@ -1,0 +1,49 @@
+{
+  "id": "T1c158fe03fa4",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "ebf8219b921fbcd3433050d6786bb87f6f3b3e3696abf499c6d78d041d65e321",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) gin2 ku3-babbar",
+      "a-na szi-mi-im",
+      "ki {d}suen-i-qi2-sza-am",
+      "{disz}i3-li2-i-din-nam",
+      "dumu x x x",
+      "szu ba-an-ti",
+      "igi x x x",
+      "igi x x x"
+    ],
+    "reverse": [
+      "iti sze-sag11-ku5 u4 1(u)-kam",
+      "mu sa-am-su-i-lu-na lugal-e",
+      "x x x"
+    ]
+  },
+  "cost_usd": 0.061232,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:33:14.385618+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T1c158fe03fa4--2026-12-08T08-33-14.385618+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718794-nFsa3aU18K3ZNPUAJ1gv",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3309,
+    "completion_tokens": 869
+  },
+  "finish_reason": "stop",
+  "raw_output": "This reading is largely a best guess: the photograph is too small for me to read most signs with confidence, and I have reconstructed the lines from the visible layout and the usual form of an Old Babylonian receipt. Treat every line as uncertain.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) gin2 ku3-babbar\",\n    \"a-na szi-mi-im\",\n    \"ki {d}suen-i-qi2-sza-am\",\n    \"{disz}i3-li2-i-din-nam\",\n    \"dumu x x x\",\n    \"szu ba-an-ti\",\n    \"igi x x x\",\n    \"igi x x x\"\n  ],\n  \"reverse\": [\n    \"iti sze-sag11-ku5 u4 1(u)-kam\",\n    \"mu sa-am-su-i-lu-na lugal-e\",\n    \"x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.748987624887377
+}

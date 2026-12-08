@@ -1,0 +1,52 @@
+{
+  "id": "T560eb419c705",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "c2c3f00ebeffe236df9250dba08a9af2c41fb750a6845ca2d41b394de49c8ed5",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] x x [...]",
+      "x x x x [...]",
+      "x x x x x x",
+      "ki x x x x",
+      "{disz}x x x x x",
+      "szu ba-an-ti",
+      "x x x x x",
+      "x x x x [...]",
+      "igi x x [...]",
+      "igi x x [...]"
+    ],
+    "reverse": [
+      "[...] x x x [...]",
+      "iti x x x x",
+      "mu x x x x",
+      "x x x"
+    ]
+  },
+  "cost_usd": 0.084992,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:33.621219+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T560eb419c705--2026-12-08T08-32-33.621219+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718753-qus6e5amTEL6nlrn1dd7",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 6124,
+    "completion_tokens": 900
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"[...] x x [...]\",\n    \"x x x x [...]\",\n    \"x x x x x x\",\n    \"ki x x x x\",\n    \"{disz}x x x x x\",\n    \"szu ba-an-ti\",\n    \"x x x x x\",\n    \"x x x x [...]\",\n    \"igi x x [...]\",\n    \"igi x x [...]\"\n  ],\n  \"reverse\": [\n    \"[...] x x x [...]\",\n    \"iti x x x x\",\n    \"mu x x x x\",\n    \"x x x\"\n  ]\n}\n```\n\nThis is a low-confidence reading: the surface is too worn and encrusted in the photographs for me to identify most signs, so nearly every line is marked with x for unreadable signs. The few signs given (ki, szu ba-an-ti, igi, iti, mu) are tentative and rest on the expected layout of an Old Babylonian loan or receipt rather than on clear sign shapes. The line counts (about ten on the obverse, four above the ruling on the reverse) are approximate.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.976729708258063
+}

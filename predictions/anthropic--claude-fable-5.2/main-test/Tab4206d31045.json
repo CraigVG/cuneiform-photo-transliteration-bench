@@ -1,0 +1,46 @@
+{
+  "id": "Tab4206d31045",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "3ea73997b461167507e1c44a91ec0717e83ca98e082d61c37b133ded853a819c",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "kab2-ku5 e2-gibil-ta",
+      "x x a-sza3 x gub-ba",
+      "ugula lugal-x",
+      "kiszib3 x-x"
+    ],
+    "reverse": [
+      "iti x-x",
+      "mu {d}szu-{d}suen lugal uri5{ki}-ma-ke4",
+      "bad3 mar-tu mu-ri-iq-ti-id-ni-im mu-du3"
+    ]
+  },
+  "cost_usd": 0.129056,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:53.133898+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tab4206d31045--2026-12-08T08-31-53.133898+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718713-0sSGZaCPfpmi440C50dP",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11307,
+    "completion_tokens": 965
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"kab2-ku5 e2-gibil-ta\",\n    \"x x a-sza3 x gub-ba\",\n    \"ugula lugal-x\",\n    \"kiszib3 x-x\"\n  ],\n  \"reverse\": [\n    \"iti x-x\",\n    \"mu {d}szu-{d}suen lugal uri5{ki}-ma-ke4\",\n    \"bad3 mar-tu mu-ri-iq-ti-id-ni-im mu-du3\"\n  ]\n}\n```\n\nThis reading is tentative: the surface is worn and partly obscured by dark deposits, so much of it is reconstructed from standard formulae for this kind of work-assignment text rather than read sign by sign.\n\n- **Obverse:** the numeral count in line 1, the place name in line 2, and the personal names in lines 4–5 are uncertain; signs I could not make out are marked `x`.\n- **Reverse:** the month name is unread. The two-line year name is restored from the common Šu-Suen \"Amorite wall\" formula on the basis of a few visible signs, not read in full.\n- The seal impression on the reverse is omitted as instructed.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.70394533406943
+}

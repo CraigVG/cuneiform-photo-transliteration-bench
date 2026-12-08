@@ -1,0 +1,13 @@
+{
+  "id": "T10bab8f08a86",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "48c43404a59c2ceeea1f22b5de0d4c7439859fd7e3ef7e59b4ecd574af9f3702",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:17:58.049395+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721478-2Em99RISXNFHOl6E2pwF\",\"object\":\"chat.completion\",\"created\":1796721478,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```\\n{\\n  \\\"obverse\\\": [\\n    \\\"a [...]\\\",\\n    \\\"1(ik) erin2 [...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(ik) erin2 [...]\\\",\\n    \\\"a [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\",\\n    \\\"[...] [...]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":2453,\"completion_tokens\":113,\"total_tokens\":2566,\"cost\":0.0002792,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0002792,\"upstream_inference_prompt_cost\":0.0002453,\"upstream_inference_completions_cost\":0.0000339},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721478-2Em99RISXNFHOl6E2pwF",
+  "parse_status": "parsed",
+  "note": null
+}

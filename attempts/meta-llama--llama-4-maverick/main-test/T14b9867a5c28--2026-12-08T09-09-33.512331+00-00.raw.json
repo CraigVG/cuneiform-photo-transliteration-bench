@@ -1,0 +1,13 @@
+{
+  "id": "T14b9867a5c28",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "f132c780c81ac6bc3f384c6195dd486e280c224f97ace3eb79447396e8b41183",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:09:33.512331+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n\n         \n{\"id\":\"gen-1796720973-VGN3B1ObPJrxh3KZrBsl\",\"object\":\"chat.completion\",\"created\":1796720973,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 1(disz) sila3 kasz szesz\\\",\\n    \\\"1(u) 1(disz) sila3 ninda x x x\\\",\\n    \\\"1(u) 1(disz) sila3 kasz szesz\\\",\\n    \\\"1(u) 1(disz) sila3 ninda x x x\\\",\\n    \\\"1(u) 1(disz) sila3 kasz szesz\\\",\\n    \\\"1(u) 1(disz) sila3 ninda x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(u) 1(disz) sila3 kasz szesz\\\",\\n    \\\"1(u) 1(disz) sila3 ninda x x x\\\",\\n    \\\"1(u) 1(disz) sila3 kasz szesz\\\",\\n    \\\"1(u) 1(disz) sila3 ninda x x x\\\",\\n    \\\"1(u) 1(disz) sila3 kasz szesz\\\",\\n    \\\"1(u) 1(disz) sila3 ninda x x x\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7097,\"completion_tokens\":232,\"total_tokens\":7329,\"cost\":0.00270443,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00270443,\"upstream_inference_prompt_cost\":0.00247243,\"upstream_inference_completions_cost\":0.000232},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796720973-VGN3B1ObPJrxh3KZrBsl",
+  "parse_status": "parsed",
+  "note": null
+}

@@ -1,0 +1,13 @@
+{
+  "id": "T37bb93392318",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "7777757ace8e7dabd30229fd7c1d1acde085e58f1c55813153231d3dbc55b11c",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:18:27.873308+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721507-GpfeGbZkhW53u91LCgtI\",\"object\":\"chat.completion\",\"created\":1796721507,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```\\n{\\n  \\\"obverse\\\": [\\n    \\\"ugula u3 lu2-kin-gi-a\\\",\\n    \\\"mu en-iti-sa3 ba-za-ar\\\",\\n    \\\"mu us-su-ra sa3-du10-ga\\\",\\n    \\\"mu en-iti-sa3 ba-za-ar\\\",\\n    \\\"mu us-su-ra sa3-du10-ga\\\",\\n    \\\"mu en-iti-sa3 ba-za-ar\\\",\\n    \\\"mu us-su-ra sa3-du10-ga\\\",\\n    \\\"mu en-iti-sa3 ba-za-ar\\\",\\n    \\\"mu us-su-ra sa3-du10-ga\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"ugula u3 lu2-kin-gi-a\\\",\\n    \\\"mu en-iti-sa3 ba-za-ar\\\",\\n    \\\"mu us-su-ra sa3-du10-ga\\\",\\n    \\\"mu en-iti-sa3 ba-za-ar\\\",\\n    \\\"mu us-su-ra sa3-du10-ga\\\",\\n    \\\"mu en-iti-sa3 ba-za-ar\\\",\\n    \\\"mu us-su-ra sa3-du10-ga\\\",\\n    \\\"mu en-iti-sa3 ba-za-ar\\\",\\n    \\\"mu us-su-ra sa3-du10-ga\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":2453,\"completion_tokens\":238,\"total_tokens\":2691,\"cost\":0.0003167,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0003167,\"upstream_inference_prompt_cost\":0.0002453,\"upstream_inference_completions_cost\":0.0000714},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721507-GpfeGbZkhW53u91LCgtI",
+  "parse_status": "parsed",
+  "note": null
+}

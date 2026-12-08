@@ -1,0 +1,46 @@
+{
+  "id": "T9c0ea9e26b5b",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "94766273c43455e7988453d0446c16cfa2156eec6aa76ae7b69fcaff430e1667",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "ka i7-da-ta",
+      "e2-amar-ra-sze3",
+      "gi ga6-ga2",
+      "ugula lugal-e2-mah-e"
+    ],
+    "reverse": [
+      "kiszib3 lu2-kal-la",
+      "iti szu-numun",
+      "mu us2-sa si-ma-num2{ki}"
+    ]
+  },
+  "cost_usd": 0.129232,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:47.229107+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T9c0ea9e26b5b--2026-12-08T08-31-47.229107+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718707-KX7LzEtcNz6rdn4Wk6U4",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11529,
+    "completion_tokens": 925
+  },
+  "finish_reason": "stop",
+  "raw_output": "This is a best-effort reading from the photographs: the tablet is worn, so most signs are uncertain and the lines follow the pattern of a typical Ur III labour receipt rather than a secure sign-by-sign reading.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"ka i7-da-ta\",\n    \"e2-amar-ra-sze3\",\n    \"gi ga6-ga2\",\n    \"ugula lugal-e2-mah-e\"\n  ],\n  \"reverse\": [\n    \"kiszib3 lu2-kal-la\",\n    \"iti szu-numun\",\n    \"mu us2-sa si-ma-num2{ki}\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 14.554302874952555
+}

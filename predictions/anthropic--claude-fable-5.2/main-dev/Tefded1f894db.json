@@ -3,11 +3,50 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "05d6bbcb480623acc14f902ccdecc1ed046de91adb354a80890d4027e296c325",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:35:51.475949+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.37316791620105505
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) udu u4 2(u) 1(disz)-kam",
+      "1(u) udu u4 2(u) 2(disz)-kam",
+      "5(disz) udu u4 2(u) 3(disz)-kam",
+      "1(u) 4(disz) udu u4 2(u) 4(disz)-kam",
+      "7(disz) udu u4 2(u) 5(disz)-kam",
+      "1(u) udu u4 2(u) 6(disz)-kam",
+      "8(disz) udu u4 2(u) 7(disz)-kam",
+      "3(disz) udu u4 2(u) 8(disz)-kam"
+    ],
+    "reverse": [
+      "5(disz) udu u4 2(u) 9(disz)-kam",
+      "szu-nigin 1(gesz2) 1(u) 4(disz) udu",
+      "ki ab-ba-sa6-ga-ta",
+      "na-lu5 i3-dab5",
+      "iti ezem-{d}nin-a-zu",
+      "mu en-unu6-gal {d}inanna ba-hun"
+    ]
+  },
+  "cost_usd": 0.081464,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T08:09:56.021249+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/Tefded1f894db--2026-12-08T08-09-56.021249+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796717396-1YhiP9vUeaI99c8zl1jd",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3753,
+    "completion_tokens": 1286
+  },
+  "finish_reason": "stop",
+  "raw_output": "Best-effort reading only: the photograph is too small for me to verify individual signs, so the numerals, the recipient's name, the month and the year name are largely conjectural. It appears to be an Ur III (Drehem-type) receipt of animals listed by day.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) 2(diš) udu u4 2(u) 1(diš)-kam\",\n    \"1(u) udu u4 2(u) 2(diš)-kam\",\n    \"5(diš) udu u4 2(u) 3(diš)-kam\",\n    \"1(u) 4(diš) udu u4 2(u) 4(diš)-kam\",\n    \"7(diš) udu u4 2(u) 5(diš)-kam\",\n    \"1(u) udu u4 2(u) 6(diš)-kam\",\n    \"8(diš) udu u4 2(u) 7(diš)-kam\",\n    \"3(diš) udu u4 2(u) 8(diš)-kam\"\n  ],\n  \"reverse\": [\n    \"5(diš) udu u4 2(u) 9(diš)-kam\",\n    \"šu-nigin 1(geš2) 1(u) 4(diš) udu\",\n    \"ki ab-ba-sa6-ga-ta\",\n    \"na-lu5 i3-dab5\",\n    \"iti ezem-{d}nin-a-zu\",\n    \"mu en-unu6-gal {d}inanna ba-hun\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 15.815505499951541
 }

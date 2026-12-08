@@ -3,17 +3,44 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "a3ae120d7d38e115b05e05c04aab3b7d549752e8701e67d8b4060279a18ff9c9",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "invalid",
-  "lines": {},
-  "cost_usd": 0.0008597,
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "ba-usz2 e-na [...]",
+      "Nin-urta2 [...]",
+      "[...] x [...]",
+      "[...] [...]"
+    ],
+    "reverse": [
+      "1(u) 2(ik)u3 [...]",
+      "mu [...]",
+      "[...] [...]",
+      "[...] [...]"
+    ]
+  },
+  "cost_usd": 0.0002699,
   "reserved_usd": "0.1316864",
-  "started_utc": "2026-12-08T06:30:00.320306+00:00",
-  "generation": "gen-1796711401-L7B7aH65Ve5L4VL26tw9",
+  "started_utc": "2026-12-08T07:37:06.457404+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-dev/T189b4691374e--2026-12-08T07-37-06.457404+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715426-VKDMV31TfXwK8SqKeGD4",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 2048
+    "completion_tokens": 82
   },
-  "note": "Refusal, malformed, or missing JSON face arrays",
-  "latency_s": 40.37016358273104
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"ba-uš2 e-na [...]\",\n    \"Nin-urta2 [...]\",\n    \"[...] x [...]\",\n    \"[...] [...]\"\n  ],\n  \"reverse\": [\n    \"1(u) 2(ik)u3 [...]\",\n    \"mu [...]\",\n    \"[...] [...]\",\n    \"[...] [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.53405479202047
 }

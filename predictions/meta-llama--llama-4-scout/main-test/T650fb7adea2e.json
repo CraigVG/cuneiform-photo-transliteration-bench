@@ -3,33 +3,46 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "fdb6647d01d79636a43392766e21ca9de4a491bde6d4988869fc68372a36dc3b",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "x x x [...]",
-      "[...] x x x x x x x x",
-      "[...] x x x x x x x x",
-      "[...] x x x x x x x x",
-      "[...] x x x x x x x x"
+      "x x x x x x x x x",
+      "x x x x x [...] [...]",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x"
     ],
     "reverse": [
-      "x x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x x",
-      "x x x x x x x x"
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x"
     ]
   },
-  "cost_usd": 0.0002855,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:57.080944+00:00",
-  "generation": "gen-1796713137-0fLEDJm4NF1SwvLEGRbH",
+  "cost_usd": 0.0002867,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:59.619262+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T650fb7adea2e--2026-12-08T09-18-59.619262+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721539-l755TUJwp1fQSxRmMFaA",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 134
+    "completion_tokens": 138
   },
   "finish_reason": "stop",
-  "raw_output": "```\n{\n  \"obverse\": [\n    \"x x x [...]\",\n    \"[...] x x x x x x x x\",\n    \"[...] x x x x x x x x\",\n    \"[...] x x x x x x x x\",\n    \"[...] x x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x x\",\n    \"x x x x x x x x\"\n  ]\n}\n```",
-  "latency_s": 2.566155791748315
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"x x x x x x x x x\",\n    \"x x x x x [...] [...]\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.7367474171333015
 }

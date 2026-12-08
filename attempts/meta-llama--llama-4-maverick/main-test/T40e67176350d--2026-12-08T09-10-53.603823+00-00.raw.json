@@ -1,0 +1,13 @@
+{
+  "id": "T40e67176350d",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "2824b5231f38e26384210f528ac4d5e39eae025b61003c73cea749a45e25197a",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:10:53.603823+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796721053-URKQLNAwGpX0euh1CZ0E\",\"object\":\"chat.completion\",\"created\":1796721053,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) 1/2(disz) sila3 sze gur\\\",\\n    \\\"sza3-gal udu nita2\\\",\\n    \\\"sza3 {d}iszkur-ra\\\",\\n    \\\"iti sze-sag11-ku5 u4 1(u) 4(disz)-kam\\\",\\n    \\\"mu {d}amar-{d}suen lugal-e ur-bi2-lum{ki} mu-hul\\\",\\n    \\\"1(disz) 1/2(disz) sila3 sze gur\\\",\\n    \\\"sza3-gal udu nita2\\\",\\n    \\\"sza3 {d}iszkur-ra\\\",\\n    \\\"iti sze-sag11-ku5 u4 1(u) 4(disz)-kam\\\",\\n    \\\"mu {d}amar-{d}suen lugal-e ur-bi2-lum{ki} mu-hul\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"lu2-{d}iszkur\\\",\\n    \\\"1(disz) 1/2(disz) sila3 sze gur\\\",\\n    \\\"sza3-gal udu nita2\\\",\\n    \\\"sza3 {d}iszkur-ra\\\",\\n    \\\"iti sze-sag11-ku5 u4 1(u) 4(disz)-kam\\\",\\n    \\\"mu {d}amar-{d}suen lugal-e ur-bi2-lum{ki} mu-hul\\\",\\n    \\\"x [...]\\\",\\n    \\\"x [...]\\\",\\n    \\\"x [...]\\\",\\n    \\\"x [...] x\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4775,\"completion_tokens\":327,\"total_tokens\":5102,\"cost\":0.00198673,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00198673,\"upstream_inference_prompt_cost\":0.00165973,\"upstream_inference_completions_cost\":0.000327},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721053-URKQLNAwGpX0euh1CZ0E",
+  "parse_status": "parsed",
+  "note": null
+}

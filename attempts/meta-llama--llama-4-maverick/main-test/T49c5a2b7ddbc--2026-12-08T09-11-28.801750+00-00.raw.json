@@ -1,0 +1,13 @@
+{
+  "id": "T49c5a2b7ddbc",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "3f1d35ca3944e5bc30b7cc32d720cecee8c7ecf028974a063c6cc0982324957d",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:11:28.801750+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796721088-UHnctwe30VLUMM9D9ncq\",\"object\":\"chat.completion\",\"created\":1796721088,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) sila3 kasz\\\",\\n    \\\"1(disz) sila3 ninda x [...] x\\\",\\n    \\\"1(disz) sila3 kasz\\\",\\n    \\\"1(disz) sila3 ninda x x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"szu-nigin2 4(disz) sila3 ninda\\\",\\n    \\\"szu-nigin2 2(disz) sila3 kasz\\\",\\n    \\\"iti sze-sag11-ku5\\\",\\n    \\\"mu en-mah-gal-an-na en {d}utu ba-hun\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":2598,\"completion_tokens\":135,\"total_tokens\":2733,\"cost\":0.00103278,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00103278,\"upstream_inference_prompt_cost\":0.00089778,\"upstream_inference_completions_cost\":0.000135},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721088-UHnctwe30VLUMM9D9ncq",
+  "parse_status": "parsed",
+  "note": null
+}

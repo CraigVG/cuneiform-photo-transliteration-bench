@@ -3,17 +3,31 @@
   "system": "openai/gpt-6.2-sol",
   "input_hash": "12f6b1651493addece772d69de8d7af577ccf9bfbcdc14a5180085c8fa0b0838",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "invalid",
+  "status": "unparseable",
   "lines": {},
   "cost_usd": 0.0465335,
-  "reserved_usd": "2.6454800",
-  "started_utc": "2026-12-08T06:32:33.921201+00:00",
-  "generation": "gen-1796711554-550q0oLpgU2SMJBKkzF1",
+  "reserved_usd": "5.280720",
+  "started_utc": "2026-12-08T07:39:35.533432+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/openai--gpt-6.2-sol/main-dev/T3f7df281e7f6--2026-12-08T07-39-35.533432+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 2.0,
+    "completion": 10.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715575-t1F0fKVd8GYtZRzlQ4Nn",
   "served_model": "openai/gpt-6.2-sol",
   "usage": {
     "prompt_tokens": 10422,
     "completion_tokens": 2048
   },
-  "note": "Refusal, malformed, or missing JSON face arrays",
-  "latency_s": 49.38134558266029
+  "finish_reason": "length",
+  "raw_output": "{\n  \"obverse\": [\n    \"1(gesz2) 5(u) 5(disz) udu\",\n    \"3(disz) x\",\n    \"2(disz) x\",\n    \"x x x x\",\n    \"ki x-x-ta\",\n    \"x x",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": null,
+  "unicode_signs": false,
+  "parse_status": "unparseable",
+  "latency_s": 49.33061337471008
 }

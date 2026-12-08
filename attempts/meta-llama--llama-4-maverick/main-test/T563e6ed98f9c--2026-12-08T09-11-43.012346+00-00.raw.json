@@ -1,0 +1,13 @@
+{
+  "id": "T563e6ed98f9c",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "ba14c25e9e0c94bcf39309383e3bd9d9b10f2bc3707c85d66197eeb9f04a4453",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:11:43.012346+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796721103-YrPTP1Ux1uRVRYmBEVRB\",\"object\":\"chat.completion\",\"created\":1796721103,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 1(gesz2) gur\\\",\\n    \\\"sza3 x x x x\\\",\\n    \\\"x x x x x x x x\\\",\\n    \\\"x x x x x x x x\\\",\\n    \\\"x x x x x x x x\\\",\\n    \\\"x x x x x x x x\\\",\\n    \\\"x x x x x x x x\\\",\\n    \\\"x x x x x x x x\\\",\\n    \\\"x x x x x x x x\\\",\\n    \\\"x x x x x x x x\\\",\\n    \\\"x x x x x x x x\\\",\\n    \\\"x x x x x x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"[]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4775,\"completion_tokens\":160,\"total_tokens\":4935,\"cost\":0.00181973,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00181973,\"upstream_inference_prompt_cost\":0.00165973,\"upstream_inference_completions_cost\":0.00016},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721103-YrPTP1Ux1uRVRYmBEVRB",
+  "parse_status": "parsed",
+  "note": null
+}

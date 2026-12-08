@@ -1,0 +1,13 @@
+{
+  "id": "T6b0731d46a99",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "eddae4fbf938810ccdfdf8c4b1a6bfc89787369d9cb9dc5e505ebfa9c69b997c",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:12:19.843507+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796721139-f4dau29SuJxwUbsnOR33\",\"object\":\"chat.completion\",\"created\":1796721139,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 1(disz) masz2-sze3\\\",\\n    \\\"sze3-bi 1(asz) 1(barig) 4(ban2) gur\\\",\\n    \\\"sze3 lugal\\\",\\n    \\\"a2 lu2 hun-ga2\\\",\\n    \\\"1(u) 1(disz) masz2-sze3\\\",\\n    \\\"sze3-bi 1(asz) 1(barig) 4(ban2) gur\\\",\\n    \\\"sze3 lugal\\\",\\n    \\\"a2 lu2 hun-ga2\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"szunigin 2(u) 2(disz) masz2-sze3\\\",\\n    \\\"sze3-bi 3(asz) 2(barig) 3(ban2) 8(disz) sila3 gur\\\",\\n    \\\"sze3 lugal\\\",\\n    \\\"a2 lu2 hun-ga2\\\",\\n    \\\"iti nesag2-ta\\\",\\n    \\\"iti ezem-dsul-gi-ra-sze3\\\",\\n    \\\"mu en {d}inanna masz-e ab-ba hu-luh-ha ba-hun\\\"\\n  ],\\n  \\\"unplaced\\\": []\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7097,\"completion_tokens\":255,\"total_tokens\":7352,\"cost\":0.00272743,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00272743,\"upstream_inference_prompt_cost\":0.00247243,\"upstream_inference_completions_cost\":0.000255},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721139-f4dau29SuJxwUbsnOR33",
+  "parse_status": "parsed",
+  "note": null
+}

@@ -3,11 +3,45 @@
   "system": "openai/gpt-6.2-astra",
   "input_hash": "d5c4a41d2a225052f0ff0d647937e2318fb2c81c595fa4192283c0f6661ceeff",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.58192",
-  "started_utc": "2026-12-08T06:33:57.651044+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.2727682921104133
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 8(asz) x x x",
+      "x x x x",
+      "x x x",
+      "ka x x x",
+      "ki x x-ta",
+      "x x x"
+    ],
+    "reverse": [
+      "x x x-a",
+      "mu en {d}x x x",
+      "ba-hun"
+    ]
+  },
+  "cost_usd": 0.139514,
+  "reserved_usd": "21.12288",
+  "started_utc": "2026-12-08T08:23:36.209713+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/openai--gpt-6.2-astra/main-dev/T67ec715c77a9--2026-12-08T08-23-36.209713+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718216-o2lJHyJ6xwrG5483hxsQ",
+  "served_model": "openai/gpt-6.2-astra",
+  "usage": {
+    "prompt_tokens": 10268,
+    "completion_tokens": 921
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"1(u) 8(asz) x x x\",\n    \"x x x x\",\n    \"x x x\",\n    \"ka x x x\",\n    \"ki x x-ta\",\n    \"x x x\"\n  ],\n  \"reverse\": [\n    \"x x x-a\",\n    \"mu en {d}x x x\",\n    \"ba-hun\"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 48.781570124905556
 }

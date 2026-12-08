@@ -3,33 +3,46 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "c69d9cc0939734c35af6d2495081b1b4e2b97540bb21448bf0cefbaad7d5ad87",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "mu-sar sag-kas4 nita1-asag [...]",
-      "[...] nita1-asag [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]"
+      "en 1(ff) 1(barr) 1(gesz) 1(u) 5(n) sze 1(ff) 1(barr) [...]",
+      "erin 2(ff) 2(barr) 1(gesz) 1(u) 5(n) sze 1(ff) 1(barr) [...]",
+      "erin 2(ff) 2(barr) 1(gesz) 1(u) 5(n) sze 1(ff) 1(barr) [...]",
+      "erin 2(ff) 2(barr) 1(gesz) 1(u) 5(n) sze 1(ff) 1(barr) [...]",
+      "erin 2(ff) 2(barr) 1(gesz) 1(u) 5(n) sze 1(ff) 1(barr) [...]"
     ],
     "reverse": [
-      "mu-sar sag-kas4 nita1-asag [...]",
-      "[...] nita1-asag [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]"
+      "erin 2(ff) 2(barr) 1(gesz) 1(u) 5(n) sze 1(ff) 1(barr) [...]",
+      "erin 2(ff) 2(barr) 1(gesz) 1(u) 5(n) sze 1(ff) 1(barr) [...]",
+      "erin 2(ff) 2(barr) 1(gesz) 1(u) 5(n) sze 1(ff) 1(barr) [...]",
+      "erin 2(ff) 2(barr) 1(gesz) 1(u) 5(n) sze 1(ff) 1(barr) [...]",
+      "erin 2(ff) 2(barr) 1(gesz) 1(u) 5(n) sze 1(ff) 1(barr) [...]"
     ]
   },
-  "cost_usd": 0.0002843,
-  "reserved_usd": "0.1316864",
-  "started_utc": "2026-12-08T06:27:04.478855+00:00",
-  "generation": "gen-1796711224-No6ewqnbBEAC7f38P51I",
+  "cost_usd": 0.0003677,
+  "reserved_usd": "0.1359872",
+  "started_utc": "2026-12-08T07:31:29.297505+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-dev/T012f5d78519d--2026-12-08T07-31-29.297505+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715089-wN1tJspC2duUIbPyAIPU",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 130
+    "completion_tokens": 408
   },
-  "latency_s": 3.338888125028461
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"en 1(ff) 1(barr) 1(geš) 1(u) 5(n) še 1(ff) 1(barr) [...]\",\n    \"erin 2(ff) 2(barr) 1(geš) 1(u) 5(n) še 1(ff) 1(barr) [...]\",\n    \"erin 2(ff) 2(barr) 1(geš) 1(u) 5(n) še 1(ff) 1(barr) [...]\",\n    \"erin 2(ff) 2(barr) 1(geš) 1(u) 5(n) še 1(ff) 1(barr) [...]\",\n    \"erin 2(ff) 2(barr) 1(geš) 1(u) 5(n) še 1(ff) 1(barr) [...]\"\n  ],\n  \"reverse\": [\n    \"erin 2(ff) 2(barr) 1(geš) 1(u) 5(n) še 1(ff) 1(barr) [...]\",\n    \"erin 2(ff) 2(barr) 1(geš) 1(u) 5(n) še 1(ff) 1(barr) [...]\",\n    \"erin 2(ff) 2(barr) 1(geš) 1(u) 5(n) še 1(ff) 1(barr) [...]\",\n    \"erin 2(ff) 2(barr) 1(geš) 1(u) 5(n) še 1(ff) 1(barr) [...]\",\n    \"erin 2(ff) 2(barr) 1(geš) 1(u) 5(n) še 1(ff) 1(barr) [...]\"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 10.165414083749056
 }

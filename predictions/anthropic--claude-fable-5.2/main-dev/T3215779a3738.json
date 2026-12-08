@@ -3,11 +3,44 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "1c58b371e1f57d2ae89fb36f09ce1b896cace31b1d736cc7c54e083f410bd7f7",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:31:59.878990+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.5132838329300284
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) gin2 ku3-babbar",
+      "ki x x x",
+      "szu ti-a x x",
+      "iti x x u4 4(disz)-kam"
+    ],
+    "reverse": [
+      "x x x x",
+      "mu x x x",
+      "x x x x",
+      "x x x x"
+    ]
+  },
+  "cost_usd": 0.072696,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T07:53:21.011524+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/T3215779a3738--2026-12-08T07-53-21.011524+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716401-YTZyYmpLrrWf3Pzmvjcp",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4962,
+    "completion_tokens": 825
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) gin2 ku3-babbar\",\n    \"ki x x x\",\n    \"szu ti-a x x\",\n    \"iti x x u4 4(disz)-kam\"\n  ],\n  \"reverse\": [\n    \"x x x x\",\n    \"mu x x x\",\n    \"x x x x\",\n    \"x x x x\"\n  ]\n}\n```\n\nThis reading is largely tentative: the signs are small and worn in the photograph. The opening \"1(u) gin2 ku3-babbar\", \"szu ti-a\" and the date formula are best guesses from the visible wedge shapes, not secure readings. The reverse is marked as unreadable signs apart from a probable \"mu\" opening the second line.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.995501458179206
 }

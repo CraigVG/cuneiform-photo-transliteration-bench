@@ -3,17 +3,60 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "6ea236e046b316d90df138ac88010244bc6dc7d287c02f04b7c31ec7dc4778de",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "invalid",
-  "lines": {},
-  "cost_usd": 0.080096,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:30:40.963134+00:00",
-  "generation": "gen-1796711441-kQy2LLq1XR5NMsBTY2y7",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "a-na a-wi-il-{d}[...]",
+      "qi2-bi2-ma",
+      "um-ma x x x-ma",
+      "{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka",
+      "asz-szum x x x sza ta-asz-pu-ra-am",
+      "x x x x a-na x x x",
+      "x x x u2-ul i-di-in",
+      "a-na x x x x x x",
+      "x x x x asz-pu-ra-am",
+      "x x x x x x x",
+      "x x x sza x x x",
+      "x x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x x",
+      "a-na x x x x x",
+      "x x x i-na x x x",
+      "x x x x x x x",
+      "u3 x x x x x x",
+      "x x x x li-il-qe2",
+      "x x x x x x x",
+      "a-na x x x x x",
+      "x x x x x x",
+      "x x x szu-bi-lam",
+      "x x x x x x",
+      "x x x x x"
+    ]
+  },
+  "cost_usd": 0.090496,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T07:44:39.138557+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/T1b8734d847ac--2026-12-08T07-44-39.138557+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715879-WP5tMVvhmfIASpgTMTxK",
   "served_model": "anthropic/claude-fable-5.2",
   "usage": {
     "prompt_tokens": 6272,
-    "completion_tokens": 748
+    "completion_tokens": 1008
   },
-  "note": "Refusal, malformed, or missing JSON face arrays",
-  "latency_s": 11.512110583018512
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"a-na a-wi-il-{d}[...]\",\n    \"qi2-bi2-ma\",\n    \"um-ma x x x-ma\",\n    \"{d}utu u3 {d}marduk li-ba-al-li-t,u2-ka\",\n    \"asz-szum x x x sza ta-asz-pu-ra-am\",\n    \"x x x x a-na x x x\",\n    \"x x x u2-ul i-di-in\",\n    \"a-na x x x x x x\",\n    \"x x x x asz-pu-ra-am\",\n    \"x x x x x x x\",\n    \"x x x sza x x x\",\n    \"x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x\",\n    \"a-na x x x x x\",\n    \"x x x i-na x x x\",\n    \"x x x x x x x\",\n    \"u3 x x x x x x\",\n    \"x x x x li-il-qe2\",\n    \"x x x x x x x\",\n    \"a-na x x x x x\",\n    \"x x x x x x\",\n    \"x x x szu-bi-lam\",\n    \"x x x x x x\",\n    \"x x x x x\"\n  ]\n}\n```\n\nThis transliteration is largely a placeholder: I could not read most signs from the photographs with confidence. The line counts (about twelve per face) are approximate. The opening lines follow the standard Old Babylonian letter formula, which I assumed from the tablet's layout rather than read sign by sign. The few words given in the body (e.g. \"ta-asz-pu-ra-am\", \"li-il-qe2\", \"szu-bi-lam\") are tentative guesses, not secure readings.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 14.42898783320561
 }

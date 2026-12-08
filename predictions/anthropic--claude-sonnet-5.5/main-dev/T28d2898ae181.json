@@ -3,17 +3,43 @@
   "system": "anthropic/claude-sonnet-5.5",
   "input_hash": "8663cc4d9dbcaf832bb39909ac712a4c697bc21c003be9b6b46d932e4b72c9e1",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "invalid",
-  "lines": {},
-  "cost_usd": 0.011824,
-  "reserved_usd": "2.5204800",
-  "started_utc": "2026-12-08T06:31:30.228451+00:00",
-  "generation": "gen-1796711490-IpjWWa2Fq9SkAqLqs3mj",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x",
+      "x x x x",
+      "x x x",
+      "x x x x",
+      "x x x",
+      "x x x",
+      "x x x",
+      "x x x"
+    ],
+    "reverse": []
+  },
+  "cost_usd": 0.013034,
+  "reserved_usd": "4.020480",
+  "started_utc": "2026-12-08T07:37:49.649896+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-sonnet-5.5/main-dev/T28d2898ae181--2026-12-08T07-37-49.649896+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 2.0,
+    "completion": 10.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715469-Qj1EcPfeACQEZ0cizsHy",
   "served_model": "anthropic/claude-sonnet-5.5",
   "usage": {
     "prompt_tokens": 3827,
-    "completion_tokens": 417
+    "completion_tokens": 538
   },
-  "note": "Refusal, malformed, or missing JSON face arrays",
-  "latency_s": 4.757975250016898
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"x x x\",\n    \"x x x x\",\n    \"x x x\",\n    \"x x x x\",\n    \"x x x\",\n    \"x x x\",\n    \"x x x\",\n    \"x x x\"\n  ],\n  \"reverse\": []\n}\n```\n\nI could not read the signs reliably at this resolution, so the obverse is only a rough line count, with every sign marked x. The reverse looks uninscribed in the photographs, apart from a large depression, so I left it as an empty array.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 5.62708808388561
 }

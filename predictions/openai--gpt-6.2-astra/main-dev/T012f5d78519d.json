@@ -3,37 +3,52 @@
   "system": "openai/gpt-6.2-astra",
   "input_hash": "c69d9cc0939734c35af6d2495081b1b4e2b97540bb21448bf0cefbaad7d5ad87",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "x x x x",
-      "x x x",
-      "x x x x",
-      "x x x x",
-      "x x x x",
-      "x x x x",
-      "x x x x x",
+      "igi x x x",
       "x x x",
       "x x x x x",
-      "[...] x"
+      "x x x x x",
+      "ki lugal-x-x-x",
+      "x x x x",
+      "ki {d}utu-x-x-x",
+      "x x x",
+      "igi ki-lugal-x-x-x",
+      "[...] x x"
     ],
     "reverse": [
+      "igi x [...]",
       "x x [...]",
-      "x x x [...]",
       "x x x",
-      "x x x x x",
-      "x x x x x",
+      "igi x x x x",
+      "igi ki-lugal-x-x",
       "x x x"
     ]
   },
-  "cost_usd": 0.053174,
-  "reserved_usd": "10.58192",
-  "started_utc": "2026-12-08T06:27:29.054988+00:00",
-  "generation": "gen-1796711249-jHKBhuXqKypAETy0G4jH",
+  "cost_usd": 0.070694,
+  "reserved_usd": "28.68000",
+  "started_utc": "2026-12-08T07:33:52.097542+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/openai--gpt-6.2-astra/main-dev/T012f5d78519d--2026-12-08T07-33-52.097542+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715232-Y5GLS80wYsM0PypMfxv9",
   "served_model": "openai/gpt-6.2-astra",
   "usage": {
     "prompt_tokens": 2894,
-    "completion_tokens": 606
+    "completion_tokens": 1044
   },
-  "latency_s": 24.801090790890157
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"igi x x x\",\n    \"x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"ki lugal-x-x-x\",\n    \"x x x x\",\n    \"ki {d}utu-x-x-x\",\n    \"x x x\",\n    \"igi ki-lugal-x-x-x\",\n    \"[...] x x\"\n  ],\n  \"reverse\": [\n    \"igi x [...]\",\n    \"x x [...]\",\n    \"x x x\",\n    \"igi x x x x\",\n    \"igi ki-lugal-x-x\",\n    \"x x x\"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 39.86973045906052
 }

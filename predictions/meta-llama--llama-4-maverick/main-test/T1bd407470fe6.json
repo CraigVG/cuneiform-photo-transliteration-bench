@@ -3,32 +3,66 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "e9d658433ab3a19487258d7b2c65bb68f4ebe353f042526b3da7190e9166bec5",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1(u) 1(disz) sila3 kasz szesz",
-      "1(u) 1(disz) sila3 ninda x [...] x",
-      "1(u) 1(disz) sila3 ziz2 gur",
-      "1(u) 1(disz) sila3 sze gur",
-      "1(u) 1(disz) sila3 sze gur"
+      "1(u) 1(disz) masz2 [...]",
+      "sag-bi x [...]",
+      "1(u) 4(disz) udu nita2",
+      "sag-bi 1(u) 2(disz) 1/2(disz)",
+      "1(u) masz2 gal",
+      "sag-bi 1(u) 1(disz) 1/2(disz)",
+      "1(u) 4(disz) sila4",
+      "sag-bi 1(u) 1(disz) 1/2(disz)",
+      "1(u) 1(disz) udu nita2",
+      "sag-bi 1(u) 1(disz)",
+      "1(u) 2(disz) masz2 gal",
+      "sag-bi 1(u) 1(disz)",
+      "szunigin 4(u) 7(disz) udu nita2 masz2 gal",
+      "sag-bi 3(u) 7(disz) 1/2(disz)",
+      "mu-kux(DU)-a"
     ],
     "reverse": [
-      "1(u) 1(disz) sila3 kasz szesz",
-      "1(u) 1(disz) sila3 ninda x [...] x",
-      "1(u) 1(disz) sila3 ziz2 gur",
-      "1(u) 1(disz) sila3 sze gur",
-      "1(u) 1(disz) sila3 sze gur"
+      "1(u) 4(disz) sila4",
+      "sag-bi 1(u) 4(disz)",
+      "1(u) 1(disz) sila4",
+      "sag-bi 1(u) 1(disz)",
+      "1(u) 2(disz) masz2 gal",
+      "sag-bi 1(u) 2(disz)",
+      "szunigin 3(u) 5(disz) sila4 masz2 gal",
+      "sag-bi 3(u) 5(disz)",
+      "mu-kux(DU)-a",
+      "[...] x [...]",
+      "[...] 1(disz) masz2 gal#",
+      "sag-bi 1(disz) masz2 gal#",
+      "szunigin 1(u) 1(disz) udu nita2 masz2 gal",
+      "sag-bi 1(u) 1(disz)",
+      "mu-kux(DU)-a"
     ]
   },
-  "cost_usd": 0.00103303,
+  "cost_usd": 0.00131303,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:45:07.373941+00:00",
-  "generation": "gen-1796712307-vgQWlGTXynYTzvB12JLz",
+  "started_utc": "2026-12-08T09:09:49.398711+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-test/T1bd407470fe6--2026-12-08T09-09-49.398711+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796720989-4W3XzfMnKcc0Spul759b",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 186
+    "completion_tokens": 466
   },
   "finish_reason": "stop",
-  "latency_s": 3.8942652912810445
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 1(disz) masz2 [...]\",\n    \"sag-bi x [...]\",\n    \"1(u) 4(disz) udu nita2\",\n    \"sag-bi 1(u) 2(disz) 1/2(disz)\",\n    \"1(u) masz2 gal\",\n    \"sag-bi 1(u) 1(disz) 1/2(disz)\",\n    \"1(u) 4(disz) sila4\",\n    \"sag-bi 1(u) 1(disz) 1/2(disz)\",\n    \"1(u) 1(disz) udu nita2\",\n    \"sag-bi 1(u) 1(disz)\",\n    \"1(u) 2(disz) masz2 gal\",\n    \"sag-bi 1(u) 1(disz)\",\n    \"szunigin 4(u) 7(disz) udu nita2 masz2 gal\",\n    \"sag-bi 3(u) 7(disz) 1/2(disz)\",\n    \"mu-kux(DU)-a\"\n  ],\n  \"reverse\": [\n    \"1(u) 4(disz) sila4\",\n    \"sag-bi 1(u) 4(disz)\",\n    \"1(u) 1(disz) sila4\",\n    \"sag-bi 1(u) 1(disz)\",\n    \"1(u) 2(disz) masz2 gal\",\n    \"sag-bi 1(u) 2(disz)\",\n    \"szunigin 3(u) 5(disz) sila4 masz2 gal\",\n    \"sag-bi 3(u) 5(disz)\",\n    \"mu-kux(DU)-a\",\n    \"[...] x [...]\",\n    \"[...] 1(disz) masz2 gal#\",\n    \"sag-bi 1(disz) masz2 gal#\",\n    \"szunigin 1(u) 1(disz) udu nita2 masz2 gal\",\n    \"sag-bi 1(u) 1(disz)\",\n    \"mu-kux(DU)-a\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 10.965570042375475
 }

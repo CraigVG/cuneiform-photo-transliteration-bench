@@ -1,0 +1,13 @@
+{
+  "id": "T89ad3ce9d3a2",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "9fc638d8d1edfaff88ea6b656da05f86b71afe093788f7c407a4db776acde3f1",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T07:51:35.483428+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796716295-qz9daZFiWrhmYoEofDip\",\"object\":\"chat.completion\",\"created\":1796716295,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(u) 1(disz) sila3 kasz\\\",\\n    \\\"1(u) 1(disz) sila3 ninda\\\",\\n    \\\"1(u) 1(disz) sila3 zu2-lum\\\",\\n    \\\"szunigin 3(u) 3(disz) sila3\\\",\\n    \\\"sza3-gal anszedu7-e\\\",\\n    \\\"u4 3(disz)-kam\\\",\\n    \\\"iti ezem-mah\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(u) 1(disz) sila3 kasz\\\",\\n    \\\"1(u) 1(disz) sila3 ninda\\\",\\n    \\\"1(u) 1(disz) sila3 zu2-lum\\\",\\n    \\\"szunigin 3(u) 3(disz) sila3\\\",\\n    \\\"sza3-gal anszedu7-e\\\",\\n    \\\"u4 4(disz)-kam\\\",\\n    \\\"iti ezem-mah\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":12031,\"completion_tokens\":212,\"total_tokens\":12243,\"cost\":0.00441133,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00441133,\"upstream_inference_prompt_cost\":0.00419933,\"upstream_inference_completions_cost\":0.000212},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796716295-qz9daZFiWrhmYoEofDip",
+  "parse_status": "parsed",
+  "note": null
+}

@@ -3,11 +3,45 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "3157534452f6ea1761708e0cbf33bd1517ad261e89624f590dedf70750c000bf",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:35:14.748625+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.6012927079573274
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) sila4 1(disz) masz2",
+      "ensi2 nibru{ki}",
+      "1(disz) sila4 lu2-{d}nanna",
+      "1(disz) sila4 ur-{d}nin-gal",
+      "u4 3(u)-kam"
+    ],
+    "reverse": [
+      "mu-kux(DU)",
+      "ab-ba-sa6-ga i3-dab5",
+      "iti ezem-{d}nin-a-zu",
+      "mu en {d}nanna masz-e i3-pa3"
+    ]
+  },
+  "cost_usd": 0.083648,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T07:59:33.552577+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/Tb012e69b26ba--2026-12-08T07-59-33.552577+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716773-dOljO7paQocXoCAxSizn",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4946,
+    "completion_tokens": 1102
+  },
+  "finish_reason": "stop",
+  "raw_output": "Only a low-confidence reading is possible from this photograph: the signs are too small and worn for me to verify, so the lines below are a best guess modelled on a typical Ur III livestock receipt rather than a secure transliteration.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) sila4 1(disz) masz2\",\n    \"ensi2 nibru{ki}\",\n    \"1(disz) sila4 lu2-{d}nanna\",\n    \"1(disz) sila4 ur-{d}nin-gal\",\n    \"u4 3(u)-kam\"\n  ],\n  \"reverse\": [\n    \"mu-kux(DU)\",\n    \"ab-ba-sa6-ga i3-dab5\",\n    \"iti ezem-{d}nin-a-zu\",\n    \"mu en {d}nanna masz-e i3-pa3\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 16.05513249989599
 }

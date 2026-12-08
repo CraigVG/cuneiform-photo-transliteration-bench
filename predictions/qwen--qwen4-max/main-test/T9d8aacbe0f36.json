@@ -1,0 +1,46 @@
+{
+  "id": "T9d8aacbe0f36",
+  "system": "qwen/qwen4-max",
+  "input_hash": "76b51be93c07227c6a5d66b1f74d72dc9abc33150aeaa92b44106ae3b453a8f2",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x",
+      "x x x x x"
+    ],
+    "reverse": []
+  },
+  "cost_usd": 0.009087225,
+  "reserved_usd": "1.79000520000",
+  "started_utc": "2026-12-08T09:30:07.337459+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/qwen--qwen4-max/main-test/T9d8aacbe0f36--2026-12-08T09-30-07.337459+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.425,
+    "completion": 4.275,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796722207-xNX1rpm7Ud6KYBW2zz71",
+  "served_model": "qwen/qwen4-max",
+  "usage": {
+    "prompt_tokens": 4628,
+    "completion_tokens": 583
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\"obverse\":[\"x x x x x x x\",\"x x x x x x x x\",\"x x x x x x x\",\"x x x x x x x x\",\"x x x x x x x\",\"x x x x x x x x\",\"x x x x x x x\",\"x x x x x x\",\"x x x x x\"],\"reverse\":[]}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 9.661958207841963
+}

@@ -1,0 +1,46 @@
+{
+  "id": "T5f9da82dbeb0",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "2cbb4d7aa97b22c1e6e218827ea87e525e2a605e79329c06a99b5a5c6f4e397d",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) sila4 {d}en-lil2",
+      "1(disz) sila4 {d}nin-lil2",
+      "mu-kux(DU) ensi2 nibru{ki}",
+      "zabar-dab5 maszkim"
+    ],
+    "reverse": [
+      "u4 2(u) 5(disz)-kam",
+      "ki ab-ba-sa6-ga-ta ba-zi",
+      "iti ezem-mah",
+      "mu en-unu6-gal {d}inanna ba-hun"
+    ]
+  },
+  "cost_usd": 0.08528,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:35:05.845654+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T5f9da82dbeb0--2026-12-08T08-35-05.845654+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718905-Yk8HSYN9WPTuFDvukdrJ",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4345,
+    "completion_tokens": 1263
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) sila4 {d}en-lil2\",\n    \"1(disz) sila4 {d}nin-lil2\",\n    \"mu-kux(DU) ensi2 nibru{ki}\",\n    \"zabar-dab5 maszkim\"\n  ],\n  \"reverse\": [\n    \"u4 2(u) 5(disz)-kam\",\n    \"ki ab-ba-sa6-ga-ta ba-zi\",\n    \"iti ezem-mah\",\n    \"mu en-unu6-gal {d}inanna ba-hun\"\n  ]\n}\n```\n\nThis reading is largely a reconstruction, not a sign-by-sign transliteration. The signs are too worn in the photograph for me to read with confidence. I filled the lines from the standard formula of a small Ur III animal-delivery receipt, which the layout suggests (four lines on the obverse, two on the reverse, a blank space, then a two-line date). The specific names, day number, month and year name are therefore guesses and should be checked against the tablet.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 16.62893916713074
+}

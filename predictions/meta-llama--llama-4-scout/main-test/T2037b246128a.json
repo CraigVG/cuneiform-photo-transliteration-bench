@@ -3,33 +3,43 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "b2a00a9566ba3241786f523a96ddf1e9a50ee887b3342203e7a6c7fa46b51c20",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "PISIRI3 NIN9.SI.A SUHUR",
-      "LU2.SAG.AL SUHUR LU2.A.[...]",
-      "[...] LU2.SAG.AL [...]",
-      "[LU2].SAG.AL SUHUR [...]",
-      "[...] SUHUR [...]"
+      "x x x x x x",
+      "x x x [...] x",
+      "[...] x x x",
+      "[...] x x x"
     ],
     "reverse": [
-      "EN.KA-Inanna",
-      "1(b) 1/2(b) sila3 [...]",
-      "1(b) sila3 [...]",
-      "2(b) u [...]",
-      "[...]"
+      "x x x x x",
+      "x x x x x",
+      "x x x x x"
     ]
   },
-  "cost_usd": 0.0005168,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:19.813602+00:00",
-  "generation": "gen-1796713099-BDArsvSqjhIabzGF41Gy",
+  "cost_usd": 0.0005012,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:11.652632+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T2037b246128a--2026-12-08T09-18-11.652632+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721491-it0q6QK75AijTe5Llvq7",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 4775,
-    "completion_tokens": 131
+    "completion_tokens": 79
   },
   "finish_reason": "stop",
-  "raw_output": "```json\n{\n  \"obverse\": [\n    \"PISIRI3 NIN9.SI.A SUHUR\",\n    \"LU2.SAG.AL SUHUR LU2.A.[...]\",\n    \"[...] LU2.SAG.AL [...]\",\n    \"[LU2].SAG.AL SUHUR [...]\",\n    \"[...] SUHUR [...]\"\n  ],\n  \"reverse\": [\n    \"EN.KA-Inanna\",\n    \"1(b) 1/2(b) sila3 [...]\",\n    \"1(b) sila3 [...]\",\n    \"2(b) u [...]\",\n    \"[...]\"\n  ]\n}\n```",
-  "latency_s": 2.664729207754135
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"x x x x x x\",\n    \"x x x [...] x\",\n    \"[...] x x x\",\n    \"[...] x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 1.763638375326991
 }

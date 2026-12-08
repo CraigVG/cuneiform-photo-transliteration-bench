@@ -1,0 +1,50 @@
+{
+  "id": "T0c80536d50c8",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "31e25d819edb67257f31f2e49fce8870c4b08c4776d7086725905dcdd2b9df07",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "5 gin2 ku3-babbar sza2 {m}{d}ag-x-x",
+      "a-szu2 sza2 {m}x-x-x a {m}x-x",
+      "ina muh-hi {m}x-x-x a-szu2 sza2",
+      "{m}x-x-x ina {iti}x",
+      "i-nam-din",
+      "{lu2}mu-kin-nu {m}x-x"
+    ],
+    "reverse": [
+      "a-szu2 sza2 {m}x-x a {m}x-x",
+      "{m}x-x-x a-szu2 sza2 {m}x-x",
+      "u {lu2}umbisag {m}x-x a-szu2 sza2",
+      "{m}x-x unug{ki} {iti}x",
+      "u4 x-kam mu x-kam",
+      "{d}ag-i lugal tin-tir{ki}"
+    ]
+  },
+  "cost_usd": 0.069336,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:33:02.442668+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T0c80536d50c8--2026-12-08T08-33-02.442668+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718782-iQFXr3hGHeg0iGzv8r5B",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3827,
+    "completion_tokens": 968
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photographs: the transliteration below is a best-effort reconstruction based on the usual shape of a short Neo-Babylonian promissory note, not a sign-by-sign reading. Treat the names, the amount, the place name and the king's name as unverified; `x` marks signs I could not make out.\n\n```json\n{\n  \"obverse\": [\n    \"5 gin2 ku3-babbar sza2 {m}{d}ag-x-x\",\n    \"a-szu2 sza2 {m}x-x-x a {m}x-x\",\n    \"ina muh-hi {m}x-x-x a-szu2 sza2\",\n    \"{m}x-x-x ina {iti}x\",\n    \"i-nam-din\",\n    \"{lu2}mu-kin-nu {m}x-x\"\n  ],\n  \"reverse\": [\n    \"a-szu2 sza2 {m}x-x a {m}x-x\",\n    \"{m}x-x-x a-szu2 sza2 {m}x-x\",\n    \"u {lu2}umbisag {m}x-x a-szu2 sza2\",\n    \"{m}x-x unug{ki} {iti}x\",\n    \"u4 x-kam mu x-kam\",\n    \"{d}ag-i lugal tin-tir{ki}\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.95476729189977
+}

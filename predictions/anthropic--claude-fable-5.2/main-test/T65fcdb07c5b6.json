@@ -1,0 +1,48 @@
+{
+  "id": "T65fcdb07c5b6",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "29ea37264c0cada21ebddfcc567257c60f68a2074b493ad0aa58edc16370f009",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "ka i7-da x x",
+      "kab2-ku5 x x-ta",
+      "gub-ba",
+      "ugula lugal-x-x",
+      "kiszib3 x-x"
+    ],
+    "reverse": [
+      "x x x",
+      "iti sze-kar-ra-gal2-la",
+      "mu us2-sa si-ma-num2{ki}",
+      "ba-hul"
+    ]
+  },
+  "cost_usd": 0.074728,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:35:22.607479+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T65fcdb07c5b6--2026-12-08T08-35-22.607479+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718922-SJa1CQgFwyl9IeMkWKFf",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4641,
+    "completion_tokens": 940
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"ka i7-da x x\",\n    \"kab2-ku5 x x-ta\",\n    \"gub-ba\",\n    \"ugula lugal-x-x\",\n    \"kiszib3 x-x\"\n  ],\n  \"reverse\": [\n    \"x x x\",\n    \"iti sze-kar-ra-gal2-la\",\n    \"mu us2-sa si-ma-num2{ki}\",\n    \"ba-hul\"\n  ]\n}\n```\n\nThis is a low-confidence reading: the photograph is small and worn, and much of it is reconstructed from the usual pattern of short Ur III worker receipts rather than read sign by sign. The numeral in the first line, the place and personal names, and the month and year formula on the reverse are the least certain parts.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 14.13851345796138
+}

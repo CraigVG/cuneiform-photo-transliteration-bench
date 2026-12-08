@@ -3,31 +3,40 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "4bf0ef8a2a75bac083e1b21e8b77d972153686622b4f0e21a994ebdcee1fa157",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "sag nita šu nita [...]",
-      "[...] ur [...]",
-      "[...] x [...]",
-      "[...] 3(ba) 5(ba) [...]"
+      "urudusag-kal",
+      "2(esh) sila4 u4 1(u) udu u4 1(ban2) 2(barig) 1/2(ban2) 1/2(she) 1/3(she) ninda2"
     ],
     "reverse": [
-      "sag nita šu nita [...]",
-      "[...] ur [...]",
-      "[...] x [...]",
-      "[...] 3(ba) 5(ba) [...]"
+      "PN1(PN2) szu gi7",
+      "iti sig4 u4 1(u) 5(disz) la2 1(disz)"
     ]
   },
-  "cost_usd": 0.0002765,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:59:30.319350+00:00",
-  "generation": "gen-1796713170-8EOj7PPRaZOnZv9hOncs",
+  "cost_usd": 0.0002813,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:20:45.983872+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/Te453bb54b3f5--2026-12-08T09-20-45.983872+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721646-V53bNqo1LQFXnbQgn536",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 104
+    "completion_tokens": 120
   },
   "finish_reason": "stop",
-  "raw_output": "```\n{\n  \"obverse\": [\n    \"sag nita šu nita [...]\",\n    \"[...] ur [...]\",\n    \"[...] x [...]\",\n    \"[...] 3(ba) 5(ba) [...]\"\n  ],\n  \"reverse\": [\n    \"sag nita šu nita [...]\",\n    \"[...] ur [...]\",\n    \"[...] x [...]\",\n    \"[...] 3(ba) 5(ba) [...]\"\n  ]\n}\n```",
-  "latency_s": 2.212084583006799
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"urudusag-kal\",\n    \"2(esh) sila4 u4 1(u) udu u4 1(ban2) 2(barig) 1/2(ban2) 1/2(she) 1/3(she) ninda2\"\n  ],\n  \"reverse\": [\n    \"PN1(PN2) szu gi7\",\n    \"iti sig4 u4 1(u) 5(disz) la2 1(disz)\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.0585383749566972
 }

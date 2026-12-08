@@ -1,0 +1,210 @@
+[
+  {
+    "model": "google/gemini-4-carbon",
+    "statuses": [
+      "parsed",
+      "unparseable"
+    ],
+    "costs_usd": [
+      0.014812,
+      0.045888
+    ],
+    "estimate_usd": "2.9597760",
+    "accepted": true
+  },
+  {
+    "model": "google/gemini-4-neon",
+    "statuses": [
+      "unparseable",
+      "unparseable"
+    ],
+    "costs_usd": [
+      0.034428,
+      0.034425
+    ],
+    "estimate_usd": "2.2206060",
+    "accepted": true
+  },
+  {
+    "model": "openai/gpt-6.2-astra",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.088104,
+      0.070694
+    ],
+    "estimate_usd": "5.6827080",
+    "accepted": true
+  },
+  {
+    "model": "anthropic/claude-fable-5.2",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.078312,
+      0.05812
+    ],
+    "estimate_usd": "5.0511240",
+    "accepted": true
+  },
+  {
+    "model": "google/gemini-4-hydrogen",
+    "statuses": [
+      "unparseable",
+      "unparseable"
+    ],
+    "costs_usd": [
+      0.017214,
+      0.0172125
+    ],
+    "estimate_usd": "1.1103030",
+    "accepted": true
+  },
+  {
+    "model": "anthropic/claude-opus-5.5",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.029176,
+      0.02394
+    ],
+    "estimate_usd": "1.8818520",
+    "accepted": true
+  },
+  {
+    "model": "openai/gpt-6.2-sol",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.023406,
+      0.0160335
+    ],
+    "estimate_usd": "1.5096870",
+    "accepted": true
+  },
+  {
+    "model": "anthropic/claude-sonnet-5.5",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.012268,
+      0.01093
+    ],
+    "estimate_usd": "0.7912860",
+    "accepted": true
+  },
+  {
+    "model": "openai/gpt-6.1-terra",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.007713,
+      0.00958675
+    ],
+    "estimate_usd": "0.618345375",
+    "accepted": true
+  },
+  {
+    "model": "x-ai/grok-4.7",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.08816,
+      0.024658
+    ],
+    "estimate_usd": "5.686320",
+    "accepted": true
+  },
+  {
+    "model": "qwen/qwen4-max",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.009654375,
+      0.00637545
+    ],
+    "estimate_usd": "0.6227071875",
+    "accepted": true
+  },
+  {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.015477349,
+      0.014005137
+    ],
+    "estimate_usd": "0.9982890105",
+    "accepted": true
+  },
+  {
+    "model": "z-ai/glm-5.4",
+    "statuses": [
+      "unparseable",
+      "unparseable"
+    ],
+    "costs_usd": [
+      0.0130348,
+      0.010166
+    ],
+    "estimate_usd": "0.84074460",
+    "accepted": true
+  },
+  {
+    "model": "meta-llama/llama-4-maverick",
+    "statuses": [
+      "parsed",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.00109655,
+      0.00116003
+    ],
+    "estimate_usd": "0.074821935",
+    "accepted": true
+  },
+  {
+    "model": "meta-llama/llama-4-scout",
+    "statuses": [
+      "unparseable",
+      "parsed"
+    ],
+    "costs_usd": [
+      0.0008597,
+      0.0003677
+    ],
+    "estimate_usd": "0.05545065",
+    "accepted": true
+  },
+  {
+    "model": "google/gemini-3.8-flash",
+    "statuses": [
+      "unparseable",
+      "unparseable"
+    ],
+    "costs_usd": [
+      0.0085305,
+      0.00856725
+    ],
+    "estimate_usd": "0.552587625",
+    "accepted": true
+  }
+]

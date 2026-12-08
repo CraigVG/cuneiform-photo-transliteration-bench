@@ -1,0 +1,47 @@
+{
+  "id": "T044f6ffa15d2",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "30e0cc9670b74120ac16aaf6e150afbd01b13d1e11746232521737c14107a869",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(gesz2) 3(u) gurusz u4 1(disz)-sze3",
+      "x x x gub-ba",
+      "x x x x",
+      "ugula x x x",
+      "kiszib3 x x x"
+    ],
+    "reverse": [
+      "x x x x",
+      "iti x x x",
+      "mu x x x",
+      "x x ba-hul"
+    ]
+  },
+  "cost_usd": 0.129888,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:03.061223+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T044f6ffa15d2--2026-12-08T08-31-03.061223+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718663-9MHvLzmV5hk2wdpPpnyk",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11381,
+    "completion_tokens": 971
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(gesz2) 3(u) gurusz u4 1(disz)-sze3\",\n    \"x x x gub-ba\",\n    \"x x x x\",\n    \"ugula x x x\",\n    \"kiszib3 x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x\",\n    \"iti x x x\",\n    \"mu x x x\",\n    \"x x ba-hul\"\n  ]\n}\n```\n\nThis reading is largely uncertain: most signs could not be read from the photographs and are marked x. The first obverse line (a count of workers for one day) and the general layout (work assignment, overseer, seal note, then month and year on the reverse) are a best reading based on the usual pattern of Ur III labour receipts. The number in line 1 and the closing \"ba-hul\" are tentative.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 15.877473833039403
+}

@@ -3,33 +3,49 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "884d19e91fe4b058c135af7b6cefa0f9b55f0801d51001e968d0a1d28baf0cf2",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "x x x x x x x x x",
-      "x x x x x x x x x",
-      "x x x x x x x x x",
-      "x x x x x x x x x",
-      "x x x x x x x x x"
+      "NBC 5537 (YPM BC 008518)",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x"
     ],
     "reverse": [
-      "x x x x x x x x x",
-      "x x x x x x x x x",
-      "x x x x x x x x x",
-      "x x x x x x x x x",
-      "x x x x x x x x x"
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x"
     ]
   },
-  "cost_usd": 0.0002873,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:45.021809+00:00",
-  "generation": "gen-1796713125-y1ExNDiJoZ0jkJmNq33e",
+  "cost_usd": 0.0002882,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:35.774787+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T49666bf026ca--2026-12-08T09-18-35.774787+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721515-FG0Rx395BogVAbEYypHc",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 140
+    "completion_tokens": 143
   },
   "finish_reason": "stop",
-  "raw_output": "```\n{\n  \"obverse\": [\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x\"\n  ]\n}\n```",
-  "latency_s": 2.71663370821625
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"NBC 5537 (YPM BC 008518)\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.0587279167957604
 }

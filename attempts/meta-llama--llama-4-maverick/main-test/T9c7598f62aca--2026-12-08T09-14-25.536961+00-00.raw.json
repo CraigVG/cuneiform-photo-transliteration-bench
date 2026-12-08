@@ -1,0 +1,13 @@
+{
+  "id": "T9c7598f62aca",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "9be5604a45f2db944ca943dc405ccf28b17f9b324469fb0a882d4bd296ee8189",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:14:25.536961+00:00",
+  "status": "billing_unknown",
+  "raw_response_text": "{\"error\":{\"message\":\"Provider returned error\",\"code\":502,\"metadata\":{\"raw\":\"error code: 502\\n\",\"provider_name\":\"Parasail\",\"is_byok\":false}},\"user_id\":\"user_3GbmSqw5BVWeNF4pyuPkdBfms9s\"}",
+  "http_status": 502,
+  "generation": null,
+  "parse_status": "unparseable",
+  "note": "HTTP 502; no cost receipt"
+}

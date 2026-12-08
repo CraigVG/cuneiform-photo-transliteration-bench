@@ -1,0 +1,52 @@
+{
+  "id": "T42cda45e0020",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "f1bdc4c77e68f49abe2912516feae852a862bf139843b493110c65776a321106",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "a-na a-wi-il-{d}iszkur",
+      "qi2-bi2-ma",
+      "um-ma {d}suen-i-din-nam-ma",
+      "{d}utu li-ba-al-li-it,-ka",
+      "asz-szum sze-e-em sza x x",
+      "sza ta-asz-pu-ra-am",
+      "x x x a-na x x",
+      "u2-ul i-di-in",
+      "a-nu-um-ma x x x",
+      "at,-t,ar-da-ak-kum",
+      "sze-a-am x x x"
+    ],
+    "reverse": [
+      "i-di-in-szum",
+      "la tu-ka-la-szu",
+      "ar-hi-isz x x [...]"
+    ]
+  },
+  "cost_usd": 0.106688,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:19.485721+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T42cda45e0020--2026-12-08T08-31-19.485721+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718680-G1MEzhPvGwo9vVFwkhow",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 8791,
+    "completion_tokens": 909
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photographs: the transcription below is a tentative reconstruction, not a verified reading. The shape and layout suggest an Old Babylonian letter, so I have filled in the standard letter opening on that assumption. Signs I could not make out are marked x or [...].\n\n```json\n{\n  \"obverse\": [\n    \"a-na a-wi-il-{d}iszkur\",\n    \"qi2-bi2-ma\",\n    \"um-ma {d}suen-i-din-nam-ma\",\n    \"{d}utu li-ba-al-li-it,-ka\",\n    \"asz-szum sze-e-em sza x x\",\n    \"sza ta-asz-pu-ra-am\",\n    \"x x x a-na x x\",\n    \"u2-ul i-di-in\",\n    \"a-nu-um-ma x x x\",\n    \"at,-t,ar-da-ak-kum\",\n    \"sze-a-am x x x\"\n  ],\n  \"reverse\": [\n    \"i-di-in-szum\",\n    \"la tu-ka-la-szu\",\n    \"ar-hi-isz x x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 14.250873291864991
+}

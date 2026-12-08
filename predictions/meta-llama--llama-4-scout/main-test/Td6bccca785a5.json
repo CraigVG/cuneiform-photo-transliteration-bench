@@ -3,27 +3,43 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "63e311c46534272248550bc2b56b7e09440955094be2ecc4f68f3661d11d20de",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "x x x [...]",
-      "[...] x x x"
+      "1(ikkar) 1(bar-ud)",
+      "en-nin-urta",
+      "iti diri"
     ],
     "reverse": [
-      "x x x x x",
-      "x x x x x"
+      "[mu]-ur-mah",
+      "[ensi2]",
+      "U [...]",
+      "[...]"
     ]
   },
-  "cost_usd": 0.0002745,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:59:25.745238+00:00",
-  "generation": "gen-1796713165-VUe4ukelKsghwZsffaVA",
+  "cost_usd": 0.0002802,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:20:34.656297+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/Td6bccca785a5--2026-12-08T09-20-34.656297+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721634-Gv6U0YNMLphBO3WMSgzO",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 2598,
-    "completion_tokens": 49
+    "completion_tokens": 68
   },
   "finish_reason": "stop",
-  "raw_output": "{\n  \"obverse\": [\n    \"x x x [...]\",\n    \"[...] x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x\",\n    \"x x x x x\"\n  ]\n}",
-  "latency_s": 1.1668338747695088
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"1(ikkar) 1(bar-ud)\",\n    \"en-nin-urta\",\n    \"iti diri\"\n  ],\n  \"reverse\": [\n    \"[mu]-ur-mah\",\n    \"[ensi2]\",\n    \"U [...]\",\n    \"[...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 1.4262461671605706
 }

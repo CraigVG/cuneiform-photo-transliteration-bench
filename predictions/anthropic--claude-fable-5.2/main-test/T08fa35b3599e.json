@@ -1,0 +1,57 @@
+{
+  "id": "T08fa35b3599e",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "f81b4adf28adb71159b5678354db26e7e46f428961b6894ec7a8c7ef92e0ceed",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[x] ma-na kù-babbar szá {m}{d}ag-x-x",
+      "a-szú szá {m}x-x-x a {m}x-x",
+      "ina muh-hi {m}x-x-x a-szú szá",
+      "{m}{d}en-x-x a {m}x-x-x",
+      "szá iti a-na muh-hi 1 ma-né-e 1 gín kù-babbar",
+      "ina muh-hi-szú i-rab-bi é-su",
+      "x x x x x masz-ka-nu",
+      "{lú}tuk-ú szá-nam-ma ina muh-hi",
+      "ul i-szal-lať a-di {m}x-x",
+      "kù-babbar-szú i-szal-li-mu"
+    ],
+    "reverse": [
+      "{lú}mu-kin-nu {m}x-x-x a-szú szá",
+      "{m}x-x-x a {m}x-x-x",
+      "{m}{d}ag-x-x a-szú szá {m}x-x",
+      "a {m}x-x-x {m}x-x-x",
+      "a-szú szá {m}x-x-x a {m}x-x",
+      "{lú}umbisag {m}x-x-x a-szú szá {m}x-x-x",
+      "a {m}x-x-x unug{ki} iti x",
+      "u4 x-kam mu x-kam {d}ag-ní-tuk",
+      "lugal tin-tir{ki}"
+    ]
+  },
+  "cost_usd": 0.067344,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:33:00.030250+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T08fa35b3599e--2026-12-08T08-33-00.030250+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718780-3FuyuGtkC99u8nv3DHqQ",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3753,
+    "completion_tokens": 933
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet sign by sign from the photographs: the surface is too worn and the signs too small at this resolution. The reading below is a best-effort reconstruction, assuming the tablet is a Neo-Babylonian promissory note, which its shape and layout suggest. Treat the names, numerals and formulae as tentative.\n\n```json\n{\n  \"obverse\": [\n    \"[x] ma-na kù-babbar šá {m}{d}ag-x-x\",\n    \"a-šú šá {m}x-x-x a {m}x-x\",\n    \"ina muh-hi {m}x-x-x a-šú šá\",\n    \"{m}{d}en-x-x a {m}x-x-x\",\n    \"šá iti a-na muh-hi 1 ma-né-e 1 gín kù-babbar\",\n    \"ina muh-hi-šú i-rab-bi é-su\",\n    \"x x x x x maš-ka-nu\",\n    \"{lú}tuk-ú šá-nam-ma ina muh-hi\",\n    \"ul i-šal-lať a-di {m}x-x\",\n    \"kù-babbar-šú i-šal-li-mu\"\n  ],\n  \"reverse\": [\n    \"{lú}mu-kin-nu {m}x-x-x a-šú šá\",\n    \"{m}x-x-x a {m}x-x-x\",\n    \"{m}{d}ag-x-x a-šú šá {m}x-x\",\n    \"a {m}x-x-x {m}x-x-x\",\n    \"a-šú šá {m}x-x-x a {m}x-x\",\n    \"{lú}umbisag {m}x-x-x a-šú šá {m}x-x-x\",\n    \"a {m}x-x-x unug{ki} iti x\",\n    \"u₄ x-kam mu x-kam {d}ag-ní-tuk\",\n    \"lugal tin-tir{ki}\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.260874332860112
+}

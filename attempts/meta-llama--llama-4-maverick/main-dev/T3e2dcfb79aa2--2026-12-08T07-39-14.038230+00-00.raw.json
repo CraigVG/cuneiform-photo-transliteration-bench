@@ -1,0 +1,13 @@
+{
+  "id": "T3e2dcfb79aa2",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "978efb8c220155e6e423ea799df2be8c83792511083dd9e3160aeb84364d0536",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T07:39:14.038230+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796715554-ezxh1RZ5BnQ7veIsirOT\",\"object\":\"chat.completion\",\"created\":1796715554,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"szu-nigin2 2(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"szu-nigin2 2(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"szu-nigin2 2(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"szu-nigin2 2(disz) lu2 kasz4\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"szu-nigin2 2(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"szu-nigin2 2(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"szu-nigin2 2(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"1(disz) lu2 kasz4\\\",\\n    \\\"szu-nigin2 2(disz) lu2 kasz4\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7097,\"completion_tokens\":358,\"total_tokens\":7455,\"cost\":0.00283043,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00283043,\"upstream_inference_prompt_cost\":0.00247243,\"upstream_inference_completions_cost\":0.000358},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796715554-ezxh1RZ5BnQ7veIsirOT",
+  "parse_status": "parsed",
+  "note": null
+}

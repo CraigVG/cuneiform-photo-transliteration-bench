@@ -1,0 +1,13 @@
+{
+  "id": "Tdb23909dfc18",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "b645cb2164fc661129f66745f814b685ae9ea47bd1ab6c1d5ee9f49c33a9a5c5",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:15:30.700907+00:00",
+  "status": "rejected",
+  "raw_response_text": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"meta-llama/llama-4-maverick is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Parasail\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.\"}},\"user_id\":\"user_3GbmSqw5BVWeNF4pyuPkdBfms9s\"}",
+  "http_status": 429,
+  "generation": null,
+  "parse_status": null,
+  "note": "HTTP 429"
+}

@@ -3,11 +3,47 @@
   "system": "qwen/qwen4-max",
   "input_hash": "d5c4a41d2a225052f0ff0d647937e2318fb2c81c595fa4192283c0f6661ceeff",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x"
+    ],
+    "reverse": [
+      "x x x x 2(disz)",
+      "[...]",
+      "1(disz) x x x x x",
+      "x x x x x"
+    ]
+  },
+  "cost_usd": 0.017389275,
   "reserved_usd": "1.79000520000",
-  "started_utc": "2026-12-08T06:34:04.428765+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.16915670782327652
+  "started_utc": "2026-12-08T07:43:10.716148+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/qwen--qwen4-max/main-dev/T67ec715c77a9--2026-12-08T07-43-10.716148+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.425,
+    "completion": 4.275,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715790-sA8DrHGEuDt60DIgCCAU",
+  "served_model": "qwen/qwen4-max",
+  "usage": {
+    "prompt_tokens": 8534,
+    "completion_tokens": 1223
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\"obverse\": [\"x x x x x x\", \"x x x x x\", \"x x x x x x\", \"x x x x x\", \"x x x x x x\", \"x x x x x\", \"x x x\"], \"reverse\": [\"x x x x 2(disz)\", \"[...]\", \"1(disz) x x x x x\", \"x x x x x\"]}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 19.674136416986585
 }

@@ -1,0 +1,13 @@
+{
+  "id": "T6f9d811e72b3",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "c94db044ad6322d1890cfd4c73cb2034e4bccc71012968ad01c4fcabdf34c701",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:19:02.511470+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721542-XU2eQcTNrLBjl2PwUCXB\",\"object\":\"chat.completion\",\"created\":1796721542,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"lu2-ut-ki-in\\\",\\n    \\\"iti pa-ag3-sze3\\\",\\n    \\\"u4 10+2-kam\\\",\\n    \\\"1(u) sze uru-kag3-si\\\",\\n    \\\"e2 nanna-ra\\\",\\n    \\\"ki-ag2-dnin-urta\\\",\\n    \\\"ki a-sza3-an-ki\\\",\\n    \\\"in-sze3 szu-ut\\\",\\n    \\\"ba-qa2-ar hu-mu-[...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] [...]\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"szu-ut 1(u) sze\\\",\\n    \\\"uru-kag3-si-ke4\\\",\\n    \\\"nanna-ra\\\",\\n    \\\"ki-ag2-dnin-urta\\\",\\n    \\\"ki a-sza3-an-ki\\\",\\n    \\\"in-sze3 ba-qa2-ar\\\",\\n    \\\"hu-mu-[...]\\\",\\n    \\\"[...] x [...]\\\",\\n    \\\"[...] [...]\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":4775,\"completion_tokens\":209,\"total_tokens\":4984,\"cost\":0.0005402,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0005402,\"upstream_inference_prompt_cost\":0.0004775,\"upstream_inference_completions_cost\":0.0000627},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721542-XU2eQcTNrLBjl2PwUCXB",
+  "parse_status": "parsed",
+  "note": null
+}

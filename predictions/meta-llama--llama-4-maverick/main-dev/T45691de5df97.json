@@ -3,44 +3,31 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "0908cb0fa88f8a778cceb5749701f0542a3210520214897ff29558694f62ff27",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
-  "lines": {
-    "obverse": [
-      "1(u) 1(disz) sila3 sze gur",
-      "sza3-bi-ta",
-      "1(u) 1(disz) sila3 sze gur",
-      "2(ban2) 5(disz) sila3 sze gur",
-      "sze-bi 2(u) 7(disz) 2/3(disz) sila3 5(gin2) gur",
-      "sza3-gal anszedu2 nita2 u3 eme",
-      "iti sze-sag11-ku5-ta",
-      "iti ezem-mah-sze3",
-      "u4 2(u) 7(disz)-kam",
-      "sza3 mu us2-sa ki-masz{ki}",
-      "mu en {d}inanna ba-hun"
-    ],
-    "reverse": [
-      "1(u) 1(disz) sila3 sze gur",
-      "sza3-bi-ta",
-      "1(u) 1(disz) sila3 sze gur",
-      "2(ban2) 5(disz) sila3 sze gur",
-      "sze-bi 2(u) 7(disz) 2/3(disz) sila3 5(gin2) gur",
-      "sza3-gal anszedu2 nita2 u3 eme",
-      "iti sze-sag11-ku5-ta",
-      "iti ezem-mah-sze3",
-      "u4 2(u) 7(disz)-kam",
-      "sza3 mu us2-sa ki-masz{ki}",
-      "mu en {d}inanna ba-hun"
-    ]
-  },
-  "cost_usd": 0.00120503,
+  "status": "unparseable",
+  "lines": {},
+  "cost_usd": 0.00289503,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:38:58.546273+00:00",
-  "generation": "gen-1796711938-viKb0fioJtanJ8EGEE3J",
+  "started_utc": "2026-12-08T07:40:37.048758+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-dev/T45691de5df97--2026-12-08T07-40-37.048758+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715637-7n59DU5ynCGtHslW4S2O",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 358
+    "completion_tokens": 2048
   },
-  "finish_reason": "stop",
-  "latency_s": 7.290020375046879
+  "finish_reason": "length",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 1(disz) sila gur\",\n    \"szesz-{d}szul-gi\",\n    \"1(u) 1(disz) sila gur\",\n    \"ur-{d}szara2 szu-i\",\n    \"1(u) 1(disz) sila gur\",\n    \"ur-{d}li9-si4\",\n    \"1(u) 1(disz) sila gur\",\n    \"lu2-{d}nin-szubur\",\n    \"1(u) 1(disz) sila gur\",\n    \"ur-{d}nin-tu\",\n    \"1(u) 1(disz) sila gur\",\n    \"x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": null,
+  "unicode_signs": false,
+  "parse_status": "unparseable",
+  "latency_s": 25.225783166941255
 }

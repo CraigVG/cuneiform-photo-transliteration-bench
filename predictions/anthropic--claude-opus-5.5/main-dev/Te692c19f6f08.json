@@ -3,11 +3,54 @@
   "system": "anthropic/claude-opus-5.5",
   "input_hash": "f6d4919d27687b74fd7d51b916e9545645c16e569151d10d65775db62ae58eea",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "5.040960",
-  "started_utc": "2026-12-08T06:35:40.841416+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.5233772499486804
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] x x x [...]",
+      "x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x [...]",
+      "x x x [...]"
+    ],
+    "reverse": [
+      "[...]",
+      "[...]",
+      "[...] x x [...]",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x"
+    ]
+  },
+  "cost_usd": 0.03674,
+  "reserved_usd": "8.040960",
+  "started_utc": "2026-12-08T08:07:52.971648+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-opus-5.5/main-dev/Te692c19f6f08--2026-12-08T08-07-52.971648+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 4.0,
+    "completion": 20.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796717273-3ChKzu1YS7s3IGxAedG6",
+  "served_model": "anthropic/claude-opus-5.5",
+  "usage": {
+    "prompt_tokens": 6420,
+    "completion_tokens": 553
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not reliably identify the individual signs in these photographs, so this transcription records only the line structure and the damage. Every reading is `x` or `[...]`, and the line counts are estimates from the photographs.\n\n```json\n{\n  \"obverse\": [\n    \"[...] x x x [...]\",\n    \"x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x [...]\",\n    \"x x x [...]\"\n  ],\n  \"reverse\": [\n    \"[...]\",\n    \"[...]\",\n    \"[...] x x [...]\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\"\n  ]\n}\n```\n\n- **Obverse:** There appear to be about 12 lines. The top line is partly lost and the lower lines are damaged by a crack.\n- **Reverse:** The upper part is badly worn or broken away. Only about the last four lines keep any traces.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 7.007112832739949
 }

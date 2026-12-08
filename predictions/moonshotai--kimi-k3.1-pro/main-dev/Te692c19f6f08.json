@@ -3,11 +3,57 @@
   "system": "moonshotai/kimi-k3.1-pro",
   "input_hash": "f6d4919d27687b74fd7d51b916e9545645c16e569151d10d65775db62ae58eea",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x x x",
+      "x x x x",
+      "x x x x x x",
+      "x x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x x",
+      "x x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x x",
+      "x x x x x"
+    ],
+    "reverse": [
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]",
+      "[...]",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x"
+    ]
+  },
+  "cost_usd": 0.015217713,
   "reserved_usd": "0.281878528",
-  "started_utc": "2026-12-08T06:35:42.593384+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.15056025004014373
+  "started_utc": "2026-12-08T08:07:20.250627+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/moonshotai--kimi-k3.1-pro/main-dev/Te692c19f6f08--2026-12-08T08-07-20.250627+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.253,
+    "completion": 8.1,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796717240-KpjPKFemK5R0DKqwROHQ",
+  "served_model": "moonshotai/kimi-k3.1-pro",
+  "usage": {
+    "prompt_tokens": 6445,
+    "completion_tokens": 1678
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\"obverse\":[\"x x x x x\",\"x x x x\",\"x x x x x x\",\"x x x x x x x\",\"x x x x x x\",\"x x x x x x\",\"x x x x x x x\",\"x x x x x x x\",\"x x x x x x\",\"x x x x x x\",\"x x x x x x x\",\"x x x x x\"],\"reverse\":[\"[...]\",\"[...]\",\"[...]\",\"[...]\",\"[...]\",\"x x x x x\",\"x x x x x x\",\"x x x x x x\",\"x x x x x\"]}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 16.381918124854565
 }

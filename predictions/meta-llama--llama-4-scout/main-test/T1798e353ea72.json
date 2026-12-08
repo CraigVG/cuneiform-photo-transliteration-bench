@@ -3,35 +3,48 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "42d775314f497f6eb2d63cb7319c559a7fe858ae1890e9f06607e5e39f6a9c6d",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "sag nita [...]",
-      "[...] 1(gi) [...]",
+      "uruduSAG.KALAG.[x]",
+      "mu-sar-ru-um [...]",
       "[...] x [...]",
       "[...] x [...]",
       "[...] x [...]",
-      "[...]"
+      "x x [...]"
     ],
     "reverse": [
+      "x x [...]",
       "[...] x [...]",
       "[...] x [...]",
       "[...] x [...]",
       "[...] x [...]",
-      "[...] x [...]",
-      "[...]"
+      "x x [...]"
     ]
   },
-  "cost_usd": 0.0007412,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:16.484865+00:00",
-  "generation": "gen-1796713096-HVKeZlJSuCICNXKjTvCv",
+  "cost_usd": 0.0007427,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:01.432449+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T1798e353ea72--2026-12-08T09-18-01.432449+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721481-5T1rPoDY40UZYarysdUv",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 105
+    "completion_tokens": 110
   },
   "finish_reason": "stop",
-  "raw_output": "```json\n{\n  \"obverse\": [\n    \"sag nita [...]\",\n    \"[...] 1(gi) [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...]\"\n  ]\n}\n```",
-  "latency_s": 2.278983499854803
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"uruduSAG.KALAG.[x]\",\n    \"mu-sar-ru-um [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"x x [...]\"\n  ],\n  \"reverse\": [\n    \"x x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"x x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 1.877981208730489
 }

@@ -1,0 +1,39 @@
+{
+  "id": "Tf7eebee90c76",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "cf92d0499d296e00778fe4d1b7aca5cb1efb38cb2bb1f711f2cc5f5990c1003e",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) {d}suen-i-din-nam",
+      "dumu a-hu-wa-qar"
+    ],
+    "reverse": []
+  },
+  "cost_usd": 0.057032,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:38:09.957861+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tf7eebee90c76--2026-12-08T08-38-09.957861+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719090-5KYrJbBAApT3HeOFtMz2",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4049,
+    "completion_tokens": 616
+  },
+  "finish_reason": "stop",
+  "raw_output": "Only a provisional reading is possible from these photographs: the two obverse lines below are a best guess at badly resolved signs, not a confident transliteration. The reverse appears uninscribed.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) {d}suen-i-din-nam\",\n    \"dumu a-hu-wa-qar\"\n  ],\n  \"reverse\": []\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 11.167753040790558
+}

@@ -1,0 +1,45 @@
+{
+  "id": "T7960f4379596",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "85f73b2c6297a2f6c75f88256bd00c773883d80d49395f467315ef919378912a",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) udu-nita2 ri-ri-ga",
+      "nam-ha-ar-ti",
+      "{d}suen-i-din-nam",
+      "ki a-pil-{d}suen",
+      "szu ba-an-ti"
+    ],
+    "reverse": [
+      "iti sig4-a u4 1(u)-kam",
+      "mu x x [...]"
+    ]
+  },
+  "cost_usd": 0.06456,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:35:36.809420+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T7960f4379596--2026-12-08T08-35-36.809420+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718936-96P97VgeKjT7mKTzKfmG",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3975,
+    "completion_tokens": 819
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet with confidence from the photographs: the transliteration below is a best guess at a worn, sealed Old Babylonian receipt, and most signs are uncertain. The line counts (five on the obverse, two on the reverse above the seal impression) are what I can see.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) udu-nita2 ri-ri-ga\",\n    \"nam-ha-ar-ti\",\n    \"{d}suen-i-din-nam\",\n    \"ki a-pil-{d}suen\",\n    \"szu ba-an-ti\"\n  ],\n  \"reverse\": [\n    \"iti sig4-a u4 1(u)-kam\",\n    \"mu x x [...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.709316290915012
+}

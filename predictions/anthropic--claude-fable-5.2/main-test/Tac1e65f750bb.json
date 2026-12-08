@@ -1,0 +1,46 @@
+{
+  "id": "Tac1e65f750bb",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "8408573e52f074dfd59dc3ca75efe18e21e0b486384dce27cb2830b5aa45864a",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 3(u)-sze3",
+      "ki-su7 x x gub-ba",
+      "a-sza3 x x x",
+      "ugula lugal-x-x"
+    ],
+    "reverse": [
+      "kiszib3 x x x",
+      "x x x x",
+      "iti x x",
+      "mu x x x x"
+    ]
+  },
+  "cost_usd": 0.06956,
+  "reserved_usd": "0.409600",
+  "started_utc": "2026-12-08T08:36:42.821018+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tac1e65f750bb--2026-12-08T08-36-42.821018+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796719002-ltU0GnXT5RusNdWskhxB",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 3975,
+    "completion_tokens": 944
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 3(u)-sze3\",\n    \"ki-su7 x x gub-ba\",\n    \"a-sza3 x x x\",\n    \"ugula lugal-x-x\"\n  ],\n  \"reverse\": [\n    \"kiszib3 x x x\",\n    \"x x x x\",\n    \"iti x x\",\n    \"mu x x x x\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the photograph is too worn and small for me to read most signs with confidence. The tablet looks like a small Ur III administrative text. The clearest element is the \"3(u)\" at the end of the first obverse line; the remaining signs, including the worker-days formula in line 1, \"ki-su7 … gub-ba\", \"a-sza3\", \"ugula\", \"kiszib3\", \"iti\" and \"mu\", are guesses from the usual structure of such texts rather than secure readings. The reverse appears to have two lines, a blank or sealed space, and two closing lines.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.959406957961619
+}

@@ -3,31 +3,44 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "26886f729b0e62bfbdbc4d760908d22baf337e21de145b6480d22d359220eee4",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "EN.PAP.PAP.AN.ZA3",
-      "SISKUR2.SISKUR2.[...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...]"
+      "urux.lugal",
+      "e2.dur.lugal",
+      "[x] u3 li-im [...]",
+      "[...] x [...]"
     ],
     "reverse": [
-      "U4.UR3.KA[...]",
-      "U4.A.[...]",
+      "mu.us2.sa",
+      "ki ba-al [...]",
+      "i3b2 [...]",
       "[...]"
     ]
   },
-  "cost_usd": 0.0007364,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:59:09.857029+00:00",
-  "generation": "gen-1796713150-fSVLg23aJ3IZsi4BPbcD",
+  "cost_usd": 0.0007343,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:19:41.794227+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T9518fa8b30f9--2026-12-08T09-19-41.794227+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721581-VL19Oq0z3s8cuFXbLsdf",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 89
+    "completion_tokens": 82
   },
   "finish_reason": "stop",
-  "raw_output": "```json\n{\n  \"obverse\": [\n    \"EN.PAP.PAP.AN.ZA3\",\n    \"SISKUR2.SISKUR2.[...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"U4.UR3.KA[...]\",\n    \"U4.A.[...]\",\n    \"[...]\"\n  ]\n}\n```",
-  "latency_s": 2.2109320829622447
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"urux.lugal\",\n    \"e2.dur.lugal\",\n    \"[x] u3 li-im [...]\", \n    \"[...] x [...]\"\n  ],\n  \"reverse\": [\n    \"mu.us2.sa\",\n    \"ki ba-al [...]\",\n    \"i3b2 [...]\",\n    \"[...]\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.1757710413075984
 }

@@ -1,0 +1,13 @@
+{
+  "id": "T3f7df281e7f6",
+  "system": "meta-llama/llama-4-maverick",
+  "input_hash": "12f6b1651493addece772d69de8d7af577ccf9bfbcdc14a5180085c8fa0b0838",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T07:39:40.832671+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n\n         \n{\"id\":\"gen-1796715580-smqb37DF6nTvLbDhANuu\",\"object\":\"chat.completion\",\"created\":1796715580,\"model\":\"meta-llama/llama-4-maverick\",\"provider\":\"Parasail\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"obverse\\\": [\\n    \\\"&1. 1(u) 1(disz) gurusz u4 1(disz)-sze3\\\",\\n    \\\"&2. a2 lu2 hun-ga2 6(disz) 1/2(disz) sze gur\\\",\\n    \\\"&3. a-sza3 x [...] x x x\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"&1. kiszib3 lu2-{d}nin-szubur\\\",\\n    \\\"&2. mu en {d}inanna masz-e i3-pa3\\\",\\n    \\\"&3. [...] x x x\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":7097,\"completion_tokens\":132,\"total_tokens\":7229,\"cost\":0.00260443,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":64,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00260443,\"upstream_inference_prompt_cost\":0.00247243,\"upstream_inference_completions_cost\":0.000132},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796715580-smqb37DF6nTvLbDhANuu",
+  "parse_status": "parsed",
+  "note": null
+}

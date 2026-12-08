@@ -1,0 +1,52 @@
+{
+  "id": "T6f9d811e72b3",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "c94db044ad6322d1890cfd4c73cb2034e4bccc71012968ad01c4fcabdf34c701",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) gin2 ku3-babbar",
+      "masz2 {d}utu u2-s,a-ab",
+      "ki {d}utu",
+      "u3 {d}suen-i-di2-nam",
+      "{m}a-pil-i3-li2-szu",
+      "dumu i-di2-nu-um",
+      "szu ba-an-ti",
+      "u4 buru14-sze3"
+    ],
+    "reverse": [
+      "ku3-babbar u3 masz2-bi",
+      "i3-la2-e",
+      "igi {d}utu igi {d}a-a",
+      "igi x x x",
+      "iti x x",
+      "mu x x x"
+    ]
+  },
+  "cost_usd": 0.076304,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:41.932717+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T6f9d811e72b3--2026-12-08T08-32-41.932717+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718762-Qzekm1h5HoN4tOQIETG1",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 5828,
+    "completion_tokens": 742
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet sign by sign from the photographs; the transliteration below is a best guess built on the usual shape of an Old Babylonian silver loan, and should not be relied on as a reading. The line counts (eight on the obverse, six on the reverse above a blank space) are what I could see; the wording, including the numeral in the first line, is supplied from the formulary.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) gin2 ku3-babbar\",\n    \"masz2 {d}utu u2-s,a-ab\",\n    \"ki {d}utu\",\n    \"u3 {d}suen-i-di2-nam\",\n    \"{m}a-pil-i3-li2-szu\",\n    \"dumu i-di2-nu-um\",\n    \"szu ba-an-ti\",\n    \"u4 buru14-sze3\"\n  ],\n  \"reverse\": [\n    \"ku3-babbar u3 masz2-bi\",\n    \"i3-la2-e\",\n    \"igi {d}utu igi {d}a-a\",\n    \"igi x x x\",\n    \"iti x x\",\n    \"mu x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 11.261306082829833
+}

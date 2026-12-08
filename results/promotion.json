@@ -1,0 +1,36 @@
+{
+  "selected": [
+    {
+      "model": "anthropic/claude-fable-5.2",
+      "dev_sign_accuracy": 0.047122692725298586
+    },
+    {
+      "model": "openai/gpt-6.2-astra",
+      "dev_sign_accuracy": 0.039299348753649224
+    },
+    {
+      "model": "openai/gpt-6.2-sol",
+      "dev_sign_accuracy": 0.021469676848162905
+    },
+    {
+      "model": "meta-llama/llama-4-maverick",
+      "dev_sign_accuracy": 0.008940182054616386
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "dev_sign_accuracy": 0.00462160600808781
+    },
+    {
+      "model": "google/gemini-4-carbon",
+      "dev_sign_accuracy": 0.004414498141263941
+    },
+    {
+      "model": "meta-llama/llama-4-scout",
+      "dev_sign_accuracy": 0.0022807381297947336
+    },
+    {
+      "model": "qwen/qwen4-max",
+      "dev_sign_accuracy": 0.0006944444444444445
+    }
+  ]
+}

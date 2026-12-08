@@ -3,33 +3,46 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "8e0ae30df16f7fa95937fb3db47480c1755cbc53682bdf940d09ef0d245039c6",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1(u) 1(disz) sila3 kasz szesz2",
-      "1(u) 1(disz) sila3 kasz",
-      "1(u) 1(disz) sila3 kasz saga",
-      "1(u) 1(disz) sila3 kasz szesz2",
-      "1(u) 1(disz) sila3 kasz saga",
-      "1(u) 1(disz) sila3 kasz szesz2"
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur",
+      "1(u) 1(disz) sila gur"
     ],
     "reverse": [
-      "szu-nigin2 3(barig) 1(ban2) 4(disz) sila3 kasz saga",
-      "szu-nigin2 6(barig) 2(ban2) 4(disz) sila3 kasz szesz2",
-      "szu-nigin2 1(asz) 1(barig) 3(ban2) 2(disz) sila3 kasz gur",
-      "iti sze-sag11-ku5",
-      "mu en-mah-gal-an-na en {d}utu ba-hun"
+      "szesz-a-ni",
+      "dumu {d}suen-x [...]",
+      "ARAD {d}nanna",
+      "ARAD {d}iszkur",
+      "x x x x"
     ]
   },
-  "cost_usd": 0.00271743,
+  "cost_usd": 0.00260443,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:46:41.624126+00:00",
-  "generation": "gen-1796712401-EYJNx2pRHah10gt1cZe5",
+  "started_utc": "2026-12-08T09:12:23.007541+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-test/T711306855d4f--2026-12-08T09-12-23.007541+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721143-QFknSx5o5GXkSbcRqiKC",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 245
+    "completion_tokens": 132
   },
   "finish_reason": "stop",
-  "latency_s": 4.972413249779493
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\",\n    \"1(u) 1(disz) sila gur\"\n  ],\n  \"reverse\": [\n    \"szesz-a-ni\",\n    \"dumu {d}suen-x [...]\",\n    \"ARAD {d}nanna\",\n    \"ARAD {d}iszkur\",\n    \"x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 4.37127091595903
 }

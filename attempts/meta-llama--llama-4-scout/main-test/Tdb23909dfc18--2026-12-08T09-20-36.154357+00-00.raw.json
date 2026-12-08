@@ -1,0 +1,13 @@
+{
+  "id": "Tdb23909dfc18",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "b645cb2164fc661129f66745f814b685ae9ea47bd1ab6c1d5ee9f49c33a9a5c5",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:20:36.154357+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721636-235eGhaTpYSedpWEDfrB\",\"object\":\"chat.completion\",\"created\":1796721636,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```\\n{\\n  \\\"obverse\\\": [\\n    \\\"en.si.bi.ri.ik.[su].u[r.....]\\\",\\n    \\\"ki.na.ri.[a.s]a.[gi.na]\\\",\\n    \\\"i.si.[ri]k.[ki.na].ri\\\",\\n    \\\"ki.na.ri.[a.s]a.[gi.na]\\\",\\n    \\\"en.si.bi.ri.ik.[su].u[r.....]\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"ur.[d]umu.[ki.na].ri\\\",\\n    \\\"[k]i.na.ri.[a.sa].gi.[na]\\\",\\n    \\\"[s]u.mu.[na].an.[ki].[na].ri\\\",\\n    \\\"[k]i.na.ri.[a.sa].gi.[na]\\\",\\n    \\\"ur.[d]umu.[ki.na].ri\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":2453,\"completion_tokens\":171,\"total_tokens\":2624,\"cost\":0.0002966,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0002966,\"upstream_inference_prompt_cost\":0.0002453,\"upstream_inference_completions_cost\":0.0000513},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721636-235eGhaTpYSedpWEDfrB",
+  "parse_status": "parsed",
+  "note": null
+}

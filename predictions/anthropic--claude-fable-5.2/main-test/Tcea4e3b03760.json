@@ -1,0 +1,57 @@
+{
+  "id": "Tcea4e3b03760",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "e7bc45a07035c262b97ee89876582238758a1889cbdcf48856d27f17a7ad212f",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "a-na a-wi-il-{d}x x",
+      "qi2-bi2-ma",
+      "um-ma {d}suen-i-din-nam-ma",
+      "{d}utu li-ba-al-li-it,-ka",
+      "asz-szum x x x x",
+      "sza ta-asz-pu-ra-am",
+      "x x x x x",
+      "a-na x x x x",
+      "x x x id-di-in",
+      "u3 x x x x"
+    ],
+    "reverse": [
+      "x x x x x",
+      "a-na x x x",
+      "x x x x x",
+      "u2-ul x x x",
+      "x x x x x",
+      "x x x x x",
+      "la x x x x",
+      "x x x x x",
+      "szu-bi-lam"
+    ]
+  },
+  "cost_usd": 0.071424,
+  "reserved_usd": "0.671744",
+  "started_utc": "2026-12-08T08:32:54.971290+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/Tcea4e3b03760--2026-12-08T08-32-54.971290+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718775-Wis0GZtHY63s232nZqQh",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 5828,
+    "completion_tokens": 620
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet securely from the photographs. The lines below are a best-effort reconstruction based on the usual Old Babylonian letter formula and layout, not a sign-by-sign reading; the line count per face is approximate.\n\n```json\n{\n  \"obverse\": [\n    \"a-na a-wi-il-{d}x x\",\n    \"qi2-bi2-ma\",\n    \"um-ma {d}suen-i-din-nam-ma\",\n    \"{d}utu li-ba-al-li-it,-ka\",\n    \"asz-szum x x x x\",\n    \"sza ta-asz-pu-ra-am\",\n    \"x x x x x\",\n    \"a-na x x x x\",\n    \"x x x id-di-in\",\n    \"u3 x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x\",\n    \"a-na x x x\",\n    \"x x x x x\",\n    \"u2-ul x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"la x x x x\",\n    \"x x x x x\",\n    \"szu-bi-lam\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 9.005892583169043
+}

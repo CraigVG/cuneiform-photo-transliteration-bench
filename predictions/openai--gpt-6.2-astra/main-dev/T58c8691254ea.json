@@ -3,11 +3,62 @@
   "system": "openai/gpt-6.2-astra",
   "input_hash": "6de0787181864e7059d65295156fff2964fcb28320b7cc6d8739762318df384f",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.58192",
-  "started_utc": "2026-12-08T06:33:37.531576+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.6730182501487434
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] x [...]",
+      "[...] x x [...]",
+      "[...] x x x [...]",
+      "x x x x [...]",
+      "x x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x x x x [...]",
+      "x x x x x [...]",
+      "x x x x x [...]",
+      "x x x x [...]",
+      "x x x [...]",
+      "x x x [...]",
+      "x x [...]",
+      "x x [...]",
+      "x [...]"
+    ],
+    "reverse": [
+      "x [...]",
+      "x [...]",
+      "x [...]",
+      "x [...]",
+      "x [...]",
+      "x x [...]",
+      "[...] x x [...]",
+      "[...] x x [...]",
+      "[...] x [...]",
+      "[...] x [...]"
+    ]
+  },
+  "cost_usd": 0.050164,
+  "reserved_usd": "21.12288",
+  "started_utc": "2026-12-08T08:03:46.517040+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/openai--gpt-6.2-astra/main-dev/T58c8691254ea--2026-12-08T08-03-46.517040+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796717026-m0HmPOdcruDG1Sy9SSzc",
+  "served_model": "openai/gpt-6.2-astra",
+  "usage": {
+    "prompt_tokens": 2741,
+    "completion_tokens": 569
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"obverse\": [\n    \"[...] x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x x x [...]\",\n    \"x x x x [...]\",\n    \"x x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x x x [...]\",\n    \"x x x x x [...]\",\n    \"x x x x x [...]\",\n    \"x x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x [...]\",\n    \"x x [...]\",\n    \"x [...]\"\n  ],\n  \"reverse\": [\n    \"x [...]\",\n    \"x [...]\",\n    \"x [...]\",\n    \"x [...]\",\n    \"x [...]\",\n    \"x x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\"\n  ]\n}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 21.074090625159442
 }

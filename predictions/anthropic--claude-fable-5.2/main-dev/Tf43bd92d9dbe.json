@@ -3,11 +3,43 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "617f101765120a76f0ebae2c1171a9cff08ec46bb41352833daa5dbf18b2e247",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:36:12.065586+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.5175090003758669
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 1(disz)-sze3",
+      "gi ze2-a x x",
+      "ka i7-da x x",
+      "ugula lugal-ku3-zu"
+    ],
+    "reverse": [
+      "kiszib3 x x x",
+      "iti x x",
+      "mu x x x ba-hul"
+    ]
+  },
+  "cost_usd": 0.069648,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T08:15:31.743402+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/Tf43bd92d9dbe--2026-12-08T08-15-31.743402+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796717731-7T8t9K8OZr89dICg18U7",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 4641,
+    "completion_tokens": 813
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 1(disz)-sze3\",\n    \"gi ze2-a x x\",\n    \"ka i7-da x x\",\n    \"ugula lugal-ku3-zu\"\n  ],\n  \"reverse\": [\n    \"kiszib3 x x x\",\n    \"iti x x\",\n    \"mu x x x ba-hul\"\n  ]\n}\n```\n\nThis reading is tentative: the surface is worn and mottled, and most signs could not be made out with confidence. The line structure (a worker-day count, a task, a location, an overseer, then a sealing, month and year name on the reverse) is inferred from the usual layout of small Ur III work records as much as from the visible wedges. Signs marked x are unread.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.115214875433594
 }

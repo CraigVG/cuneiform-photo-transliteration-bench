@@ -3,38 +3,56 @@
   "system": "meta-llama/llama-4-maverick",
   "input_hash": "9811c87b5ab78ee01c43496703b81817f1581e9effe1919cb65556ae8017fe69",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "1(disz) 1/2(disz) ninda 5(disz) kusz3 gid2",
-      "2(disz) 1/2(disz) ninda 7(disz) 1/2(disz) kusz3 gid2",
-      "2(disz) 1/2(disz) ninda 7(disz) 1/2(disz) kusz3 gid2",
-      "1(disz) ninda 5(disz) kusz3 gid2",
-      "1(disz) ninda 4(disz) kusz3 gid2",
-      "1(disz) ninda 4(disz) kusz3 gid2",
-      "1(disz) ninda 4(disz) kusz3 gid2",
-      "1(disz) ninda 4(disz) kusz3 gid2"
+      "1(disz) 1/2(disz) gin2 ku3-babbar",
+      "nig2-sam2 1(disz) sila3 i3-gesz",
+      "szu-ti-a lugal-ezem",
+      "mu lugal-bi in-padi3",
+      "igi lugal-ezem dumu szesz-kal-la",
+      "igi ur-{d}szul-gi-ra dumu ur-{d}nin-szubur",
+      "igi lu2-{d}nin-szubur dumu ur-{d}szara2",
+      "igi ur-{d}iszkur dumu lugal-nig2-lagar-e",
+      "iti ezem-{d}li9-si4 u4 1(disz)-kam",
+      "mu en {d}inanna ba-hun"
     ],
     "reverse": [
-      "1(disz) ninda 4(disz) kusz3 gid2",
-      "1(disz) ninda 4(disz) kusz3 gid2",
-      "1(disz) ninda 4(disz) kusz3 gid2",
-      "1(disz) ninda 4(disz) kusz3 gid2",
-      "1(disz) ninda 4(disz) kusz3 gid2",
-      "1(disz) ninda 4(disz) kusz3 gid2",
-      "szunigin 1(gesz2) 1(u) 4(disz) 1/2(disz) ninda 1(disz) kusz3 gid2",
-      "1(iku) 1/2(iku) GAN2"
+      "1(disz) 1/2(disz) shekel silver",
+      "price of 1 sila3 of sesame oil",
+      "received by Lugal-ezem.",
+      "He swore in the name of the king.",
+      "Before Lugal-ezem, son of Szesz-kal-la;",
+      "before Ur-{d}Szul-gi-ra, son of Ur-{d}Nin-szubur;",
+      "before Lu2-{d}Nin-szubur, son of Ur-{d}Szara2;",
+      "before Ur-{d}Iskur, son of Lugal-nig2-lagar-e.",
+      "Month: ezem-{d}Li9-si4, day 1.",
+      "Year: en-priestess of Inanna installed."
     ]
   },
-  "cost_usd": 0.00285243,
+  "cost_usd": 0.00283843,
   "reserved_usd": "0.18554880",
-  "started_utc": "2026-12-08T06:47:09.457451+00:00",
-  "generation": "gen-1796712429-eWFaAx5CHaIjDy1cyHLn",
+  "started_utc": "2026-12-08T09:13:19.084909+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-maverick/main-test/T8c8b7538cde8--2026-12-08T09-13-19.084909+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.35,
+    "completion": 1.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721199-fOA4jQBM6A64cLZmZs9T",
   "served_model": "meta-llama/llama-4-maverick",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 380
+    "completion_tokens": 366
   },
   "finish_reason": "stop",
-  "latency_s": 7.115523541346192
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(disz) 1/2(disz) gin2 ku3-babbar\",\n    \"nig2-sam2 1(disz) sila3 i3-gesz\",\n    \"szu-ti-a lugal-ezem\",\n    \"mu lugal-bi in-padi3\",\n    \"igi lugal-ezem dumu szesz-kal-la\",\n    \"igi ur-{d}szul-gi-ra dumu ur-{d}nin-szubur\",\n    \"igi lu2-{d}nin-szubur dumu ur-{d}szara2\",\n    \"igi ur-{d}iszkur dumu lugal-nig2-lagar-e\",\n    \"iti ezem-{d}li9-si4 u4 1(disz)-kam\",\n    \"mu en {d}inanna ba-hun\"\n  ],\n  \"reverse\": [\n    \"1(disz) 1/2(disz) shekel silver\",\n    \"price of 1 sila3 of sesame oil\",\n    \"received by Lugal-ezem.\",\n    \"He swore in the name of the king.\",\n    \"Before Lugal-ezem, son of Szesz-kal-la;\",\n    \"before Ur-{d}Szul-gi-ra, son of Ur-{d}Nin-szubur;\",\n    \"before Lu2-{d}Nin-szubur, son of Ur-{d}Szara2;\",\n    \"before Ur-{d}Iskur, son of Lugal-nig2-lagar-e.\",\n    \"Month: ezem-{d}Li9-si4, day 1.\",\n    \"Year: en-priestess of Inanna installed.\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 10.311725666746497
 }

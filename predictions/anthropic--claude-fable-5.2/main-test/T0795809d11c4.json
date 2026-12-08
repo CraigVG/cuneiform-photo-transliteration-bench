@@ -1,0 +1,45 @@
+{
+  "id": "T0795809d11c4",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "0a9aae620cfbe404fa8ed5f58e6f487e59525327b7c2b3582d5f87d699a1997b",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) 2(disz) gurusz u4 2(disz)-sze3",
+      "ki-su7 x x gub-ba",
+      "x x x",
+      "ugula x x",
+      "kiszib3 x x x"
+    ],
+    "reverse": [
+      "iti x x x",
+      "mu x x x"
+    ]
+  },
+  "cost_usd": 0.138408,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:19.147924+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T0795809d11c4--2026-12-08T08-31-19.147924+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718679-A3dOL0HlGZIL4JLWEhfS",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 11381,
+    "completion_tokens": 1184
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"1(u) 2(disz) gurusz u4 2(disz)-sze3\",\n    \"ki-su7 x x gub-ba\",\n    \"x x x\",\n    \"ugula x x\",\n    \"kiszib3 x x x\"\n  ],\n  \"reverse\": [\n    \"iti x x x\",\n    \"mu x x x\"\n  ]\n}\n```\n\nThis reading is largely conjectural: the surface is worn and I could not resolve most signs with confidence. The first two obverse lines are a best guess at a worker-day entry, and the \"ugula\" and \"kiszib3\" line openings are assumed from the usual formula rather than clearly read. The reverse carries two lines at the bottom that look like a month and year date, but the names are not legible to me.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 16.943138165865093
+}

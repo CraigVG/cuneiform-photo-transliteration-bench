@@ -3,11 +3,61 @@
   "system": "moonshotai/kimi-k3.1-pro",
   "input_hash": "836398cdb1f3a8e7d62a1f6eb9f729ef1ad4c72b9993e8db6cc6c25c47779a3a",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "[...] x [...] x [...]",
+      "[...] x x [...]",
+      "[...] x x x [...]",
+      "[...] x x [...] x",
+      "[...] x x x [...]",
+      "x x [...] x x [...]",
+      "x x x [...] x",
+      "[...] x x x [...]",
+      "[...] x [...] x x",
+      "x x [...] x [...]",
+      "[...] x x x [...]",
+      "[...] x x [...]"
+    ],
+    "reverse": [
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x",
+      "[...] x [...]"
+    ]
+  },
+  "cost_usd": 0.014860309,
   "reserved_usd": "0.281878528",
-  "started_utc": "2026-12-08T06:32:12.431293+00:00",
-  "note": "HTTP 402",
-  "latency_s": 0.26201095804572105
+  "started_utc": "2026-12-08T07:38:38.421814+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/moonshotai--kimi-k3.1-pro/main-dev/T3cc8d9ffac0a--2026-12-08T07-38-38.421814+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.253,
+    "completion": 8.1,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796715518-rwV0DbVgXX6GXcbczcM7",
+  "served_model": "moonshotai/kimi-k3.1-pro",
+  "usage": {
+    "prompt_tokens": 3253,
+    "completion_tokens": 1733
+  },
+  "finish_reason": "stop",
+  "raw_output": "{\"obverse\":[\"[...] x [...] x [...]\",\"[...] x x [...]\",\"[...] x x x [...]\",\"[...] x x [...] x\",\"[...] x x x [...]\",\"x x [...] x x [...]\",\"x x x [...] x\",\"[...] x x x [...]\",\"[...] x [...] x x\",\"x x [...] x [...]\",\"[...] x x x [...]\",\"[...] x x [...]\"],\"reverse\":[\"x x x x x x\",\"x x x x x x\",\"x x x x x x\",\"x x x x x\",\"x x x x x x\",\"x x x x x x\",\"x x x x x\",\"x x x x x x\",\"x x x x x\",\"x x x x x\",\"x x x x x\",\"x x x x\",\"[...] x [...]\"]}",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 35.47732479125261
 }

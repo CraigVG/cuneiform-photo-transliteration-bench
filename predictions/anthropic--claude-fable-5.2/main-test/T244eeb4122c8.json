@@ -1,0 +1,54 @@
+{
+  "id": "T244eeb4122c8",
+  "system": "anthropic/claude-fable-5.2",
+  "input_hash": "d2db163185f06c0bf66809f4ef89786f44bf884436164cb09c97216faa8bf32a",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(u) gin2 ku3-babbar",
+      "ki lu2-{d}suen-ta",
+      "masz2 5(disz) gin2 1(disz) gin2-ta",
+      "ur-{d}nin-a-zu szu ba-ti",
+      "iti sze-sag11-ku5-ta",
+      "su-su-dam",
+      "igi lu2-{d}nanna dumu x x",
+      "igi ur-{d}ba-ba6",
+      "igi lugal-ezem dumu x x"
+    ],
+    "reverse": [
+      "igi ur-{d}szul-pa-e3",
+      "iti ezem-{d}nin-a-zu",
+      "mu {d}i-bi2-{d}suen",
+      "lugal uri5{ki}-ma-ke4",
+      "nibru{ki} uri5{ki}-ma",
+      "bad3 gal-bi",
+      "mu-du3"
+    ]
+  },
+  "cost_usd": 0.143888,
+  "reserved_usd": "0.933888",
+  "started_utc": "2026-12-08T08:31:19.363858+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-test/T244eeb4122c8--2026-12-08T08-31-19.363858+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796718679-aFjE5RAKPJypJTrNbIPK",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 10641,
+    "completion_tokens": 1469
+  },
+  "finish_reason": "stop",
+  "raw_output": "This is a low-confidence reading: the surface is abraded and I could not make out most signs securely from the photographs. The line count and layout (nine lines on the obverse, seven on the reverse with a blank space after the first) are what I could see; the sign values are a best-effort reconstruction on the assumption that this is an Ur III silver loan with witnesses and a long Ibbi-Suen year name, and should be treated as provisional.\n\n```json\n{\n  \"obverse\": [\n    \"1(u) gin2 ku3-babbar\",\n    \"ki lu2-{d}suen-ta\",\n    \"masz2 5(disz) gin2 1(disz) gin2-ta\",\n    \"ur-{d}nin-a-zu szu ba-ti\",\n    \"iti sze-sag11-ku5-ta\",\n    \"su-su-dam\",\n    \"igi lu2-{d}nanna dumu x x\",\n    \"igi ur-{d}ba-ba6\",\n    \"igi lugal-ezem dumu x x\"\n  ],\n  \"reverse\": [\n    \"igi ur-{d}szul-pa-e3\",\n    \"iti ezem-{d}nin-a-zu\",\n    \"mu {d}i-bi2-{d}suen\",\n    \"lugal uri5{ki}-ma-ke4\",\n    \"nibru{ki} uri5{ki}-ma\",\n    \"bad3 gal-bi\",\n    \"mu-du3\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 20.919562208931893
+}

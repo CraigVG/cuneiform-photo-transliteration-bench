@@ -3,35 +3,40 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "0d9f3bc793e4fcd0e86b7545b7444b9528ab01cbfe4a02fdcb542640f6124779",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "lu2 [...",
-      "mu [...]",
-      "[...] 3(gesz2) [...]",
-      "[...] 1(asz) [...]",
-      "[...] x [...]",
-      "[...]"
+      "dingir-szasz-lo ma-na 1(ik) sze barag-sze3 PN szu ba-ti",
+      "[dingir]-szasz-[...] szu ba-ti"
     ],
     "reverse": [
-      "u4 [...]",
-      "ki [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...] x [...]",
-      "[...]"
+      "PN e2-duru5-ku5-la2 szu ba-ti",
+      "szu-ti-ma 1(ik) sze barag-sze3"
     ]
   },
-  "cost_usd": 0.0007409,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:58:31.866015+00:00",
-  "generation": "gen-1796713112-bnRqhjDKrzmCccxjhNWY",
+  "cost_usd": 0.0007391,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:18:26.662871+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/T36fc0b6453db--2026-12-08T09-18-26.662871+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721506-dJjrYs4ijwclPxXBaTvG",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 7097,
-    "completion_tokens": 104
+    "completion_tokens": 98
   },
   "finish_reason": "stop",
-  "raw_output": "```json\n{\n  \"obverse\": [\n    \"lu2 [...\",\n    \"mu [...]\",\n    \"[...] 3(gesz2) [...]\",\n    \"[...] 1(asz) [...]\",\n    \"[...] x [...]\",\n    \"[...]\"\n  ],\n  \"reverse\": [\n    \"u4 [...]\",\n    \"ki [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...] x [...]\",\n    \"[...]\"\n  ]\n}\n```",
-  "latency_s": 2.901185333263129
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"dingir-szasz-lo ma-na 1(ik) sze barag-sze3 PN szu ba-ti\",\n    \"[dingir]-szasz-[...] szu ba-ti\"\n  ],\n  \"reverse\": [\n    \"PN e2-duru5-ku5-la2 szu ba-ti\",\n    \"szu-ti-ma 1(ik) sze barag-sze3\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 1.5925206248648465
 }

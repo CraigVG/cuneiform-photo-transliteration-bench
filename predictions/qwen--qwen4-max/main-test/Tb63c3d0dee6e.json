@@ -1,0 +1,70 @@
+{
+  "id": "Tb63c3d0dee6e",
+  "system": "qwen/qwen4-max",
+  "input_hash": "0e9746ae2ef2d88893d9ef03cca3f18511a4058560691656e40c52c20417e889",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x x"
+    ],
+    "reverse": [
+      "x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x [...] x x",
+      "x x x [...] x x x",
+      "x x [...] x x x x",
+      "x x x [...] x x x",
+      "x x [...] x x x x",
+      "x x x [...] x x x",
+      "x x x x [...] x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x x",
+      "x x x x x x x x x",
+      "x x x x x x x x x x"
+    ]
+  },
+  "cost_usd": 0.01023435,
+  "reserved_usd": "1.79000520000",
+  "started_utc": "2026-12-08T09:31:46.410757+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/qwen--qwen4-max/main-test/Tb63c3d0dee6e--2026-12-08T09-31-46.410757+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 1.425,
+    "completion": 4.275,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796722306-PT3qfStijWxj9KfODZR6",
+  "served_model": "qwen/qwen4-max",
+  "usage": {
+    "prompt_tokens": 4500,
+    "completion_tokens": 894
+  },
+  "finish_reason": "stop",
+  "raw_output": "```json\n{\n  \"obverse\": [\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x [...] x x\",\n    \"x x x [...] x x x\",\n    \"x x [...] x x x x\",\n    \"x x x [...] x x x\",\n    \"x x [...] x x x x\",\n    \"x x x [...] x x x\",\n    \"x x x x [...] x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\",\n    \"x x x x x x x x x\",\n    \"x x x x x x x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 12.012906834017485
+}

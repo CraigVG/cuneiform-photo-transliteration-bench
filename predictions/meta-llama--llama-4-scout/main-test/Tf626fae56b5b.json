@@ -3,19 +3,52 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "3d1d3cb9f64daeb40e7248dfd964cf4c87c4cc8d1fafb82dbb92a831100cdd66",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "invalid",
-  "lines": {},
-  "cost_usd": 0.0008597,
-  "reserved_usd": "0.1359872",
-  "started_utc": "2026-12-08T06:59:37.526459+00:00",
-  "generation": "gen-1796713177-ZBclgYDKQh7hmUaEHfwm",
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "x x x x x x",
+      "x [...]",
+      "[...] x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x"
+    ],
+    "reverse": [
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x",
+      "x x x x x"
+    ]
+  },
+  "cost_usd": 0.0002891,
+  "reserved_usd": "0.1316864",
+  "started_utc": "2026-12-08T09:21:01.777220+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-test/Tf626fae56b5b--2026-12-08T09-21-01.777220+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796721661-1Rvyv2Y0z1A3wWtQWDvr",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 2453,
-    "completion_tokens": 2048
+    "completion_tokens": 146
   },
-  "finish_reason": "length",
-  "raw_output": "```\n{\n  \"obverse\": [\n    \"e 2(dumu)-a 1(u) 1(d)umu [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x x [...]\",\n    \"x x",
-  "note": "Refusal, malformed, or missing JSON face arrays",
-  "latency_s": 32.68609033431858
+  "finish_reason": "stop",
+  "raw_output": "```\n{\n  \"obverse\": [\n    \"x x x x x x\",\n    \"x [...]\",\n    \"[...] x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\"\n  ],\n  \"reverse\": [\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\",\n    \"x x x x x\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 2.7149043339304626
 }

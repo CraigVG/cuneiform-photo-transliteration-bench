@@ -3,27 +3,38 @@
   "system": "meta-llama/llama-4-scout",
   "input_hash": "54ecc9b579a8c7ddb090df9e2904b0009b4ba141cd8925608ab637df49504a22",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "ok",
+  "status": "parsed",
   "lines": {
     "obverse": [
-      "x x x [...]",
-      "x x x x [...]",
-      "[...]"
-    ],
-    "reverse": [
-      "[...]",
-      "[...]",
-      "[...]"
+      "x x x x x x",
+      "x x x x x x",
+      "[...] x x x x",
+      "[...] x x x x"
     ]
   },
-  "cost_usd": 0.0004922,
+  "cost_usd": 0.0005444,
   "reserved_usd": "0.1316864",
-  "started_utc": "2026-12-08T06:35:37.421766+00:00",
-  "generation": "gen-1796711738-YmsJBaBbOvuT4wMCLgG3",
+  "started_utc": "2026-12-08T08:06:53.544885+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/meta-llama--llama-4-scout/main-dev/Te395d4311ab1--2026-12-08T08-06-53.544885+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 0.1,
+    "completion": 0.3,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796717213-RBXsmkX63Zvy1lIHd7g7",
   "served_model": "meta-llama/llama-4-scout",
   "usage": {
     "prompt_tokens": 4775,
-    "completion_tokens": 49
+    "completion_tokens": 223
   },
-  "latency_s": 1.717936834320426
+  "finish_reason": "stop",
+  "raw_output": "Based on the provided images, I will attempt to create a JSON object with the obverse and reverse arrays of ATF strings.\n\nAfter examining the images, I notice that there are multiple views of the same cuneiform object, but only one face is readable. The readable face appears to be the obverse.\n\nHere is my attempt at transcribing the text:\n\n```\n{\n  \"obverse\": [\n    \"x x x x x x\",\n    \"x x x x x x\",\n    \"[...] x x x x\",\n    \"[...] x x x x\"\n  ]\n}\n```\n\nHowever, I realize that I may have missed some details or made incorrect assumptions. To provide a more accurate response, I would like to clarify that I am not confident in my transcription without being able to see the actual text.\n\nIf I had to provide a response based on the images alone, I would say that the obverse face has some readable text, but the reverse face appears to be blank or unreadable.\n\nPlease let me know if my response meets your requirements or if I need to make any adjustments.",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 4.1882024998776615
 }

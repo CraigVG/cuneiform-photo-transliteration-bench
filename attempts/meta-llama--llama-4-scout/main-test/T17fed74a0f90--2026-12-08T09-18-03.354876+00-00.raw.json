@@ -1,0 +1,13 @@
+{
+  "id": "T17fed74a0f90",
+  "system": "meta-llama/llama-4-scout",
+  "input_hash": "82bb732cb93f2ac7d36678970ac6866e23afaa969f8e0c7c3e5ebc00bc13347c",
+  "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
+  "started_utc": "2026-12-08T09:18:03.354876+00:00",
+  "status": "parsed",
+  "raw_response_text": "\n         \n{\"id\":\"gen-1796721483-Fu8pGSfGVrhAR3mALHp8\",\"object\":\"chat.completion\",\"created\":1796721483,\"model\":\"meta-llama/llama-4-scout\",\"provider\":\"DeepInfra\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"```\\n{\\n  \\\"obverse\\\": [\\n    \\\"lu2 ensi2\\\",\\n    \\\"ki nibru{ki} ba-al\\\",\\n    \\\"iti sze u4 1 ba-zal\\\",\\n    \\\"[mu en si in] nu-[ru] um\\\",\\n    \\\"[ensi2] {d}nin-gir2-su\\\"\\n  ],\\n  \\\"reverse\\\": [\\n    \\\"u4 1 ba-zal\\\",\\n    \\\"iti sze u4 1 ba-zal\\\",\\n    \\\"mu us2-sa2 ezen {d}en-lil2-la\\\",\\n    \\\"2(u) 3(asz) kuku-ru\\\",\\n    \\\"2(asz) sila4 u2 1/2(asz) niga\\\",\\n    \\\"3(asz) masz-da-gal2-ga\\\",\\n    \\\"2(u) 1(asz) masz2 1/2(asz) sila4 1/2(asz) niga\\\",\\n    \\\"1(u) 1(asz) masz2 1/2(asz) sila4\\\",\\n    \\\"mu ensi2 en ba-al\\\"\\n  ]\\n}\\n```\",\"refusal\":null,\"reasoning\":null}}],\"usage\":{\"prompt_tokens\":2453,\"completion_tokens\":226,\"total_tokens\":2679,\"cost\":0.0003131,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0003131,\"upstream_inference_prompt_cost\":0.0002453,\"upstream_inference_completions_cost\":0.0000678},\"completion_tokens_details\":{\"reasoning_tokens\":0,\"image_tokens\":0,\"audio_tokens\":0}}}",
+  "http_status": 200,
+  "generation": "gen-1796721483-Fu8pGSfGVrhAR3mALHp8",
+  "parse_status": "parsed",
+  "note": null
+}

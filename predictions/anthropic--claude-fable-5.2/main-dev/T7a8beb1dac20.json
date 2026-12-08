@@ -3,11 +3,52 @@
   "system": "anthropic/claude-fable-5.2",
   "input_hash": "2904228ed9f29d2d9326ef7d7d77426a07ee2104ff1eb71e22d855ec658d8f4c",
   "prompt_hash": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
-  "status": "rejected",
-  "lines": {},
-  "cost_usd": 0,
-  "reserved_usd": "10.08192",
-  "started_utc": "2026-12-08T06:34:21.974997+00:00",
-  "note": "HTTP 402",
-  "latency_s": 1.2721129171550274
+  "status": "parsed",
+  "lines": {
+    "obverse": [
+      "1(disz) sag-munus x x x",
+      "x x x mu-ni-im",
+      "sa10 til-la-ni 4(disz) gin2 ku3-babbar-sze3",
+      "ki ur-x-x-ta",
+      "lu2-{d}x-x-ke4",
+      "in-szi-sa10",
+      "[...] x x x",
+      "lu2 lu2 nu-gi4-gi4-da",
+      "mu lugal-bi in-pa3"
+    ],
+    "reverse": [
+      "igi ur-x-x dumu x-x",
+      "igi lu2-{d}x-x",
+      "igi x-x-x",
+      "igi [...] x",
+      "lu2-inim-ma-bi-me",
+      "iti x-x",
+      "mu x x x ba-hul"
+    ]
+  },
+  "cost_usd": 0.086944,
+  "reserved_usd": "16.081920",
+  "started_utc": "2026-12-08T08:00:01.907280+00:00",
+  "route": "OpenRouter",
+  "raw_attempt": "attempts/anthropic--claude-fable-5.2/main-dev/T7a8beb1dac20--2026-12-08T08-00-01.907280+00-00.raw.json",
+  "price_ceiling": {
+    "prompt": 8.0,
+    "completion": 40.0,
+    "request": 0.0,
+    "image": 0.0
+  },
+  "generation": "gen-1796716802-QZe8VUiEN3jWmNzA9DfQ",
+  "served_model": "anthropic/claude-fable-5.2",
+  "usage": {
+    "prompt_tokens": 6198,
+    "completion_tokens": 934
+  },
+  "finish_reason": "stop",
+  "raw_output": "I could not read this tablet sign by sign from the photographs; the surface is too worn and broken. What follows is a reconstruction based on the usual formulary of an Ur III sale document from Nippur, which is what the layout suggests (a transaction on the obverse, witnesses and a date on the reverse). Treat the wording as a best guess, not a verified transliteration.\n\n```json\n{\n  \"obverse\": [\n    \"1(disz) sag-munus x x x\",\n    \"x x x mu-ni-im\",\n    \"sa10 til-la-ni 4(disz) gin2 ku3-babbar-sze3\",\n    \"ki ur-x-x-ta\",\n    \"lu2-{d}x-x-ke4\",\n    \"in-szi-sa10\",\n    \"[...] x x x\",\n    \"lu2 lu2 nu-gi4-gi4-da\",\n    \"mu lugal-bi in-pa3\"\n  ],\n  \"reverse\": [\n    \"igi ur-x-x dumu x-x\",\n    \"igi lu2-{d}x-x\",\n    \"igi x-x-x\",\n    \"igi [...] x\",\n    \"lu2-inim-ma-bi-me\",\n    \"iti x-x\",\n    \"mu x x x ba-hul\"\n  ]\n}\n```",
+  "refusal": null,
+  "parser_version": "1.1",
+  "parse_format": "json",
+  "unicode_signs": false,
+  "parse_status": "parsed",
+  "latency_s": 13.629200249910355
 }

@@ -14,7 +14,7 @@ Yale's institutional manifests must confirm the exact Peabody catalogue number, 
 
 ## Reading metrics
 
-The scorer first aligns signs within candidate line pairs, then selects a minimum-edit, monotone alignment of physical lines within each face. An edition with only unplaced lines accepts the concatenated faces in obverse, reverse, unplaced order. Missing reference readings incur deletions. Additional readings incur insertions. Normalize case, Unicode subscripts and common ASCII transliteration equivalents. Preserve numeral units, homophone indices and compound signs. The endpoint is agreement with an edition's chosen reading. Several legitimate readings of the same cuneiform sign can differ.
+The scorer first aligns signs within candidate line pairs, then selects a minimum-edit, monotone alignment of physical lines within each face. An edition with only unplaced lines accepts the concatenated faces in obverse, reverse, unplaced order. Missing reference readings incur deletions. Additional readings incur insertions. Normalize case, Unicode subscripts and common ASCII transliteration equivalents; since scorer 1.3 also accented vowels as homophone indices (ú = u2, ù = u3), superscript determinatives as braces (ᵈutu = {d}utu) and the ⸢⸣, ⌈⌉ and ˹˺ half brackets. Preserve numeral units, homophone indices and compound signs. The endpoint is agreement with an edition's chosen reading. Several legitimate readings of the same cuneiform sign can differ.
 
 | Reported field | Interpretation |
 | --- | --- |

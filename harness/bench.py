@@ -16,7 +16,7 @@ import requests
 from common import DATA, ROOT, digest, load, save, sha
 from retrieval import ranks
 from response_parser import normalized, parse_fields, redact
-from scoring import SIDES,index,metrics,score
+from scoring import SCORER_VERSION,SIDES,index,metrics,score
 
 PROMPT="""Read the supplied photographs of the same cuneiform object. Return one JSON object with obverse and reverse arrays of ATF strings, one per physical line in reading order. Read columns in order. If the face is genuinely unplaced you may use an unplaced array. Omit edges, captions, line numbers, explanations, translations, museum marks and seal legends. Use x for an unreadable sign, [...] for a lost stretch, and [] for an unread face. Preserve numeral counts and units and determinatives. Use only the photographs. When a single cropped obverse is supplied, read only that face."""
 API="https://openrouter.ai/api/v1"
@@ -150,7 +150,7 @@ def evaluate(a):
         detail.append(dict(id=rid,tier=row["tier"],status=status,**metrics(c)))
         if meta.get("cost_usd") is not None:cost.append(float(meta["cost_usd"]))
         if meta.get("latency_s") is not None:lat.append(float(meta["latency_s"]))
-    report=dict(track=a.track,split=a.split,tablets=len(rows),status=dict(state),metrics=metrics(counts),per_tablet=detail,
+    report=dict(track=a.track,split=a.split,scorer=SCORER_VERSION,tablets=len(rows),status=dict(state),metrics=metrics(counts),per_tablet=detail,
                 cost_usd_per_tablet=sum(cost)/len(rows) if len(cost)==len(rows) else None,
                 latency_s_per_tablet=sum(lat)/len(rows) if len(lat)==len(rows) else None,retrieval={})
     tasks=load(DATA/("keys" if private else "dev")/"retrieval.json")

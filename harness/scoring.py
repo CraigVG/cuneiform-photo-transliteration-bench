@@ -11,16 +11,43 @@ UNKNOWN={GAP,ONE}
 NUM=re.compile(r"^(?:\d+(?:/\d+)?(?:\([^()]+\))?)$")
 TRANS=str.maketrans(dict(zip("₀₁₂₃₄₅₆₇₈₉šṣṭḫĝŋ",[*"0123456789","sz","s,","t,","h","g~","g~"])))
 SIDES=("obverse","reverse","unplaced")
+SCORER_VERSION="1.3"
+# Unicode transliteration writes homophone index 2 with an acute and 3 with a grave accent
+# (ú = u2, ù = u3, šá = sza2) and determinatives as superscripts (ᵈutu = {d}utu).
+ACCENTED={"á":("a","2"),"é":("e","2"),"í":("i","2"),"ú":("u","2"),"à":("a","3"),"è":("e","3"),"ì":("i","3"),"ù":("u","3")}
+SUPERSCRIPT=dict(zip("ᵃᵇᶜᵈᵉᶠᵍʰⁱʲᵏˡᵐⁿᵒᵖʳˢᵗᵘᵛʷˣʸᶻ","abcdefghijklmnoprstuvwxyz"))
+SUPER_RUN=re.compile("[%s](?:[%s]|\\u030c)*"%(("".join(SUPERSCRIPT),)*2))  # \u030c: combining caron (superscript š)
+SIGN_RUN=re.compile(r"[^\s.{}:\-+&();/\[\]<>|#?!*⸢⸣⸤⸥⌈⌉˹˺_°†,'~0-9]+")
+
+def _superscript(m):
+    return "{"+unicodedata.normalize("NFC","".join(SUPERSCRIPT.get(c,c) for c in m[0]))+"}"
+
+def _accent(m):
+    word=m[0]
+    marks=[c for c in word if c in ACCENTED]
+    if len(marks)!=1:return word
+    # An explicit index after the accented sign is left alone (ambiguous notation).
+    end=m.end()
+    if end<len(m.string) and m.string[end].isdigit():return word
+    base,index_=ACCENTED[marks[0]]
+    return word.replace(marks[0],base)+index_
+
+def conventional(line):
+    """Map common Unicode transliteration conventions onto the ATF forms used by the keys."""
+    s=unicodedata.normalize("NFC",line.lower())
+    s=SUPER_RUN.sub(_superscript,s)
+    return SIGN_RUN.sub(_accent,s)
 
 @lru_cache(maxsize=16384)
 def tokens(line,reference):
-    s=unicodedata.normalize("NFC",line.lower()).translate(TRANS)
+    s=conventional(line).translate(TRANS)
     # An explicit placeholder stays distinct from silence. Lost restorations cannot earn a match.
     s=re.sub(r"\{\{[^}]*\}\}|%(?:[a-z][\w/-]*)|\(\$.*?\$\)", " ",s)
     mask=" "+(GAP if reference else ABSTAIN)+" "
     # If only part of a sign is restored, the printed remainder is not another sign.
     s=re.sub(r"[^.\s{}:\-+&|\[\]]*\[[^\]]*\][^.\s{}:\-+&|\[\]]*|\.\.\.|…|<[^>]+>",mask,s)
-    s=re.sub(r"[#?!*⸢⸣⸤⸥_°†]","",s)
+    # Half brackets mark partly preserved signs; ⸢⸣, ⌈⌉ and ˹˺ are all in common use.
+    s=re.sub(r"[#?!*⸢⸣⸤⸥⌈⌉˹˺_°†]","",s)
     s=s.replace("×","x")
     pattern=r"\|[^|]+\||(?:\d+(?:/\d+)?|n)\([^()]+\)|[^.\s{}:\-+&();/]+"
     out=[]

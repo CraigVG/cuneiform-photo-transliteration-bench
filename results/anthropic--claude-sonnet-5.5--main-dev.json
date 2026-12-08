@@ -1119,5 +1119,6 @@
   "predictions": "predictions/anthropic--claude-sonnet-5.5/main-dev",
   "prompt_sha256": "6ae95cd7965b0c26b57ca19db4ae2feeafe06941bbda0139b8b57da32b80bb49",
   "release_date_kind": "OpenRouter catalog creation date (not necessarily vendor release)",
-  "release_source": "https://openrouter.ai/anthropic/claude-sonnet-5.5"
+  "release_source": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
+  "scorer": "1.3"
 }

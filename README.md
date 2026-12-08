@@ -2,7 +2,7 @@
 
 Read photographs of ancient cuneiform tablets into ordered, physical-line ATF transliterations. This benchmark measures end-to-end reading agreement with scholarly editions and explores whether the readings help identify related texts.
 
-**Release 1.2 (new inference rerun and no-reading control)** · [Evaluation design](DESIGN.md) · [Data licenses](LICENSES.md) · [Prior art](PRIOR_ART.md) · [Cite](CITATION.cff)
+**Release 1.2 (new inference rerun and no-reading control), scorer 1.3** · [Evaluation design](DESIGN.md) · [Data licenses](LICENSES.md) · [Prior art](PRIOR_ART.md) · [Cite](CITATION.cff)
 
 ## Leaderboard
 
@@ -30,7 +30,7 @@ No-reading control (test): **7.49%** on 178 tablets. Uses only genre and a repre
 
 | Model | Route | Placement | Release/catalog date¹ | Run date (UTC) | Sign accuracy ↑ | Line SER ↓ | Mean line SER ↓ | Numeral accuracy ↑ | Abst. P/R | Searchable lines ↑ | Ur III ↑ | OB ↑ | Damaged ↑ | USD/tablet | s/tablet | n | Non-ok | Parsed¹¹ | Refused¹¹ | Unparseable¹¹ | Unknown legacy | Rerun |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [anthropic/claude-fable-5.2](results/anthropic--claude-fable-5.2--main-test.json) | OpenRouter | Below/equal control | 2026-11-09 | 2026-12-08 | 4.84% | 103.43% | 100.50% | 6.21% | 6.30% / 39.20% | 0.95% | 8.02% | 6.13% | 0.42% | $0.09555 | 14.6 | 178 | 3 | 98.31% | 0.00% | 1.69% | 0.00% | No |
+| [anthropic/claude-fable-5.2](results/anthropic--claude-fable-5.2--main-test.json) | OpenRouter | Below/equal control | 2026-11-09 | 2026-12-08 | 4.85% | 103.42% | 100.49% | 6.21% | 6.30% / 39.20% | 0.95% | 8.02% | 6.14% | 0.44% | $0.09555 | 14.6 | 178 | 3 | 98.31% | 0.00% | 1.69% | 0.00% | No |
 | [openai/gpt-6.2-sol](results/openai--gpt-6.2-sol--main-test.json) | OpenRouter | Below/equal control | 2026-11-17 | 2026-12-08 | 0.96% | 105.00% | 100.85% | 5.24% | 4.09% / 38.55% | 0.00% | 3.44% | 0.51% | 0.00% | $0.02676 | 38.2 | 178 | 14 | 92.13% | 0.00% | 7.87% | 0.00% | No |
 | [qwen/qwen4-max](results/qwen--qwen4-max--main-test.json) | OpenRouter | Below/equal control | 2026-11-16 | 2026-12-08 | 0.14% | 132.47% | 117.45% | 1.79% | 2.28% / 37.63% | 0.00% | 0.46% | 0.06% | 0.00% | $0.01203 | 16.3 | 178 | 9 | 94.94% | 0.00% | 5.06% | 0.00% | No |
 
@@ -85,6 +85,15 @@ No-reading control (test): **7.49%** on 178 tablets. Uses only genre and a repre
 ¹ OpenRouter's catalog creation date is the consistently available dated model identifier; it is a release/listing-date proxy, not a claim of the exact first vendor release. For independent submissions, use the documented provider release date. The route column records how inference was served; the model identifier names its family. See the [catalog snapshot](results/model-catalog.json). The archived initial sweep retained verbatim text for only a subset of responses. Since v1.1 every dispatched OpenRouter attempt has an independent raw response checkpoint under `attempts/` (null if no HTTP response arrived), with API key redaction; predictions retain the separate parse status and Unicode-sign flag.
 
 Historical separate-cohort context: Claude Fable 5.2 achieved 14.0% on five pilot tablets and 8.6% on a 55-tablet held-out sample. Neither cohort qualifies for this leaderboard.
+
+### Audit of v1.2 (2026-12-08)
+
+The low scores are real: the photographs show the right tablets and the scorer gives the gold 100%. The audit fixed one scorer bug and leaves the issues below open.
+
+- **Scorer 1.3 fix.** The scorer now reads accented vowels as homophone indices (ú = u2, ù = u3), superscript determinatives as braces (ᵈutu = {d}utu), and strips ⌈⌉ and ˹˺ half brackets as well as ⸢⸣. Before the fix, a perfect reading written with accents scored 92%. Stored predictions rarely use these forms, so the only published change is Claude Fable 5.2 on test, from 4.84% to 4.85%. All stored predictions were rescored offline with `scripts/rescore_offline.py`.
+- **How much of a score comes from the photograph.** Each model's readings were also scored against a different tablet of the same genre, across all 79 cyclic shifts. Claude Fable 5.2 scores 3.20% on the wrong tablet and 4.85% on the right one, so about 1.6 points of its score (95% interval 0.9 to 2.4) depend on the photograph and the rest comes from formulaic text. GPT-6.2 Sol gains 0.4 points and Qwen4-Max gains nothing. GPT-6.2 Sol and Qwen4-Max write x for 94% and 97% of their signs.
+- **Scorer limits kept by design.** Lines are aligned one-to-one within a face, so a correct reading that breaks lines differently loses about half its credit: merging line pairs scores 45% and splitting each line scores 54%. A reading assigned to the wrong face scores near zero (6.7% with the faces swapped). Numeral units and sign-value choices count as the edition gives them. The BDTNS edition of 12 SAT 2 test tablets scores 65% against the CDLI gold.
+- **Data issues in a 25-tablet photo sample.** All 25 photographs show the catalogued tablet. YBC 4530 (YOS 2, 91) has lost its inscribed surface since publication, so its 14 gold lines cannot be read from the photograph. The CDLI edition of SAT 2, 0550 puts its reverse lines under the obverse. MLC 315 (YOS 13, 116) probably has the edition's obverse on the lower face of the plate. In addition, 36 test tablets supply the same plate twice. The gold is unchanged until a specialist reviews these items.
 
 ## Data and task
 
